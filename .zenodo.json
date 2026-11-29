@@ -1,0 +1,31 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "title": "Partial Results on Total Coloring: M\u00f6bius Ladders, Prisms, Dense Bipartite Graphs, and Separating Families (Lean 4 Formalization)",
+  "description": "Pure-kernel Lean 4.35 + Mathlib formalization covering all 11/11 main theorems (100%), all 9/9 abstract claims (100%), and 29/30 total preprint claims (373 audited declarations in VizingTotal.VerifyDraft2, 29 compared theorems in Challenge.lean / Solution.lean, zero sorry, zero native_decide, standard axioms only). Secondary proposition prop:auxcensus remains externally certified. AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "total coloring",
+    "fractional total coloring",
+    "Mobius ladders",
+    "equitable total coloring",
+    "list total coloring"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/vizing-total-coloring",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI research agents built and directed by Tyler B. Hughes."
+}

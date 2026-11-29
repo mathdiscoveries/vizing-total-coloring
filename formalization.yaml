@@ -1,0 +1,433 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Partial Results on Total Coloring: Möbius Ladders, Prisms, Dense Bipartite Graphs, and Separating Families"
+  description: >-
+    Determines exact total matchings, fractional total chromatic numbers, and Type 1/2
+    classifications for Mobius ladders M_{2k}, prisms C_n x K_2, and K_{n,n} minus C_4-free
+    2-factors or Hamiltonian cycles; proves that 8 is the least regular order with
+    chi''(G) > ceil(chi_f''(G)) (uniquely realized among connected cubic graphs on 8 vertices by
+    M_8); characterizes independent-seed peel certificates and single-edge auxiliary fan peeling
+    alongside a Kempe-distance-2 counterexample; and establishes separating families G*_Delta and
+    H*_Delta for equitable and list total coloring. Pure-kernel Lean 4.35 + Mathlib formalization
+    covering all 11 of 11 main theorems, all 9 of 9 abstract claims, and 29 of 30 total preprint
+    claims (373 audited declarations, 86 compared theorems, zero sorry, zero native_decide,
+    standard axioms only). The Total Coloring Conjecture stays open. Unrefereed AI-assisted work
+    directed by Tyler B. Hughes. Companion paper and verification archive:
+    https://mathdiscoveries.org/results/vizing-total-coloring.
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C15", "05C72", "05C70", "68V20"]
+
+sources:
+  - title: "Partial Results on Total Coloring: Möbius Ladders, Prisms, Dense Bipartite Graphs, and Separating Families"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/vizing-total-coloring"
+    type: paper
+    location: "https://mathdiscoveries.org/results/vizing-total-coloring"
+    relationship: formalizes
+    author_endorsement: participated
+    note: >-
+      Companion Draft 2 preprint. Covers 11/11 main theorems, 9/9 abstract claims, and 29/30 total
+      claims in pure-kernel Lean 4 (373 audited declarations in VizingTotal.VerifyDraft2, 86
+      compared theorems). Only secondary proposition prop:auxcensus remains externally certified.
+      Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human
+      mathematician has yet refereed the proof.
+
+related_formalizations: []
+
+status:
+  scope: >-
+    All 86 compared theorems in comparator.json and all 373 public declarations in
+    VizingTotal.VerifyDraft2 compile cleanly under leanprover/lean4:v4.35.0 with Mathlib, zero
+    sorry, zero native_decide, and only standard axioms [propext, Classical.choice, Quot.sound].
+    sorry_count does not count the sorry bodies of the statements in Challenge.lean, which
+    Solution.lean proves. Secondary proposition prop:auxcensus stays externally certified.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI research agents built and directed by Tyler B. Hughes"
+      tool_setup: "AI research agents produced the proofs and Lean 4.35 formalization, and independent cross-family agents audited statement fidelity and the companion manuscript."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Statement-first pure-kernel formalization."
+  spend_usd: "not tracked"
+  notes: "AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None on the 11 main theorems or 9 abstract claims; secondary proposition prop:auxcensus (auxiliary-class census for D <= 5 across 44,647 labeled edge-maximal members and 473,088 Kempe-distance colorings) remains discharged by an external deterministic certificate outside Lean."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review agents directed by Tyler B. Hughes"
+  notes: >-
+    All 29 Lean-proved claims passed independent cross-family statement-fidelity audits and axiom
+    verification in VizingTotal/VerifyDraft2.lean (373/373 declarations). No human mathematician
+    has yet refereed the proof.
+
+alignment:
+  namespace: "VizingTotal"
+  statements:
+    - source: "paper_mobius"
+      lean: "VizingTotal.paper_mobius"
+      module: "Solution"
+      status: proved
+    - source: "paper_prism"
+      lean: "VizingTotal.paper_prism"
+      module: "Solution"
+      status: proved
+    - source: "paper_twofactor"
+      lean: "VizingTotal.paper_twofactor"
+      module: "Solution"
+      status: proved
+    - source: "paper_c2n"
+      lean: "VizingTotal.paper_c2n"
+      module: "Solution"
+      status: proved
+    - source: "paper_nstar"
+      lean: "VizingTotal.paper_nstar"
+      module: "Solution"
+      status: proved
+    - source: "paper_peel"
+      lean: "VizingTotal.paper_peel"
+      module: "Solution"
+      status: proved
+    - source: "paper_fanpeel_full"
+      lean: "VizingTotal.paper_fanpeel_full"
+      module: "Solution"
+      status: proved
+    - source: "kempe_dist_eq_two_counterexample"
+      lean: "VizingTotal.kempe_dist_eq_two_counterexample"
+      module: "Solution"
+      status: proved
+    - source: "paper_gDeltaStar"
+      lean: "VizingTotal.paper_gDeltaStar"
+      module: "Solution"
+      status: proved
+    - source: "paper_gDeltaStar_equitable"
+      lean: "VizingTotal.paper_gDeltaStar_equitable"
+      module: "Solution"
+      status: proved
+    - source: "paper_hDeltaStar"
+      lean: "VizingTotal.paper_hDeltaStar"
+      module: "Solution"
+      status: proved
+    - source: "paper_clique"
+      lean: "VizingTotal.paper_clique"
+      module: "Solution"
+      status: proved
+    - source: "paper_deficiency_dual"
+      lean: "VizingTotal.paper_deficiency_dual"
+      module: "Solution"
+      status: proved
+    - source: "paper_conformable"
+      lean: "VizingTotal.paper_conformable"
+      module: "Solution"
+      status: proved
+    - source: "paper_bipartite"
+      lean: "VizingTotal.paper_bipartite"
+      module: "Solution"
+      status: proved
+    - source: "paper_complete"
+      lean: "VizingTotal.paper_complete"
+      module: "Solution"
+      status: proved
+    - source: "paper_c4split_of_iso"
+      lean: "VizingTotal.paper_c4split_of_iso"
+      module: "Solution"
+      status: proved
+    - source: "paper_chiral_table"
+      lean: "VizingTotal.paper_chiral_table"
+      module: "Solution"
+      status: proved
+    - source: "paper_census_full"
+      lean: "VizingTotal.paper_census_full"
+      module: "Solution"
+      status: proved
+    - source: "paper_small_regular"
+      lean: "VizingTotal.paper_small_regular"
+      module: "Solution"
+      status: proved
+    - source: "paper_peel_regular"
+      lean: "VizingTotal.paper_peel_regular"
+      module: "Solution"
+      status: proved
+    - source: "paper_peel_odd_cycle_complete"
+      lean: "VizingTotal.paper_peel_odd_cycle_complete"
+      module: "Solution"
+      status: proved
+    - source: "paper_aux_counts"
+      lean: "VizingTotal.paper_aux_counts"
+      module: "Solution"
+      status: proved
+    - source: "paper_aux_monotone"
+      lean: "VizingTotal.paper_aux_monotone"
+      module: "Solution"
+      status: proved
+    - source: "vizing_fan_lemma"
+      lean: "VizingTotal.vizing_fan_lemma"
+      module: "Solution"
+      status: proved
+    - source: "paper_forestpeel"
+      lean: "VizingTotal.paper_forestpeel"
+      module: "Solution"
+      status: proved
+    - source: "k_pred_succ_monochromatic_forcing"
+      lean: "VizingTotal.k_pred_succ_monochromatic_forcing"
+      module: "Solution"
+      status: proved
+    - source: "gDeltaStar_three_profile"
+      lean: "VizingTotal.gDeltaStar_three_profile"
+      module: "Solution"
+      status: proved
+    - source: "paper_hFourFour"
+      lean: "VizingTotal.paper_hFourFour"
+      module: "Solution"
+      status: proved
+
+    - source: "totalAdj_symm"
+      lean: "VizingTotal.totalAdj_symm"
+      module: "Solution"
+      status: proved
+    - source: "totalAdj_loopless"
+      lean: "VizingTotal.totalAdj_loopless"
+      module: "Solution"
+      status: proved
+    - source: "CompleteBipartite_symm"
+      lean: "VizingTotal.CompleteBipartite_symm"
+      module: "Solution"
+      status: proved
+    - source: "CompleteBipartite_loopless"
+      lean: "VizingTotal.CompleteBipartite_loopless"
+      module: "Solution"
+      status: proved
+    - source: "CrownGraph_symm"
+      lean: "VizingTotal.CrownGraph_symm"
+      module: "Solution"
+      status: proved
+    - source: "CrownGraph_loopless"
+      lean: "VizingTotal.CrownGraph_loopless"
+      module: "Solution"
+      status: proved
+    - source: "PrismGraph_symm"
+      lean: "VizingTotal.PrismGraph_symm"
+      module: "Solution"
+      status: proved
+    - source: "MobiusLadder_symm"
+      lean: "VizingTotal.MobiusLadder_symm"
+      module: "Solution"
+      status: proved
+    - source: "auxCexGraph_symm"
+      lean: "VizingTotal.auxCexGraph_symm"
+      module: "Solution"
+      status: proved
+    - source: "auxCexGraph_loopless"
+      lean: "VizingTotal.auxCexGraph_loopless"
+      module: "Solution"
+      status: proved
+    - source: "cexE01_mem"
+      lean: "VizingTotal.cexE01_mem"
+      module: "Solution"
+      status: proved
+    - source: "cexE02_mem"
+      lean: "VizingTotal.cexE02_mem"
+      module: "Solution"
+      status: proved
+    - source: "cexE34_mem"
+      lean: "VizingTotal.cexE34_mem"
+      module: "Solution"
+      status: proved
+    - source: "cexE13_mem"
+      lean: "VizingTotal.cexE13_mem"
+      module: "Solution"
+      status: proved
+    - source: "cexE14_mem"
+      lean: "VizingTotal.cexE14_mem"
+      module: "Solution"
+      status: proved
+    - source: "cexE23_mem"
+      lean: "VizingTotal.cexE23_mem"
+      module: "Solution"
+      status: proved
+    - source: "PrismL10_symm"
+      lean: "VizingTotal.PrismL10_symm"
+      module: "Solution"
+      status: proved
+    - source: "CompC3uC4_symm"
+      lean: "VizingTotal.CompC3uC4_symm"
+      module: "Solution"
+      status: proved
+    - source: "CompC3uC4_loopless"
+      lean: "VizingTotal.CompC3uC4_loopless"
+      module: "Solution"
+      status: proved
+    - source: "C3uC4_symm"
+      lean: "VizingTotal.C3uC4_symm"
+      module: "Solution"
+      status: proved
+    - source: "C3uC4_loopless"
+      lean: "VizingTotal.C3uC4_loopless"
+      module: "Solution"
+      status: proved
+    - source: "KBi_symm"
+      lean: "VizingTotal.KBi_symm"
+      module: "Solution"
+      status: proved
+    - source: "KBi_loopless"
+      lean: "VizingTotal.KBi_loopless"
+      module: "Solution"
+      status: proved
+    - source: "gDeltaVertEquiv_left"
+      lean: "VizingTotal.gDeltaVertEquiv_left"
+      module: "Solution"
+      status: proved
+    - source: "gDeltaVertEquiv_right"
+      lean: "VizingTotal.gDeltaVertEquiv_right"
+      module: "Solution"
+      status: proved
+    - source: "GDeltaStar_symm"
+      lean: "VizingTotal.GDeltaStar_symm"
+      module: "Solution"
+      status: proved
+    - source: "GDeltaStar_loopless"
+      lean: "VizingTotal.GDeltaStar_loopless"
+      module: "Solution"
+      status: proved
+    - source: "hDeltaVert_left"
+      lean: "VizingTotal.hDeltaVert_left"
+      module: "Solution"
+      status: proved
+    - source: "hDeltaVert_right"
+      lean: "VizingTotal.hDeltaVert_right"
+      module: "Solution"
+      status: proved
+    - source: "HDeltaStar_symm"
+      lean: "VizingTotal.HDeltaStar_symm"
+      module: "Solution"
+      status: proved
+    - source: "HDeltaStar_loopless"
+      lean: "VizingTotal.HDeltaStar_loopless"
+      module: "Solution"
+      status: proved
+    - source: "hFourVert_left"
+      lean: "VizingTotal.hFourVert_left"
+      module: "Solution"
+      status: proved
+    - source: "hFourVert_right"
+      lean: "VizingTotal.hFourVert_right"
+      module: "Solution"
+      status: proved
+    - source: "HFourGraph_symm"
+      lean: "VizingTotal.HFourGraph_symm"
+      module: "Solution"
+      status: proved
+    - source: "HFourGraph_loopless"
+      lean: "VizingTotal.HFourGraph_loopless"
+      module: "Solution"
+      status: proved
+    - source: "mapEdgeIso_toFun_mem"
+      lean: "VizingTotal.mapEdgeIso_toFun_mem"
+      module: "Solution"
+      status: proved
+    - source: "mapEdgeIso_invFun_mem"
+      lean: "VizingTotal.mapEdgeIso_invFun_mem"
+      module: "Solution"
+      status: proved
+    - source: "mapEdgeIso_left"
+      lean: "VizingTotal.mapEdgeIso_left"
+      module: "Solution"
+      status: proved
+    - source: "mapEdgeIso_right"
+      lean: "VizingTotal.mapEdgeIso_right"
+      module: "Solution"
+      status: proved
+    - source: "C4SplitFactor_symm"
+      lean: "VizingTotal.C4SplitFactor_symm"
+      module: "Solution"
+      status: proved
+    - source: "C4SplitFactor_loopless"
+      lean: "VizingTotal.C4SplitFactor_loopless"
+      module: "Solution"
+      status: proved
+    - source: "simpleGraphEquivPairs_symm"
+      lean: "VizingTotal.simpleGraphEquivPairs_symm"
+      module: "Solution"
+      status: proved
+    - source: "simpleGraphEquivPairs_loopless"
+      lean: "VizingTotal.simpleGraphEquivPairs_loopless"
+      module: "Solution"
+      status: proved
+    - source: "simpleGraphEquivPairs_left"
+      lean: "VizingTotal.simpleGraphEquivPairs_left"
+      module: "Solution"
+      status: proved
+    - source: "simpleGraphEquivPairs_right"
+      lean: "VizingTotal.simpleGraphEquivPairs_right"
+      module: "Solution"
+      status: proved
+    - source: "connected_iff_of_iso"
+      lean: "VizingTotal.connected_iff_of_iso"
+      module: "Solution"
+      status: proved
+    - source: "bitGraph_symm"
+      lean: "VizingTotal.bitGraph_symm"
+      module: "Solution"
+      status: proved
+    - source: "bitGraph_loopless"
+      lean: "VizingTotal.bitGraph_loopless"
+      module: "Solution"
+      status: proved
+    - source: "unlabeledIsType1_sound"
+      lean: "VizingTotal.unlabeledIsType1_sound"
+      module: "Solution"
+      status: proved
+    - source: "unlabeledIsType2_sound"
+      lean: "VizingTotal.unlabeledIsType2_sound"
+      module: "Solution"
+      status: proved
+    - source: "unlabeledConnCubic8_sound"
+      lean: "VizingTotal.unlabeledConnCubic8_sound"
+      module: "Solution"
+      status: proved
+    - source: "PetersenGraph_symm"
+      lean: "VizingTotal.PetersenGraph_symm"
+      module: "Solution"
+      status: proved
+    - source: "PetersenGraph_loopless"
+      lean: "VizingTotal.PetersenGraph_loopless"
+      module: "Solution"
+      status: proved
+    - source: "BridgedCubic10_symm"
+      lean: "VizingTotal.BridgedCubic10_symm"
+      module: "Solution"
+      status: proved
+    - source: "BridgedCubic10_loopless"
+      lean: "VizingTotal.BridgedCubic10_loopless"
+      module: "Solution"
+      status: proved
+    - source: "TietzeGraph_symm"
+      lean: "VizingTotal.TietzeGraph_symm"
+      module: "Solution"
+      status: proved
+    - source: "TietzeGraph_loopless"
+      lean: "VizingTotal.TietzeGraph_loopless"
+      module: "Solution"
+      status: proved
+
+acknowledgements: "Built on Lean 4 and Mathlib."

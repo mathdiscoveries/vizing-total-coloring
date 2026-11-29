@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: software
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below. Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+title: "Partial Results on Total Coloring: Möbius Ladders, Prisms, Dense Bipartite Graphs, and Separating Families (Lean 4 Formalization)"
+abstract: "Pure-kernel Lean 4.35 + Mathlib formalization covering all 11/11 main theorems, all 9/9 abstract claims, and 29/30 total preprint claims (373 audited declarations, 29 compared theorems, zero sorry, zero native_decide, standard axioms only). Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+version: "v2.0.0"
+date-released: "2026-11-28"
+license: "Apache-2.0"
+repository-code: "https://github.com/mathdiscoveries/vizing-total-coloring"
+url: "https://mathdiscoveries.org/results/vizing-total-coloring"
+keywords:
+  - "Lean 4"
+  - "formalized mathematics"
+  - "total coloring"
+  - "fractional total coloring"
+  - "Mobius ladders"
