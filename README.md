@@ -1,6 +1,6 @@
 # Partial Results on Total Coloring: Möbius Ladders, Prisms, Dense Bipartite Graphs, and Separating Families
 
-Pure-kernel Lean 4.35 + Mathlib formalization covering **all 11 of 11 main theorems (100%)**, **all 9 of 9 abstract claims (100%)**, and **29 of 30 total preprint claims** (`373` axiom-audited declarations in `VizingTotal.VerifyDraft2`, `86` compared theorems in `Challenge.lean` / `Solution.lean`, zero `sorry`, zero `native_decide`, standard axioms `propext`, `Classical.choice`, and `Quot.sound` only).
+Pure-kernel Lean 4.35 + Mathlib formalization covering **all 11 of 11 main theorems (100%)**, **all 9 of 9 abstract claims (100%)**, and **29 of 30 total preprint claims** (`86` compared theorems in `Challenge.lean` / `Solution.lean`; `373` axiom-audited declarations in the companion manuscript's verification archive at mathdiscoveries.org, zero `sorry`, zero `native_decide`, standard axioms `propext`, `Classical.choice`, and `Quot.sound` only).
 
 - **Companion preprint, interactive Lean 4 Proof Blueprint, and verification archive:** https://mathdiscoveries.org/results/vizing-total-coloring
 - **Author:** Tyler B. Hughes (AI-assisted mathematical research and formalization; unrefereed)
