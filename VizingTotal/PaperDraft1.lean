@@ -219,7 +219,7 @@ theorem paper_peel :
     (∀ (m : ℕ) (cyc : Fin (2 * m + 1) → V),
       (∀ i, cyc i ∈ maxDegVerts G) →
       (∀ i : Fin (2 * m + 1), G.Adj (cyc i)
-        (cyc ⟨(i.val + 1) % (2 * m + 1), Nat.mod_lt _ (by omega)⟩)) →
+        (cyc ⟨(i.val + 1) % (2 * m + 1), Nat.mod_lt _ (Nat.succ_pos (2 * m))⟩)) →
       ∀ A : Finset V, IsEmpty (IndependentSeedPeelCertificate G A (G.maxDegree + 1))) :=
   ⟨fun _ hA q => independentSeedPeel_iff_strictFDegenerate G hA q,
     fun _ hcert => independentSeedPeel_core_bipartite G hcert,
@@ -231,8 +231,8 @@ theorem paper_peel_regular [Nonempty V] {r : ℕ} (hreg : G.IsRegularOfDegree r)
       Nonempty (G.Coloring (Fin 2))) ∧
     (G.Connected → ∀ (col : G.Coloring (Fin 2)) (A : Finset V),
       (Nonempty (IndependentSeedPeelCertificate G A (r + 1)) ↔
-        (A = Finset.univ.filter (fun v => col v = ⟨0, by omega⟩) ∨
-         A = Finset.univ.filter (fun v => col v = ⟨1, by omega⟩)))) :=
+        (A = Finset.univ.filter (fun v => col v = ⟨0, Nat.zero_lt_two⟩) ∨
+         A = Finset.univ.filter (fun v => col v = ⟨1, Nat.one_lt_two⟩)))) :=
   ⟨regular_independentSeedPeel_iff_bipartite G hreg,
     fun hconn col A => connected_regular_bipartite_seeds_unique G hconn hreg col A⟩
 

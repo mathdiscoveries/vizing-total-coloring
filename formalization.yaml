@@ -5,16 +5,17 @@ project:
   name: "Partial Results on Total Coloring: Möbius Ladders, Prisms, Dense Bipartite Graphs, and Separating Families"
   description: >-
     Determines exact total matchings, fractional total chromatic numbers, and Type 1/2
-    classifications for Mobius ladders M_{2k}, prisms C_n x K_2, and K_{n,n} minus C_4-free
-    2-factors or Hamiltonian cycles; proves that 8 is the least regular order with
-    chi''(G) > ceil(chi_f''(G)) (uniquely realized among connected cubic graphs on 8 vertices by
-    M_8); characterizes independent-seed peel certificates and single-edge auxiliary fan peeling
-    alongside a Kempe-distance-2 counterexample; and establishes separating families G*_Delta and
-    H*_Delta for equitable and list total coloring. Pure-kernel Lean 4.35 + Mathlib formalization
-    covering all 11 of 11 main theorems, all 9 of 9 abstract claims, and 29 of 30 total preprint
-    claims (373 audited declarations, 86 compared theorems, zero sorry, zero native_decide,
-    standard axioms only). The Total Coloring Conjecture stays open. Unrefereed AI-assisted work
-    directed by Tyler B. Hughes. Companion paper and verification archive:
+    classifications for Mobius ladders M_{2k} and prisms C_n x K_2; proves Type 2 and bounds
+    (alpha_T <= n+1, chi_f'' >= n^2/(n+1)) for K_{n,n} minus any C_4-free 2-factor, with exact
+    chi_f'' = n^2/(n+1) when the 2-factor is a Hamiltonian cycle (n >= 4); proves that 8 is the
+    least regular order with chi''(G) > ceil(chi_f''(G)) (uniquely realized among connected cubic
+    graphs on 8 vertices by M_8); characterizes independent-seed peel certificates and single-edge
+    auxiliary fan peeling alongside a Kempe-distance-2 counterexample; and establishes separating
+    families G*_Delta and H*_Delta for equitable and list total coloring. Pure-kernel Lean 4.35 +
+    Mathlib formalization covering all 11 of 11 main theorems, all 9 of 9 abstract claims, and 29
+    of 30 total preprint claims (373 audited declarations, 86 compared theorems, zero sorry, zero
+    native_decide, standard axioms only). The Total Coloring Conjecture stays open. Unrefereed
+    AI-assisted work directed by Tyler B. Hughes. Companion paper and verification archive:
     https://mathdiscoveries.org/results/vizing-total-coloring.
   authors:
     - "Tyler B. Hughes"
@@ -42,7 +43,10 @@ sources:
       Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human
       mathematician has yet refereed the proof.
 
-related_formalizations: []
+related_formalizations:
+  - name: "total-coloring-lean"
+    url: "https://doi.org/10.5281/zenodo.23452514"
+    relationship: "Builds on Chen and Shan's peel certificate and auxiliary class formulation."
 
 status:
   scope: >-
@@ -77,9 +81,10 @@ review:
   reviewers:
     - "AI review agents directed by Tyler B. Hughes"
   notes: >-
-    All 29 Lean-proved claims passed independent cross-family statement-fidelity audits and axiom
-    verification in VizingTotal/VerifyDraft2.lean (373/373 declarations). No human mathematician
-    has yet refereed the proof.
+    All 29 Lean-proved claims passed statement-fidelity audits (12 Draft 2 backfill claims audited
+    cross-family by Anthropic against Google formalizer; 17 Draft 1 claims with unrecorded
+    formalizer family) and axiom verification in VizingTotal/VerifyDraft2.lean (373/373
+    declarations). No human mathematician has yet refereed the proof.
 
 alignment:
   namespace: "VizingTotal"
@@ -430,4 +435,4 @@ alignment:
       module: "Solution"
       status: proved
 
-acknowledgements: "Built on Lean 4 and Mathlib."
+acknowledgements: "Built on Lean 4 and Mathlib; peel certificate and auxiliary class formulations build on Chen and Shan's total-coloring-lean (Zenodo 10.5281/zenodo.23452514)."
