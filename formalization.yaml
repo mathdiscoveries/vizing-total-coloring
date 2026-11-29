@@ -43,10 +43,15 @@ sources:
       Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human
       mathematician has yet refereed the proof.
 
-related_formalizations:
-  - name: "total-coloring-lean"
-    url: "https://doi.org/10.5281/zenodo.23452514"
-    relationship: "Builds on Chen and Shan's peel certificate and auxiliary class formulation."
+  - title: "total-coloring-lean: Lean 4 formalization of peel certificates and auxiliary classes for total coloring"
+    authors:
+      - "Chen"
+      - "Shan"
+    id: "https://doi.org/10.5281/zenodo.23452514"
+    type: other
+    location: "https://doi.org/10.5281/zenodo.23452514"
+    relationship: background
+    note: "Prior Lean 4 formulation of independent-seed peel certificates and auxiliary classes built upon in this formalization."
 
 status:
   scope: >-
