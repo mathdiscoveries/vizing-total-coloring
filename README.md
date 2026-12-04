@@ -20,3 +20,7 @@ lake build Challenge Solution
 ```
 
 The Total Coloring Conjecture remains open. No human mathematician has yet refereed the proof.
+
+## Prior Work and Antecedents
+
+- **Le Chen and Songling Shan**, *"total-coloring-lean: Lean 4 formalization of peel certificates and auxiliary classes for total coloring"* (`https://doi.org/10.5281/zenodo.23452514`) — Prior Lean 4 formulation of independent-seed peel certificates and auxiliary classes built upon in this formalization.
