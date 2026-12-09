@@ -54,6 +54,15 @@ sources:
     relationship: background
     note: "Prior Lean 4 formulation of independent-seed peel certificates and auxiliary classes built upon in this formalization."
 
+  - title: "The list total colouring conjecture is false"
+    authors:
+      - "Jonathan A. Noel"
+    id: "https://arxiv.org/abs/2609.38417"
+    type: paper
+    location: "https://arxiv.org/abs/2609.38417"
+    relationship: background
+    note: "Constructed the 20-vertex cubic counterexample to the List Total Colouring Conjecture, formalized here as G_3^* in VizingTotal.DeltaSeparation and generalized to G_Delta^* for all Delta >= 3."
+
 status:
   scope: >-
     All 86 compared theorems in comparator.json (and all VizingTotal modules in this repository)
@@ -444,4 +453,4 @@ alignment:
       module: "Solution"
       status: proved
 
-acknowledgements: "Built on Lean 4 and Mathlib; peel certificate and auxiliary class formulations build on Chen and Shan's total-coloring-lean (Zenodo 10.5281/zenodo.23452514)."
+acknowledgements: "Built on Lean 4 and Mathlib; peel certificate and auxiliary class formulations build on Chen and Shan's total-coloring-lean (Zenodo 10.5281/zenodo.23452514), and the Delta = 3 case of G_Delta^* formalizes and generalizes Jonathan A. Noel's 20-vertex cubic counterexample to the List Total Colouring Conjecture (arXiv:2609.38417)."

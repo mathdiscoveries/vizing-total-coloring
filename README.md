@@ -11,7 +11,7 @@ Pure-kernel Lean 4.35 + Mathlib formalization covering **all 11 of 11 main theor
 - **Dense bipartite graphs (`paper_twofactor`, `paper_c2n`, `paper_c4split_of_iso`):** Type 2 classification for $K_{n,n}$ minus any $C_4$-free 2-factor and exact $\chi_f''(K_{n,n} - C) = n^2/(n+1)$ for Hamiltonian cycles ($n \ge 4$).
 - **Least regular rounding gap (`paper_nstar`, `paper_census_full`, `paper_small_regular`):** Every regular graph on at most 7 vertices satisfies $\chi''(G) = \lceil \chi_f''(G) \rceil$, and $M_8$ is the unique connected cubic Type-2 graph on 8 vertices; full 207-graph / 142-connected census on orders $2 \dots 6$.
 - **Peel certificates & Kempe distance (`paper_peel`, `paper_fanpeel_full`, `kempe_dist_eq_two_counterexample`, `vizing_fan_lemma`, `paper_forestpeel`):** Exact characterization of independent-seed peel certificates, auxiliary $|M|=1$ rainbow fan peeling, and a concrete Kempe-distance-2 counterexample.
-- **Separating families (`paper_gDeltaStar`, `paper_gDeltaStar_equitable`, `paper_hDeltaStar`, `paper_hFourFour`):** Connected triangle-free $\Delta$-regular Type-1 graphs $G_\Delta^*$ with $\chi_e'' = \Delta + 2$ and $\chi_\ell'' \ge \Delta + 2$, and bipartite $\Delta$-regular $H_\Delta^*$ with $\chi_\ell'' = \Delta + 2$ for $\Delta \ge 5$.
+- **Separating families (`paper_gDeltaStar`, `paper_gDeltaStar_equitable`, `paper_hDeltaStar`, `paper_hFourFour`):** Connected triangle-free $\Delta$-regular Type-1 graphs $G_\Delta^*$ with $\chi_e'' = \Delta + 2$ and $\chi_\ell'' \ge \Delta + 2$ (recovering Jonathan A. Noel's 20-vertex cubic counterexample to the List Total Colouring Conjecture at $\Delta = 3$), and bipartite $\Delta$-regular $H_\Delta^*$ with $\chi_\ell'' = \Delta + 2$ for $\Delta \ge 5$.
 
 ## Verification
 
@@ -23,4 +23,5 @@ The Total Coloring Conjecture remains open. No human mathematician has yet refer
 
 ## Prior Work and Antecedents
 
+- **Jonathan A. Noel**, *"The list total colouring conjecture is false"* ([arXiv:2609.38417](https://arxiv.org/abs/2609.38417), 2026) — Constructed the 20-vertex cubic counterexample to the List Total Colouring Conjecture, formalized here as $G_3^*$ in [`VizingTotal/DeltaSeparation.lean`](VizingTotal/DeltaSeparation.lean) and generalized to the $\Delta$-regular family $G_\Delta^*$ for all $\Delta \ge 3$.
 - **Le Chen and Songling Shan**, *"total-coloring-lean: Lean 4 formalization of peel certificates and auxiliary classes for total coloring"* (`https://doi.org/10.5281/zenodo.23452514`) — Prior Lean 4 formulation of independent-seed peel certificates and auxiliary classes built upon in this formalization.
