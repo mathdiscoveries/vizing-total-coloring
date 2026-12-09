@@ -40,8 +40,7 @@ sources:
       Companion Draft 2 preprint. Covers 11/11 main theorems, 9/9 abstract claims, and 29/30 total
       claims in pure-kernel Lean 4 (86 compared theorems in this repository; 373 audited
       declarations in the companion verification archive's VizingTotal.VerifyDraft2). Only secondary
-      proposition prop:auxcensus remains externally certified. Generated and checked by AI research
-      agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the
+      proposition prop:auxcensus remains externally certified. Generated and checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the
       proof.
 
   - title: "total-coloring-lean: Lean 4 formalization of peel certificates and auxiliary classes for total coloring"
@@ -80,15 +79,15 @@ automation:
   methods:
     - method: agent
       models: []
-      framework: "AI research agents built and directed by Tyler B. Hughes"
-      tool_setup: "AI research agents produced the proofs and Lean 4.35 formalization; independent review agents audited statement fidelity (cross-family for the 12 Draft 2 backfill claims; unrecorded formalizer family for the 17 Draft 1 claims) and the companion manuscript."
+      framework: "AI systems built and directed by Tyler B. Hughes"
+      tool_setup: "AI systems produced the proofs and Lean 4.35 formalization; independent review agents audited statement fidelity (cross-family for the 12 Draft 2 backfill claims; unrecorded formalizer family for the 17 Draft 1 claims) and the companion manuscript."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel formalization."
   spend_usd: "not tracked"
-  notes: "AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+  notes: "AI systems built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None on the 11 main theorems or 9 abstract claims; secondary proposition prop:auxcensus (auxiliary-class census for D <= 5 across 44,647 labeled edge-maximal members and 473,088 Kempe-distance colorings) remains discharged by an external deterministic certificate outside Lean."

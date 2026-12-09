@@ -5,6 +5,8 @@ Pure-kernel Lean 4.35 + Mathlib formalization covering **all 11 of 11 main theor
 - **Companion preprint, interactive Lean 4 Proof Blueprint, and verification archive:** https://mathdiscoveries.org/results/vizing-total-coloring
 - **Author:** Tyler B. Hughes (AI-assisted mathematical research and formalization; unrefereed)
 
+> **Metric transparency note:** Of the `86` entries in `comparator.json`, **29** are substantive compared mathematical theorems and **57** are structure/definition-field proof obligations required by `Challenge.lean` definitions (e.g., symmetry, looplessness, or equivalence inverse fields).
+
 ## Highlights
 
 - **Möbius ladders & prisms (`paper_mobius`, `paper_prism`):** Exact total matching size, fractional total chromatic number, and Type 1/2 classification for all $M_{2k}$ ($k \ge 2$) and all prisms $Y_n = C_n \times K_2$ ($n \ge 3$).
@@ -23,5 +25,5 @@ The Total Coloring Conjecture remains open. No human mathematician has yet refer
 
 ## Prior Work and Antecedents
 
-- **Jonathan A. Noel**, *"The list total colouring conjecture is false"* ([arXiv:2609.38417](https://arxiv.org/abs/2609.38417), 2026) — Constructed the 20-vertex cubic counterexample to the List Total Colouring Conjecture, formalized here as $G_3^*$ in [`VizingTotal/DeltaSeparation.lean`](VizingTotal/DeltaSeparation.lean) and generalized to the $\Delta$-regular family $G_\Delta^*$ for all $\Delta \ge 3$.
-- **Le Chen and Songling Shan**, *"total-coloring-lean: Lean 4 formalization of peel certificates and auxiliary classes for total coloring"* (`https://doi.org/10.5281/zenodo.23452514`) — Prior Lean 4 formulation of independent-seed peel certificates and auxiliary classes built upon in this formalization.
+- **Le Chen, Songling Shan**, *"total-coloring-lean: Lean 4 formalization of peel certificates and auxiliary classes for total coloring"* ([doi:10.5281/zenodo.23452514](https://doi.org/10.5281/zenodo.23452514)) — Prior Lean 4 formulation of independent-seed peel certificates and auxiliary classes built upon in this formalization.
+- **Jonathan A. Noel**, *"The list total colouring conjecture is false"* ([arXiv:2609.38417](https://arxiv.org/abs/2609.38417)) — Constructed the 20-vertex cubic counterexample to the List Total Colouring Conjecture, formalized here as G_3^* in VizingTotal.DeltaSeparation and generalized to G_Delta^* for all Delta >= 3.
