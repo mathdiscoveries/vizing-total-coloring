@@ -14,7 +14,7 @@ import VizingTotal.MobiusFrobenius
 
 Faithfully formalizes Chen & Shan's `IndependentSeedPeelCertificate`
 (`chenle02/total-coloring-lean`, `TotalColoring/IndependentSeed.lean`, Zenodo `23452514`, Oct 2026)
-and proves **Theorem 2.2** of Pod 30 (`m1-report.md` §4):
+and proves the $f$-degeneracy equivalence and max-degree core bipartiteness obstruction:
 
 - **Theorem 2.2(a) (`independentSeedPeel_iff_strictFDegenerate`)**: For fixed independent seed
   $A \subseteq V$, an `IndependentSeedPeelCertificate G A q` exists iff $G - A$ is strictly

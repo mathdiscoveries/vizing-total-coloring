@@ -52,11 +52,15 @@ def ChiEdgeEq {V : Type*} [Fintype V] [DecidableEq V]
   (∃ c : G.edgeSet → Fin k, IsProperEdgeColoring G k c) ∧
   ∀ m : ℕ, m < k → ¬ ∃ c : G.edgeSet → Fin m, IsProperEdgeColoring G m c
 
-/-- Isomorphism equivalence relation on `SimpleGraph (Fin n)`. -/
-def graphIsoSetoid (n : ℕ) : Setoid (SimpleGraph (Fin n)) where
-  r G H := Nonempty (G ≃g H)
+/-- Wrapper around `SimpleGraph (Fin n)` so quotient/fintype instances live on a project type. -/
+structure LabeledGraph (n : ℕ) where
+  val : SimpleGraph (Fin n)
+
+/-- Isomorphism equivalence relation on `LabeledGraph n`. -/
+def graphIsoSetoid (n : ℕ) : Setoid (LabeledGraph n) where
+  r G H := Nonempty (G.val ≃g H.val)
   iseqv :=
-    ⟨fun G => ⟨SimpleGraph.Iso.refl⟩,
+    ⟨fun _ => ⟨SimpleGraph.Iso.refl⟩,
      fun ⟨e⟩ => ⟨e.symm⟩,
      fun ⟨e₁⟩ ⟨e₂⟩ => ⟨e₁.trans e₂⟩⟩
 
@@ -119,13 +123,20 @@ noncomputable def simpleGraphEquivPairs (n : ℕ) :
   left_inv := simpleGraphEquivPairs_left n
   right_inv := simpleGraphEquivPairs_right n
 
-noncomputable instance instFintypeSimpleGraphFin (n : ℕ) : Fintype (SimpleGraph (Fin n)) :=
-  Fintype.ofEquiv _ (simpleGraphEquivPairs n).symm
+noncomputable def labeledGraphEquivPairs (n : ℕ) :
+    LabeledGraph n ≃ ({p : Fin n × Fin n // p.1.val < p.2.val} → Bool) where
+  toFun := fun G => simpleGraphEquivPairs n G.val
+  invFun := fun f => ⟨(simpleGraphEquivPairs n).symm f⟩
+  left_inv := fun G => congrArg LabeledGraph.mk ((simpleGraphEquivPairs n).left_inv G.val)
+  right_inv := fun f => (simpleGraphEquivPairs n).right_inv f
+
+noncomputable instance instFintypeLabeledGraph (n : ℕ) : Fintype (LabeledGraph n) :=
+  Fintype.ofEquiv _ (labeledGraphEquivPairs n).symm
 
 noncomputable instance instFintypeUnlabeledGraph (n : ℕ) : Fintype (UnlabeledGraph n) :=
-  @Quotient.fintype (SimpleGraph (Fin n)) (instFintypeSimpleGraphFin n) (graphIsoSetoid n) (Classical.decRel _)
+  @Quotient.fintype (LabeledGraph n) (instFintypeLabeledGraph n) (graphIsoSetoid n) (Classical.decRel _)
 
-private theorem card_simpleGraph_fin (n : ℕ) :
+private theorem card_simpleGraph_fin (n : ℕ) [Fintype (SimpleGraph (Fin n))] :
     Fintype.card (SimpleGraph (Fin n)) =
       2 ^ Fintype.card {p : Fin n × Fin n // p.1.val < p.2.val} := by
   rw [Fintype.card_congr (simpleGraphEquivPairs n), Fintype.card_fun, Fintype.card_bool]
@@ -1170,11 +1181,12 @@ private theorem census_table_complete {n : ℕ} (hn : 0 < n)
     (hall_b : tab.all (checkCensusEntry n) = true)
     (hsum_eq : (tab.map (fun e => n.factorial / e.2.1)).sum = 2 ^ (n * (n - 1) / 2)) :
     let repG : Fin tab.length → SimpleGraph (Fin n) := fun i => bitGraph n (tab[i]).1
-    (Function.Bijective (fun i : Fin tab.length => Quotient.mk (graphIsoSetoid n) (repG i))) ∧
+    (Function.Bijective (fun i : Fin tab.length => Quotient.mk (graphIsoSetoid n) ⟨repG i⟩)) ∧
     (∀ i : Fin tab.length, (repG i).Connected ↔ (tab[i]).2.2.1 = true) ∧
     (∀ i : Fin tab.length, (repG i).maxDegree = (tab[i]).2.2.2.1) ∧
     (∀ i : Fin tab.length, (tab[i]).2.2.2.2.isEmpty = false → IsType1 (repG i)) := by
   classical
+  letI : Fintype (SimpleGraph (Fin n)) := Fintype.ofEquiv _ (simpleGraphEquivPairs n).symm
   have hall : ∀ e ∈ tab, checkCensusEntry n e = true := List.all_eq_true.mp hall_b
   have hnodup : (tab.map (fun e => fastGInv n e.1)).Nodup := nodup_of_checkNodup _ hnodup_b
   let repG : Fin tab.length → SimpleGraph (Fin n) := fun i => bitGraph n (tab[i]).1
@@ -1230,7 +1242,7 @@ private theorem census_table_complete {n : ℕ} (hn : 0 < n)
     by_contra hij
     exact (hpair_ne i j hij).false (Quotient.exact heq).some
   · intro q
-    refine Quotient.inductionOn q fun G => ?_
+    refine Quotient.inductionOn q fun ⟨G⟩ => ?_
     have hmem : G ∈ Finset.univ.biUnion orb := by rw [huniv_eq]; exact Finset.mem_univ G
     obtain ⟨i, _, hGi⟩ := Finset.mem_biUnion.mp hmem
     obtain ⟨σ, _, rfl⟩ := Finset.mem_image.mp hGi
@@ -1508,23 +1520,23 @@ private theorem check6_sum : (reps6.map (fun e => Nat.factorial 6 / e.2.1)).sum 
 
 /-- Helper predicates on `UnlabeledGraph n` lifted from isomorphism-invariant graph properties. -/
 def UnlabeledConnected {n : ℕ} : UnlabeledGraph n → Prop :=
-  Quotient.lift (fun G => G.Connected) (fun _ _ ⟨e⟩ => propext (connected_iff_of_iso e))
+  Quotient.lift (fun G => G.val.Connected) (fun _ _ ⟨e⟩ => propext (connected_iff_of_iso e))
 
-theorem unlabeledIsType1_sound {n : ℕ} (G H : SimpleGraph (Fin n)) (h : (graphIsoSetoid n).r G H) :
-    (@IsType1 (Fin n) _ G (Classical.decRel G.Adj)) = (@IsType1 (Fin n) _ H (Classical.decRel H.Adj)) := by
+theorem unlabeledIsType1_sound {n : ℕ} (G H : LabeledGraph n) (h : (graphIsoSetoid n).r G H) :
+    (@IsType1 (Fin n) _ G.val (Classical.decRel G.val.Adj)) = (@IsType1 (Fin n) _ H.val (Classical.decRel H.val.Adj)) := by
   rcases h with ⟨e⟩
-  exact propext (@isType1_iff_of_iso (Fin n) (Fin n) _ _ _ _ G (Classical.decRel G.Adj) H (Classical.decRel H.Adj) e)
+  exact propext (@isType1_iff_of_iso (Fin n) (Fin n) _ _ _ _ G.val (Classical.decRel G.val.Adj) H.val (Classical.decRel H.val.Adj) e)
 
-theorem unlabeledIsType2_sound {n : ℕ} (G H : SimpleGraph (Fin n)) (h : (graphIsoSetoid n).r G H) :
-    (@IsType2 (Fin n) _ G (Classical.decRel G.Adj)) = (@IsType2 (Fin n) _ H (Classical.decRel H.Adj)) := by
+theorem unlabeledIsType2_sound {n : ℕ} (G H : LabeledGraph n) (h : (graphIsoSetoid n).r G H) :
+    (@IsType2 (Fin n) _ G.val (Classical.decRel G.val.Adj)) = (@IsType2 (Fin n) _ H.val (Classical.decRel H.val.Adj)) := by
   rcases h with ⟨e⟩
-  exact propext (@isType2_iff_of_iso (Fin n) (Fin n) _ _ _ _ G (Classical.decRel G.Adj) H (Classical.decRel H.Adj) e)
+  exact propext (@isType2_iff_of_iso (Fin n) (Fin n) _ _ _ _ G.val (Classical.decRel G.val.Adj) H.val (Classical.decRel H.val.Adj) e)
 
 def UnlabeledIsType1 {n : ℕ} : UnlabeledGraph n → Prop :=
-  Quotient.lift (fun G => @IsType1 (Fin n) _ G (Classical.decRel G.Adj)) unlabeledIsType1_sound
+  Quotient.lift (fun G => @IsType1 (Fin n) _ G.val (Classical.decRel G.val.Adj)) unlabeledIsType1_sound
 
 def UnlabeledIsType2 {n : ℕ} : UnlabeledGraph n → Prop :=
-  Quotient.lift (fun G => @IsType2 (Fin n) _ G (Classical.decRel G.Adj)) unlabeledIsType2_sound
+  Quotient.lift (fun G => @IsType2 (Fin n) _ G.val (Classical.decRel G.val.Adj)) unlabeledIsType2_sound
 
 /-! ## Section 3: The 9 Connected Type-2 Graphs on `2 ≤ n ≤ 6` Vertices -/
 
@@ -2270,7 +2282,7 @@ private theorem census_counts_for (n : ℕ) (hn : 0 < n)
       (tab.filter fun e => e.2.2.1 && e.2.2.2.2.isEmpty).length := by
   classical
   obtain ⟨hbij, hconn, _, ht1⟩ := census_table_complete hn hpairs tab hnodup hall hsum
-  let f : Fin tab.length → UnlabeledGraph n := fun i => Quotient.mk (graphIsoSetoid n) (bitGraph n (tab[i]).1)
+  let f : Fin tab.length → UnlabeledGraph n := fun i => Quotient.mk (graphIsoSetoid n) ⟨bitGraph n (tab[i]).1⟩
   have hcard_u : Fintype.card (UnlabeledGraph n) = tab.length := by
     rw [← Fintype.card_congr (Equiv.ofBijective f hbij), Fintype.card_fin]
   have hfilter_len : ∀ (P : (ℕ × ℕ × Bool × ℕ × List ℕ) → Bool),
@@ -2372,7 +2384,7 @@ theorem census_n2 :
     by (conv_rhs => rw [show (0 : ℕ) = (reps2.filter fun e => e.2.2.1 && !e.2.2.2.2.isEmpty).length from rfl]); convert h.2.2.1,
     by (conv_rhs => rw [show (1 : ℕ) = (reps2.filter fun e => e.2.2.1 && e.2.2.2.2.isEmpty).length from rfl]); convert h.2.2.2,
     fun G _ hGc => ?_⟩
-  obtain ⟨i, hi⟩ := hbij.2 (Quotient.mk (graphIsoSetoid 2) G)
+  obtain ⟨i, hi⟩ := hbij.2 (Quotient.mk (graphIsoSetoid 2) ⟨G⟩)
   obtain ⟨e⟩ := Quotient.exact hi
   have hcb : (reps2[i]).2.2.1 = true := (hconn i).mp ((connected_iff_of_iso e).mpr hGc)
   fin_cases i
@@ -2398,7 +2410,7 @@ theorem census_n3 :
     by (conv_rhs => rw [show (2 : ℕ) = (reps3.filter fun e => e.2.2.1 && !e.2.2.2.2.isEmpty).length from rfl]); convert h.2.2.1,
     by (conv_rhs => rw [show (0 : ℕ) = (reps3.filter fun e => e.2.2.1 && e.2.2.2.2.isEmpty).length from rfl]); convert h.2.2.2,
     fun G _ hGc => ?_⟩
-  obtain ⟨i, hi⟩ := hbij.2 (Quotient.mk (graphIsoSetoid 3) G)
+  obtain ⟨i, hi⟩ := hbij.2 (Quotient.mk (graphIsoSetoid 3) ⟨G⟩)
   obtain ⟨e⟩ := Quotient.exact hi
   have hcb : (reps3[i]).2.2.1 = true := (hconn i).mp ((connected_iff_of_iso e).mpr hGc)
   have hall : ∀ x ∈ reps3, x.2.2.1 = true → x.2.2.2.2.isEmpty = false := by decide
@@ -2428,7 +2440,7 @@ theorem census_n4 :
     by (conv_rhs => rw [show (4 : ℕ) = (reps4.filter fun e => e.2.2.1 && !e.2.2.2.2.isEmpty).length from rfl]); convert h.2.2.1,
     by (conv_rhs => rw [show (2 : ℕ) = (reps4.filter fun e => e.2.2.1 && e.2.2.2.2.isEmpty).length from rfl]); convert h.2.2.2,
     fun G _ hGc => ?_⟩
-  obtain ⟨i, hi⟩ := hbij.2 (Quotient.mk (graphIsoSetoid 4) G)
+  obtain ⟨i, hi⟩ := hbij.2 (Quotient.mk (graphIsoSetoid 4) ⟨G⟩)
   obtain ⟨e⟩ := Quotient.exact hi
   dsimp only at e
   have hcb : (reps4[i]).2.2.1 = true := (hconn i).mp ((connected_iff_of_iso e).mpr hGc)
@@ -2460,7 +2472,7 @@ theorem census_n5 :
     by (conv_rhs => rw [show (20 : ℕ) = (reps5.filter fun e => e.2.2.1 && !e.2.2.2.2.isEmpty).length from rfl]); convert h.2.2.1,
     by (conv_rhs => rw [show (1 : ℕ) = (reps5.filter fun e => e.2.2.1 && e.2.2.2.2.isEmpty).length from rfl]); convert h.2.2.2,
     fun G _ hGc => ?_⟩
-  obtain ⟨i, hi⟩ := hbij.2 (Quotient.mk (graphIsoSetoid 5) G)
+  obtain ⟨i, hi⟩ := hbij.2 (Quotient.mk (graphIsoSetoid 5) ⟨G⟩)
   obtain ⟨e⟩ := Quotient.exact hi
   dsimp only at e
   have hcb : (reps5[i]).2.2.1 = true := (hconn i).mp ((connected_iff_of_iso e).mpr hGc)
@@ -2498,7 +2510,7 @@ theorem census_n6 :
     by (conv_rhs => rw [show (107 : ℕ) = (reps6.filter fun e => e.2.2.1 && !e.2.2.2.2.isEmpty).length from rfl]); convert h.2.2.1,
     by (conv_rhs => rw [show (5 : ℕ) = (reps6.filter fun e => e.2.2.1 && e.2.2.2.2.isEmpty).length from rfl]); convert h.2.2.2,
     fun G _ hGc => ?_⟩
-  obtain ⟨i, hi⟩ := hbij.2 (Quotient.mk (graphIsoSetoid 6) G)
+  obtain ⟨i, hi⟩ := hbij.2 (Quotient.mk (graphIsoSetoid 6) ⟨G⟩)
   obtain ⟨e⟩ := Quotient.exact hi
   dsimp only at e
   have hcb : (reps6[i]).2.2.1 = true := (hconn i).mp ((connected_iff_of_iso e).mpr hGc)
@@ -2513,16 +2525,16 @@ theorem census_n6 :
 
 /-! ## Section 4: The 5 Connected Cubic Graphs on 8 Vertices -/
 
-theorem unlabeledConnCubic8_sound (G H : SimpleGraph (Fin 8)) (h : (graphIsoSetoid 8).r G H) :
-    (G.Connected ∧ @SimpleGraph.IsRegularOfDegree (Fin 8) G (fun v => @Subtype.fintype _ _ (Classical.decPred _) _) 3) =
-    (H.Connected ∧ @SimpleGraph.IsRegularOfDegree (Fin 8) H (fun v => @Subtype.fintype _ _ (Classical.decPred _) _) 3) := by
+theorem unlabeledConnCubic8_sound (G H : LabeledGraph 8) (h : (graphIsoSetoid 8).r G H) :
+    (G.val.Connected ∧ @SimpleGraph.IsRegularOfDegree (Fin 8) G.val (fun v => @Subtype.fintype _ _ (Classical.decPred _) _) 3) =
+    (H.val.Connected ∧ @SimpleGraph.IsRegularOfDegree (Fin 8) H.val (fun v => @Subtype.fintype _ _ (Classical.decPred _) _) 3) := by
   rcases h with ⟨e⟩
   classical
   exact propext ⟨fun ⟨h1, h2⟩ => ⟨(connected_iff_of_iso e).mp h1, (isRegularOfDegree_iff_of_iso e).mp h2⟩,
                  fun ⟨h1, h2⟩ => ⟨(connected_iff_of_iso e).mpr h1, (isRegularOfDegree_iff_of_iso e).mpr h2⟩⟩
 
 def UnlabeledConnCubic8 : UnlabeledGraph 8 → Prop :=
-  Quotient.lift (fun G => G.Connected ∧ @SimpleGraph.IsRegularOfDegree (Fin 8) G (fun v => @Subtype.fintype _ _ (Classical.decPred _) _) 3)
+  Quotient.lift (fun G => G.val.Connected ∧ @SimpleGraph.IsRegularOfDegree (Fin 8) G.val (fun v => @Subtype.fintype _ _ (Classical.decPred _) _) 3)
     unlabeledConnCubic8_sound
 
 private def totalTri {n : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.Adj] : ℕ :=
@@ -2538,7 +2550,7 @@ theorem cubic_eight_five_classes :
     letI := Classical.decPred (fun q : UnlabeledGraph 8 => UnlabeledConnCubic8 q ∧ UnlabeledIsType2 q)
     (Finset.univ.filter UnlabeledConnCubic8).card = 5 ∧
     (Finset.univ.filter fun q : UnlabeledGraph 8 => UnlabeledConnCubic8 q ∧ UnlabeledIsType2 q) =
-      {Quotient.mk (graphIsoSetoid 8) (MobiusLadder 4)} ∧
+      {Quotient.mk (graphIsoSetoid 8) ⟨MobiusLadder 4⟩} ∧
     IsConformable (MobiusLadder 4) ∧ FracTotalEq (MobiusLadder 4) 4 := by
   let reps : Fin 5 → SimpleGraph (Fin 8) :=
     ![Cubic8A, Cubic8B, Cubic8C, PrismGraph 4, MobiusLadder 4]
@@ -2631,7 +2643,7 @@ theorem cubic_eight_five_classes :
   have htM : totalTri (MobiusLadder 4) = 0 := by decide
   have hQt1 : IsType1 (PrismGraph 4) := prism_type1_of_ne_five (n := 4) (by omega) (by omega)
   have hMt2 : IsType2 (MobiusLadder 4) := m8_stratum_iv_witness.2.2.2.2.2.2
-  have hrep_inj : Function.Injective (fun i : Fin 5 => Quotient.mk (graphIsoSetoid 8) (reps i)) := by
+  have hrep_inj : Function.Injective (fun i : Fin 5 => Quotient.mk (graphIsoSetoid 8) ⟨reps i⟩) := by
     intro i j heq
     obtain ⟨e⟩ := Quotient.exact heq
     fin_cases i <;> fin_cases j <;> dsimp [reps] at e ⊢
@@ -2660,9 +2672,9 @@ theorem cubic_eight_five_classes :
       | (exfalso; exact hMt2.1 ((isType1_iff_of_iso e).mpr hQt1))
   classical
   have hset_eq : (Finset.univ.filter UnlabeledConnCubic8) =
-      Finset.univ.image (fun i : Fin 5 => Quotient.mk (graphIsoSetoid 8) (reps i)) := by
+      Finset.univ.image (fun i : Fin 5 => Quotient.mk (graphIsoSetoid 8) ⟨reps i⟩) := by
     ext q
-    refine Quotient.inductionOn q fun G => ?_
+    refine Quotient.inductionOn q fun ⟨G⟩ => ?_
     simp only [Finset.mem_filter, Finset.mem_univ, true_and, Finset.mem_image]
     constructor
     · rintro ⟨hGc, hGr⟩
@@ -2683,9 +2695,9 @@ theorem cubic_eight_five_classes :
   have hcard5 : (Finset.univ.filter UnlabeledConnCubic8).card = 5 := by
     rw [hset_eq, Finset.card_image_of_injective _ hrep_inj, Finset.card_univ, Fintype.card_fin]
   have huniq : (Finset.univ.filter fun q : UnlabeledGraph 8 => UnlabeledConnCubic8 q ∧ UnlabeledIsType2 q) =
-      {Quotient.mk (graphIsoSetoid 8) (MobiusLadder 4)} := by
+      {Quotient.mk (graphIsoSetoid 8) ⟨MobiusLadder 4⟩} := by
     ext q
-    refine Quotient.inductionOn q fun G => ?_
+    refine Quotient.inductionOn q fun ⟨G⟩ => ?_
     simp only [Finset.mem_filter, Finset.mem_univ, true_and, Finset.mem_singleton]
     constructor
     · rintro ⟨⟨hGc, hGr⟩, hGt2⟩
@@ -3385,7 +3397,7 @@ theorem paper_census :
      letI := Classical.decPred (fun q : UnlabeledGraph 8 => UnlabeledConnCubic8 q ∧ UnlabeledIsType2 q)
      (Finset.univ.filter UnlabeledConnCubic8).card = 5 ∧
      (Finset.univ.filter fun q : UnlabeledGraph 8 => UnlabeledConnCubic8 q ∧ UnlabeledIsType2 q) =
-       {Quotient.mk (graphIsoSetoid 8) (MobiusLadder 4)} ∧
+       {Quotient.mk (graphIsoSetoid 8) ⟨MobiusLadder 4⟩} ∧
      IsConformable (MobiusLadder 4) ∧ FracTotalEq (MobiusLadder 4) 4) ∧
     ((ChiEdgeEq PetersenGraph 4 ∧ ChiTotalEq PetersenGraph 4) ∧
      (ChiEdgeEq BridgedCubic10 4 ∧ ChiTotalEq BridgedCubic10 4) ∧
@@ -3489,7 +3501,7 @@ theorem paper_census_full :
      letI := Classical.decPred (fun q : UnlabeledGraph 8 => UnlabeledConnCubic8 q ∧ UnlabeledIsType2 q)
      (Finset.univ.filter UnlabeledConnCubic8).card = 5 ∧
      (Finset.univ.filter fun q : UnlabeledGraph 8 => UnlabeledConnCubic8 q ∧ UnlabeledIsType2 q) =
-       {Quotient.mk (graphIsoSetoid 8) (MobiusLadder 4)} ∧
+       {Quotient.mk (graphIsoSetoid 8) ⟨MobiusLadder 4⟩} ∧
      IsConformable (MobiusLadder 4) ∧ FracTotalEq (MobiusLadder 4) 4) ∧
     ((PetersenGraph.IsRegularOfDegree 3 ∧ ChiEdgeEq PetersenGraph 4 ∧ ChiTotalEq PetersenGraph 4) ∧
      (BridgedCubic10.Connected ∧ BridgedCubic10.IsRegularOfDegree 3 ∧

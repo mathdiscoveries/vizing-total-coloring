@@ -13,10 +13,9 @@ project:
     auxiliary fan peeling alongside a Kempe-distance-2 counterexample; and establishes separating
     families G*_Delta and H*_Delta for equitable and list total coloring. Pure-kernel Lean 4.35 +
     Mathlib formalization covering all 11 of 11 main theorems, all 9 of 9 abstract claims, and 29
-    of 30 total preprint claims (373 audited declarations, 86 compared theorems, zero sorry, zero
-    native_decide, standard axioms only). The Total Coloring Conjecture stays open. Unrefereed
-    AI-assisted work directed by Tyler B. Hughes. Companion paper and verification archive:
-    https://mathdiscoveries.org/results/vizing-total-coloring.
+    of 30 total preprint claims (86 compared theorems; 427 declarations explicitly listed in
+    VizingTotal/Verify.lean axiom-checked). The Total Coloring Conjecture stays open. Unrefereed.
+    https://mathdiscoveries.org/results/vizing-total-coloring
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -25,7 +24,7 @@ project:
 
 classification:
   arxiv: ["math.CO"]
-  msc2020: ["05C15", "05C72", "05C70", "68V20"]
+  msc2020: ["05C15", "05C72", "05C70"]
 
 sources:
   - title: "Partial Results on Total Coloring: Möbius Ladders, Prisms, Dense Bipartite Graphs, and Separating Families"
@@ -37,11 +36,12 @@ sources:
     relationship: formalizes
     author_endorsement: participated
     note: >-
-      Companion Draft 2 preprint. Covers 11/11 main theorems, 9/9 abstract claims, and 29/30 total
-      claims in pure-kernel Lean 4 (86 compared theorems in this repository; 373 audited
-      declarations in the companion verification archive's VizingTotal.VerifyDraft2). Only secondary
-      proposition prop:auxcensus remains externally certified. Generated and checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the
-      proof.
+      Companion version 2 preprint. Covers 11/11 main theorems, 9/9 abstract claims, and 29/30 total
+      claims in pure-kernel Lean 4 (86 compared theorems in this repository; 427
+      declarations explicitly listed in VizingTotal/Verify.lean axiom-checked). Only secondary
+      proposition prop:auxcensus remains externally certified (its external certificate is not
+      pinned in this repository). Generated and checked by AI systems.
+      No human mathematician has yet refereed the proof.
 
   - title: "total-coloring-lean: Lean 4 formalization of peel certificates and auxiliary classes for total coloring"
     authors:
@@ -53,24 +53,32 @@ sources:
     relationship: background
     note: "Prior Lean 4 formulation of independent-seed peel certificates and auxiliary classes built upon in this formalization."
 
-  - title: "The list total colouring conjecture is false"
-    authors:
-      - "Jonathan A. Noel"
-    id: "https://arxiv.org/abs/2609.38417"
-    type: paper
-    location: "https://arxiv.org/abs/2609.38417"
-    relationship: background
-    note: "Constructed the 20-vertex cubic counterexample to the List Total Colouring Conjecture, formalized here as G_3^* in VizingTotal.DeltaSeparation and generalized to G_Delta^* for all Delta >= 3."
+related_formalizations:
+  - id: "https://doi.org/10.5281/zenodo.23452514"
+    relationship: builds-on
+    note: >-
+      Le Chen and Songling Shan's total-coloring-lean (v0.2.0, Lean 4.32) defines
+      IndependentSeedPeelCertificate and IsAuxiliaryClassMember, proves chi''(G) <= Delta + 3
+      for |V| <= 2 Delta and (D + 2)-rainbow edge coloring on A_D, and leaves existence of
+      peel certificates and the (D + 1)-palette on A_D open. This package builds on those
+      independent-seed peel and auxiliary-class formulations (re-implemented in Lean 4.35) to
+      characterize peel certificates, prove |M| = 1 rainbow fan peeling with a Kempe-distance-2
+      counterexample, and establish separate fractional/total coloring results for Mobius
+      ladders, prisms, dense bipartite graphs, and separating families.
 
 status:
   scope: >-
-    All 86 compared theorems in comparator.json (and all VizingTotal modules in this repository)
-    compile cleanly under leanprover/lean4:v4.35.0 with Mathlib, zero sorry, zero native_decide,
-    and only standard axioms [propext, Classical.choice, Quot.sound]; all 373 public declarations
-    of the companion manuscript snapshot are axiom-audited in the downloadable verification archive
-    at mathdiscoveries.org. sorry_count does not count the sorry bodies of the statements in
-    Challenge.lean, which Solution.lean proves. Secondary proposition prop:auxcensus stays
-    externally certified.
+    The VizingTotal library and Solution.lean, which proves all 86 compared theorems listed in
+    comparator.json, compile under leanprover/lean4:v4.35.0 with Mathlib. The 427 declarations
+    explicitly listed in VizingTotal/Verify.lean (public theorems and lemmas, separate from the
+    library's definitions and structures and from VizingTotal/Sanity.lean) were checked with
+    #print axioms: zero sorry, zero native_decide, and only the standard axioms [propext,
+    Classical.choice, Quot.sound]. Challenge.lean intentionally states the compared theorems with
+    sorry placeholders, as the Palomar Comparator interface requires; sorry_count excludes those
+    placeholders, which Solution.lean proves. Comparator checks Solution.lean against
+    Challenge.lean when the package is replayed after submission. Secondary proposition
+    prop:auxcensus stays externally certified (its external certificate is not pinned in this
+    repository).
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -79,29 +87,27 @@ automation:
   methods:
     - method: agent
       models: []
-      framework: "AI systems built and directed by Tyler B. Hughes"
-      tool_setup: "AI systems produced the proofs and Lean 4.35 formalization; independent review agents audited statement fidelity (cross-family for the 12 Draft 2 backfill claims; unrecorded formalizer family for the 17 Draft 1 claims) and the companion manuscript."
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel formalization."
   spend_usd: "not tracked"
-  notes: "AI systems built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
-
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 fidelity:
-  divergences: "None on the 11 main theorems or 9 abstract claims; secondary proposition prop:auxcensus (auxiliary-class census for D <= 5 across 44,647 labeled edge-maximal members and 473,088 Kempe-distance colorings) remains discharged by an external deterministic certificate outside Lean."
+  divergences: "None on the 11 main theorems or 9 abstract claims; secondary proposition prop:auxcensus (auxiliary-class census for D <= 5 across 44,647 labeled edge-maximal members and 473,088 Kempe-distance colorings) remains discharged by an external deterministic certificate outside Lean (not pinned in this repository)."
 
 review:
-  status: agent-reviewed
-  reviewers:
-    - "AI review agents directed by Tyler B. Hughes"
+  status: unchecked
+  reviewers: []
   notes: >-
-    All 29 Lean-proved claims passed statement-fidelity audits (12 Draft 2 backfill claims audited
-    cross-family by Anthropic against Google formalizer; 17 Draft 1 claims with unrecorded
-    formalizer family) and axiom verification across all 86 compared theorems in Palomar CI plus
-    373/373 declarations in the companion verification archive's VerifyDraft2 receipt. No human
-    mathematician has yet refereed the proof.
+    Locally checked via lake build, the Lean 4.35 kernel, and VizingTotal/Verify.lean, which
+    checks the 427 declarations it explicitly lists (zero sorry, zero native_decide, standard
+    axioms only). The 86 compared theorems are packaged for Palomar Comparator, which checks
+    Solution.lean against Challenge.lean after submission.
+    No human mathematician has yet refereed the proof.
 
 alignment:
   namespace: "VizingTotal"
@@ -452,4 +458,4 @@ alignment:
       module: "Solution"
       status: proved
 
-acknowledgements: "Built on Lean 4 and Mathlib; peel certificate and auxiliary class formulations build on Chen and Shan's total-coloring-lean (Zenodo 10.5281/zenodo.23452514), and the Delta = 3 case of G_Delta^* formalizes and generalizes Jonathan A. Noel's 20-vertex cubic counterexample to the List Total Colouring Conjecture (arXiv:2609.38417)."
+acknowledgements: "Built on Lean 4 and Mathlib; peel certificate and auxiliary class formulations build on Chen and Shan's total-coloring-lean (Zenodo 10.5281/zenodo.23452514)."

@@ -11,7 +11,7 @@ import Mathlib.Tactic
 /-!
 # Theorem 1.3: Universal Chiral Potential & Five-Exception Möbius Frobenius Law (`VizingTotal.MobiusFrobenius`)
 
-Formalizes Prong 1 (`Theorem 1.3`) of Pod 30 (`m1-report.md` §3) unconditionally for every
+Formalizes the Möbius ladder chiral potential and five-exception Frobenius law unconditionally for every
 cubic Möbius ladder $M_{2k}$ ($k \ge 2$):
 
 - **Graph construction**: `MobiusLadder k : SimpleGraph (Fin (2 * k))` with rim $2k$-cycle

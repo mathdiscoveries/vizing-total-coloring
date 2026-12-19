@@ -23,7 +23,7 @@ import Mathlib.Tactic
 /-!
 # Core Total-Graph Framework, Theorem 1.1, and Theorem 1.2 (`VizingTotal.Basic`)
 
-Foundational Mathlib `SimpleGraph` definitions and unconditional theorems for Pod 30
+Foundational Mathlib `SimpleGraph` definitions and unconditional theorems for total coloring
 (`vizing-total-coloring`):
 
 - **Total graph $T(G)$, total matchings, total colorings, and fractional LP duality**:

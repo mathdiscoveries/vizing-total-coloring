@@ -12,7 +12,7 @@ import VizingTotal.IndependentSeedBarrier
 /-!
 # Theorem 2.3: $K_{\Delta-1,\Delta}$ Forcing & All-Degree Regular Family $G_\Delta^*$ (`VizingTotal.DeltaSeparation`)
 
-Formalizes Prong 2 (`Theorem 2.3`) of Pod 30 (`m1-report.md` §4) unconditionally for every
+Formalizes the $K_{\Delta-1,\Delta}$ forcing and regular separating family theorem unconditionally for every
 degree $\Delta \ge 3$ (and Lemma (a) for every $\Delta \ge 2$):
 
 - **Theorem 2.3(a) (`k_pred_succ_monochromatic_forcing`)**: In every proper $(\Delta+1)$-total

@@ -3,15 +3,19 @@ Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
 -/
 module
 
-public import VizingTotal
+public import VizingTotal.Basic
+public import VizingTotal.MobiusFrobenius
+public import VizingTotal.IndependentSeedBarrier
+public import VizingTotal.DeltaSeparation
+public import VizingTotal.AuxiliaryKempe
 
 import Mathlib.Tactic
 
 /-!
 # Statements behind the governed Draft 1 paper (`VizingTotal.PaperDraft1`)
 
-This file is additive: it changes no declaration of the five modules imported by
-`VizingTotal`. Each `paper_*` theorem is a conjunction of statements proved there,
+This file is additive: it changes no declaration of the five base modules imported
+above. Each `paper_*` theorem is a conjunction of statements proved there,
 gathered in the exact form printed as one numbered statement of the paper
 `papers/vizing-total-coloring/draft1`, together with three short extensions
 (`fractional_ge_omegaTotal`, `crownGraph_two_fracTotalEq`,

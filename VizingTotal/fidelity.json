@@ -1,0 +1,1237 @@
+{
+  "schema_version": 2,
+  "target": "VizingTotal",
+  "spec_module": "Challenge",
+  "sources_sha256": "4070f77be30f58e5009ea21b164903709654f91dbcb545abb6bef59aad814573",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "claims": [
+    {
+      "claim_id": "thm_mobius",
+      "informal_statement": "Let k >= 2 and let M_2k be the Mobius ladder on Z_2k, in which x is adjacent to x + 1, x - 1 and x + k. Then (i) the largest total matching of M_2k has floor((4k - 1)/3) elements; (ii) some fractional total coloring of M_2k has weight m(k) and every one has weight at least m(k), where m(k) = 5 for k in {2, 3}, m(5) = 25/6, m(6) = 30/7, m(9) = 45/11 and m(k) = 4 for every other k; and m(k) > 4 exactly when k is in {2, 3, 5, 6, 9}; (iii) k is not in {2, 3, 5, 6, 9} exactly when k = 4a + 3b for some integers a >= 1 and b >= 0; (iv) M_2k is of Type 2.",
+      "lean_theorem": "VizingTotal.paper_mobius",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_mobius_nonvacuous",
+      "justification": "The half-turn and the two cyclic steps act on 2k vertices. At k ≥ 2 the natural quotient is precisely floor((4k−1)/3). The five exceptional inputs, each rational value, both directions of the semigroup test, attainment, the lower bound and Type 2 all appear. Natural a ≥ 1 and b represent exactly the allowed integers. Sanity instantiates the premises with k=2.",
+      "lean_statement_sha256": "2a51ba754d882a0810309f17326872c4cb98127b9ccb9fc6ff283f0d9771efc2"
+    },
+    {
+      "claim_id": "thm_prism",
+      "informal_statement": "Let n >= 3 and let Y_n be the prism C_n x K_2. Its largest total matching has floor(4n/3) elements. If n != 5 then the fractional total chromatic number and the total chromatic number of Y_n both equal 4, so Y_n is of Type 1; Y_5 has fractional total chromatic number 25/6 and total chromatic number 5. In particular the ceiling of the fractional total chromatic number equals the total chromatic number for every n >= 3.",
+      "lean_theorem": "VizingTotal.paper_prism",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_prism_nonvacuous",
+      "justification": "The two n-cycles and corresponding rungs require n ≥ 3. The matching size uses floor(4n/3). The branches give 4 and 4 away from 5, and 25/6 and 5 at 5. The ceiling is taken in the integers and the witnesses are optima. Sanity instantiates the premises with n=3.",
+      "lean_statement_sha256": "b451cc1b482b90966ee49e3a1d5d0894f4d9da2a3280fcc99ce359e3e6f76863"
+    },
+    {
+      "claim_id": "thm_twofactor",
+      "informal_statement": "Let n >= 3, let F be a 2-factor of K_{n,n} that contains no 4-cycle, and let G = K_{n,n} - F. Then G is of Type 2, its total chromatic number is n = Delta(G) + 2, every total matching of G has at most n + 1 elements, and its fractional total chromatic number is at least n^2/(n + 1).",
+      "lean_theorem": "VizingTotal.paper_twofactor",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_twofactor_nonvacuous",
+      "justification": "The factor is a spanning degree-two subgraph of the specified balanced complete bipartite graph. Prohibiting all four cross pairs on two distinct vertices per side excludes exactly the 4-cycles. The remainder is (n−2)-regular on a nonempty type, so its maximum degree plus two is n. The matching maximum and universal rational bound have the stated directions. Sanity instantiates the premises with the Hamiltonian 6-cycle at n=3, a square-free spanning 2-factor.",
+      "lean_statement_sha256": "6a17f4dd62dcd7b662b84be090365157ef5a631700be219ba83c9b4008e4d158"
+    },
+    {
+      "claim_id": "thm_c2n",
+      "informal_statement": "For every n >= 4 and every Hamiltonian cycle C of K_{n,n}, the fractional total chromatic number of K_{n,n} - C is n^2/(n + 1).",
+      "lean_theorem": "VizingTotal.paper_c2n",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_c2n_nonvacuous",
+      "justification": "A connected spanning 2-factor on the two n-element sides is precisely a Hamiltonian cycle here. The result is uniform in the input cycle, with attainment and lower bound n²/(n+1). The integral value and Type 2 are extra consequences. Sanity instantiates the premises with the standard alternating 8-cycle at n=4, with explicit reachability to all eight labels.",
+      "lean_statement_sha256": "0ac97dfe76f274a94e6d943bd2e98458e17fe953fb9754fe5778b1fc72af3533"
+    },
+    {
+      "claim_id": "thm_nstar",
+      "informal_statement": "Every regular graph on at most 7 vertices has total chromatic number equal to the ceiling of its fractional total chromatic number. The Mobius ladder M_8 is cubic, has fractional total chromatic number 4 and total chromatic number 5, and is the only connected cubic graph on 8 vertices of Type 2. Hence 8 is the least order of a regular graph whose total chromatic number exceeds the ceiling of its fractional total chromatic number.",
+      "lean_theorem": "VizingTotal.paper_nstar",
+      "fidelity": "exact",
+      "justification": "The regular-graph quantifier includes order zero and every r. At order eight the exhibited connected cubic graph has optima 4 and 5, hence is Type 2. Every other connected cubic is Type 1 up to relabeling onto eight labels. These clauses yield minimal order for a positive gap without restricting the small-order result to connected graphs.",
+      "lean_statement_sha256": "138d1567b75d65f10931a0584e1d8295c95301d4ff8c42b7b9148bb1afa39dfb"
+    },
+    {
+      "claim_id": "thm_peel",
+      "informal_statement": "For every finite simple graph G: (i) for every independent set A and every natural number q, a peel certificate for (G, A, q) exists if and only if G[V \\ A] is strictly f-degenerate for f(v) = q - d_G(v), subtraction truncated at 0; (ii) if a peel certificate for (G, A, Delta(G) + 1) exists for some A, then the vertices of degree Delta(G) induce a bipartite graph; (iii) if G has a closed walk of odd length all of whose vertices have degree Delta(G), then no set A has a peel certificate for (G, A, Delta(G) + 1).",
+      "lean_theorem": "VizingTotal.paper_peel",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_peel_nonvacuous",
+      "justification": "The ordering covers the entire complement without repeats. The same strict later-neighbor inequality and truncated natural difference occur in the subset criterion. The core coloring is constrained only on core edges. Cyclic indexing closes an odd walk and permits repeats, as required. Sanity instantiates the premises with the Petersen graph.",
+      "lean_statement_sha256": "62eba75f5614490049bbd9e6828073abf241dd9b53abe64dc27937f07632f665"
+    },
+    {
+      "claim_id": "thm_fanpeel",
+      "informal_statement": "Let D >= 3, let H be a finite simple graph with Delta(H) <= D, let v_0 be a vertex of degree at most D - 1, and let xy be an edge with x, y outside N[v_0]. Let M' be a maximal matching of H - {v_0, x, y} and M_c = {xy} + M'. Then the vertices of degree D in H - M_c are pairwise non-adjacent, H - M_c has a proper D-edge coloring, and the color D on M_c completes a proper (D + 1)-edge coloring of H that is rainbow on the edges at v_0 together with xy. In particular every member (H, J) of the auxiliary class A_D with |M| = 1 has a proper (D + 1)-edge coloring rainbow on J.",
+      "lean_theorem": "VizingTotal.paper_fanpeel_full",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_fanpeel_full_nonvacuous",
+      "justification": "The edge endpoints are distinct from and nonadjacent to the center. Maximality is tested after excluding the three vertices. The conclusion supplies a proper residual D-coloring, extends every such coloring by the last color while retaining all old values, and includes the independent degree-D vertices and the one-matching-edge auxiliary corollary. Sanity instantiates the premises with the five-vertex auxiliary example at D=3.",
+      "lean_statement_sha256": "a8863301e4b7a4719b590cc4696fe8e695b099b88e846f1f023a88c44d9fa577"
+    },
+    {
+      "claim_id": "thm_kempe",
+      "informal_statement": "Let H be the graph on {0, 1, 2, 3, 4} with the 7 edges 01, 02, 34, 13, 14, 23, 24 and J = {01, 02, 34}. Then (H, J) is in the auxiliary class A_3 with center 0, and the proper 4-edge coloring psi with the colors 0, 1, 0, 2, 3, 3, 2 on these edges in this order is not rainbow on J. For every two colors a, b and every Kempe-closed set S of psi for a, b, the coloring obtained by swapping a and b on S is not rainbow on J; and two successive Kempe changes give a proper 4-edge coloring that is rainbow on J.",
+      "lean_theorem": "VizingTotal.kempe_dist_eq_two_counterexample",
+      "fidelity": "exact",
+      "justification": "The listed seven edges and the default color on 24 reproduce the specified example. Closure is relative to the current coloring at both steps. The universal first-step obstruction even covers unions of components. For a single-component interpretation, the implementation exhibits the connected pair {02,24} followed by the singleton {01}.",
+      "lean_statement_sha256": "e846c171dad17f636944c873ec19d5fe399ef51720df0d9e94daf4c0fa9c2e6c"
+    },
+    {
+      "claim_id": "thm_gdelta",
+      "informal_statement": "For every Delta >= 3 the graph G*_Delta has (Delta + 1)(2 Delta - 1) vertices, is Delta-regular and connected, has no triangle and contains a 4-cycle; it is of Type 1 and its fractional total chromatic number is Delta + 1. In every proper (Delta + 1)-total coloring some color c* is given to every private vertex and every cross edge, twice the size of its class is (Delta + 1)(3 Delta - 2), every other class has Delta(Delta + 1) elements, and every other class is smaller than the class of c* by at least 2. G*_Delta has no equitable (Delta + 1)-total coloring, and some assignment of lists of size Delta + 1 admits no proper total coloring from the lists.",
+      "lean_theorem": "VizingTotal.paper_gDeltaStar",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_gDeltaStar_nonvacuous",
+      "justification": "The Δ+1 copies have Δ−1 private vertices each and Δ terminals joined externally by transposition. The four-cycle inequalities exclude opposite coincidences and adjacency excludes the rest. The theorem includes all counts, connectivity, girth clauses, both optima/feasibility claims as specified, universal forcing, the two class-size formulas, the gap of two and a failing list assignment. Sanity instantiates the premises with Δ=3.",
+      "lean_statement_sha256": "10ed375d1b9efdf30372aae9ede214cebe36b21fe529891b82f7c0b11bc3fd30"
+    },
+    {
+      "claim_id": "thm_gdeltaequitable",
+      "informal_statement": "For every Delta >= 3 the equitable total chromatic number of G*_Delta is Delta + 2. For odd Delta there is an equitable (Delta + 2)-total coloring whose classes all have (Delta + 1)(2 Delta - 1)/2 elements; for even Delta = 2q there is one with q + 1 classes of 4q^2 + q elements and q + 1 classes of 4q^2 + q - 1 elements.",
+      "lean_theorem": "VizingTotal.paper_gDeltaStar_equitable",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_gDeltaStar_equitable_nonvacuous",
+      "justification": "The equitable optimum excludes every smaller palette. For odd Δ the product is even, so division by two is exact. At Δ=2q≥4 the two cardinals are distinct, have multiplicity q+1 each, and exhaust the palette. Sanity instantiates the premises with Δ=3.",
+      "lean_statement_sha256": "89da7a416e16cff3eda12767c4cb0da6afe07144996d72ddfcae6664d264896b"
+    },
+    {
+      "claim_id": "thm_hdelta",
+      "informal_statement": "For every Delta >= 3 the graph H*_Delta is bipartite and Delta-regular, with 4 Delta - 2 vertices and Delta(2 Delta - 1) edges, and contains a 4-cycle. It is of Type 1, and in every proper (Delta + 1)-total coloring one class has 3 Delta - 2 elements and each of the other Delta classes has 2 Delta. Its equitable total chromatic number is 4 for Delta = 3 and Delta + 2 for Delta >= 4, and its list total chromatic number is Delta + 2 for Delta >= 5. For Delta = 4, every list assignment that gives all elements of B_0 one list of 5 colors, all elements of B_1 one list of 5 colors, and each cross edge any list of 5 colors admits a proper total coloring from the lists.",
+      "lean_theorem": "VizingTotal.paper_hDeltaStar",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_hDeltaStar_nonvacuous",
+      "justification": "Two blocks of Δ−1 private and Δ terminal vertices are joined by corresponding terminals. Both part and edge counts, a proper 2-coloring, regularity, a genuine 4-cycle, Type 1 and the forced sizes are explicit. The equitable cases cover 3 and ≥4, the general list optimum starts at 5, and the block-uniform 5-list assertion at 4 leaves cross-edge lists free. Sanity instantiates the premises with Δ=3.",
+      "lean_statement_sha256": "f540cf79043241551671d65cb6483361c52e58dcf360f87f00b65b3574852ad4"
+    },
+    {
+      "claim_id": "prop_clique",
+      "informal_statement": "Let G have at least one vertex. If Delta(G) = 1, the largest clique of the total graph T(G) has 3 elements; otherwise it has Delta(G) + 1 elements. Every fractional total coloring of G has weight at least the clique number of T(G).",
+      "lean_theorem": "VizingTotal.paper_clique",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_clique_nonvacuous",
+      "justification": "Nonempty vertices exclude the empty maximum-degree-zero exception. Both degree branches occur and the clique maximum is a lower bound for every feasible weight. Sanity instantiates the premises with the Petersen graph with vertex 0.",
+      "lean_statement_sha256": "3e98763c34888cd3cdfd6e1bc5c10c190287f6db464c124a4717a52684a44022"
+    },
+    {
+      "claim_id": "prop_defdual",
+      "informal_statement": "Let G have n >= 1 vertices and m edges. Every fractional total coloring of G has weight at least 1 + 2m/n and at least Delta(G) + 1 - def(G)/n. If G is r-regular, every fractional total coloring has weight at least r + 1, and it has weight exactly r + 1 if and only if it covers every element with weight exactly 1 and every set of nonzero weight is a star-saturated total matching.",
+      "lean_theorem": "VizingTotal.paper_deficiency_dual",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_deficiency_dual_nonvacuous",
+      "justification": "The nonempty vertex set gives a positive rational denominator. Both bounds quantify over every feasible weighting. For regular graphs equality requires exact coverage at each element and support on independent sets meeting each vertex star, equivalently the selected vertices and disjoint edge endpoints cover all vertices. Sanity instantiates the premises with the five-vertex Kempe graph with vertex 0.",
+      "lean_statement_sha256": "d7c41c20c7c4cee10d00f75b8bd1199ae26e34fcb68831dfda34e903a1dd6a9d"
+    },
+    {
+      "claim_id": "prop_conformable",
+      "informal_statement": "Every graph of Type 1 is conformable.",
+      "lean_theorem": "VizingTotal.paper_conformable",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_conformable_nonvacuous",
+      "justification": "The premise supplies a proper maximum-degree-plus-one total coloring. The conclusion requires a proper vertex coloring and counts parity-mismatched classes across the whole palette, including unused colors, against total deficiency. Sanity instantiates the premises with the complement of a triangle plus a disjoint square on seven vertices, with a Type 1 coloring.",
+      "lean_statement_sha256": "c7e73f75c68d95d06a13cbec5abc14339dc9fd18a1246d40b790847b3eadcf2c"
+    },
+    {
+      "claim_id": "prop_bipartite",
+      "informal_statement": "Let k <= n and let G be an (n - k)-regular graph on two disjoint copies of an n-element set whose edges all join the two copies. Every total matching of G has at most n + k elements, and if n >= 1 every fractional total coloring has weight at least n(n - k + 2)/(n + k). For n >= 1, K_{n,n} is of Type 2 and has fractional total chromatic number n + 2; the crown Cr_2 is of Type 2 and has fractional total chromatic number 3; for n >= 3 the crown Cr_n is of Type 1 and has fractional total chromatic number n.",
+      "lean_theorem": "VizingTotal.paper_bipartite",
+      "fidelity": "exact",
+      "justification": "The general matching inequality includes n=0 and k≤n makes subtraction exact. Only the fractional bound adds n≥1, making n+k positive. The complete bipartite and crown specializations include n=1 for the former, n=2 and n≥3 separately for crowns.",
+      "lean_statement_sha256": "66f15c2549ba9c601eee89749c902c63f30522e870d1538354fac045f067c7b9"
+    },
+    {
+      "claim_id": "prop_complete",
+      "informal_statement": "For every r >= 0 the complete graph K_{2r+1} is of Type 1, and for every r >= 1 the complete graph K_{2r} is of Type 2.",
+      "lean_theorem": "VizingTotal.paper_complete",
+      "fidelity": "exact",
+      "justification": "Odd order is 2r+1 for all natural r including zero. Even order is 2r with r≥1. The top simple graph has every off-diagonal edge.",
+      "lean_statement_sha256": "2c474839366ac34f31fbec5568be5e5b216a9b725a57ad9a2b9b7030ccebd458"
+    },
+    {
+      "claim_id": "prop_c4split",
+      "informal_statement": "Let F be a 2-factor of K_{n,n} isomorphic to C_4 + C_{2n-4} and G = K_{n,n} - F. For n = 4, G is of Type 2. For n = 6 and for every odd n >= 5, G is of Type 1.",
+      "lean_theorem": "VizingTotal.paper_c4split_of_iso",
+      "fidelity": "exact",
+      "justification": "The two small indices induce a square and the remaining n−2 indices per side give one alternating cycle via a cyclic successor. Arbitrary factors isomorphic to that model are quantified. The three branches give Type 2 at four, Type 1 at six and at every odd n≥5.",
+      "lean_statement_sha256": "b2f8f57e7a6dfa59123ed8b9c302e2bf47660eafb599148cc60d38d0884cfd1e"
+    },
+    {
+      "claim_id": "lem_chiral",
+      "informal_statement": "There are exactly 39 legal steps; they join exactly 38 distinct ordered pairs of states; the legal steps of reduced weight 0 join exactly 11 distinct ordered pairs; and every legal step has reduced weight at most 0.",
+      "lean_theorem": "VizingTotal.paper_chiral_table",
+      "fidelity": "exact",
+      "justification": "The enumeration ranges once over both endpoints among eight states and all five Boolean choices, then filters legality. Deduplication occurs after projection to ordered endpoints, and after the zero-weight filter for the third count. The final inequality uses signed reduced weight over all legal steps.",
+      "lean_statement_sha256": "6a1802dce4137a01dc68696ada234d4f6ab378e10678c6b78a28cd1bb1a5365a"
+    },
+    {
+      "claim_id": "prop_census",
+      "informal_statement": "Among the 207 unlabeled graphs on 2 to 6 vertices, 142 are connected; of these 133 are of Type 1 and 9 of Type 2, and each of the 9 has total chromatic number equal to the ceiling of its fractional total chromatic number; six of the 9 are not conformable (K_2, K_4, C_5, K_{3,3}, K_6 - e, K_6, with fractional total chromatic numbers 3, 5, 10/3, 5, 19/3, 7) and three are conformable (C_4, K_{3,3} - e and K_6 - (K_{1,3} + K_2), with 4, 13/3, 16/3). Of the 5 connected cubic graphs on 8 vertices exactly one, M_8, is of Type 2; it is conformable and has fractional total chromatic number 4. The Petersen graph, a cubic graph B_10 on 10 vertices with a bridge, and the Tietze graph have chromatic index 4 and total chromatic number 4, and Y_5 has total chromatic number 5.",
+      "lean_theorem": "VizingTotal.paper_census_full",
+      "fidelity": "exact",
+      "justification": "The counts 207, 142, 133 and 9 sum over isomorphism quotients at orders 2–6 with the appropriate predicates. The orderwise classification and nine representatives include all nine rational optima, zero gaps, and the six/three parity split. The order-eight Type 2 filter is a singleton inside five connected cubic classes. The named graphs have exact edge and total minima, with a deleted-edge bridge witness for the ten-vertex example.",
+      "lean_statement_sha256": "e65ba935c1b912b76e80c2a31adac70906e0f621cfaf55ce5cbf2f6add1ba813"
+    },
+    {
+      "claim_id": "prop_smallregular",
+      "informal_statement": "M_8 has 12 edges, is cubic and conformable, its largest total matching has 5 elements, its fractional total chromatic number is 4, and it is of Type 2. Y_5 has 15 edges, is cubic and conformable, its largest total matching has 6 elements, its fractional total chromatic number is 25/6, and it is of Type 2. Every regular graph on 7 vertices has degree 0, 2, 4 or 6. The edgeless graph on 7 vertices and K_7 are of Type 1. Every fractional total coloring has weight at least 7/2 for C_7, at least 4 for C_3 + C_4, and at least 21/4 for the complement of C_7; the complement of C_7 has no proper 5-total coloring; and the complement of C_3 + C_4 is of Type 1.",
+      "lean_theorem": "VizingTotal.paper_small_regular",
+      "fidelity": "exact",
+      "justification": "M₈ and the explicitly labeled five-prism have 12 and 15 edges, degrees three, conformability, independence maxima 5 and 6, optima 4 and 25/6 and Type 2. At order seven the theorem gives all four possible degrees, both endpoint graphs, the three rational lower bounds and the claimed coloring statements for the complements.",
+      "lean_statement_sha256": "e312196fc73ad02897244de1ec5dd021a257a5fc4995df45c1db407f6c7e2848"
+    },
+    {
+      "claim_id": "prop_peelregular",
+      "informal_statement": "Let G be r-regular with at least one vertex. Some set A has a peel certificate for (G, A, r + 1) if and only if G has a proper vertex 2-coloring. If moreover G is connected, then for every proper 2-coloring of G and every set A, a peel certificate for (G, A, r + 1) exists if and only if A is one of the two color classes.",
+      "lean_theorem": "VizingTotal.paper_peel_regular",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_peel_regular_nonvacuous",
+      "justification": "For a nonempty regular graph the palette is r+1 and the seed existence equivalence uses an actual two-coloring. With connectedness the equivalence is for each coloring and each seed, and allows either fiber, including an empty fiber on a singleton. Sanity instantiates the premises with the nonempty cubic Petersen graph.",
+      "lean_statement_sha256": "4d0488cf464200f3b7a51bbab29b8badb22b3538cd2c53adbffd91a44a451f0c"
+    },
+    {
+      "claim_id": "cor_peeloddcomplete",
+      "informal_statement": "For m >= 1 no set A of vertices of the cycle C_{2m+1} has a peel certificate for (C_{2m+1}, A, Delta(C_{2m+1}) + 1), and for n >= 3 no set A of vertices of K_n has a peel certificate for (K_n, A, Delta(K_n) + 1).",
+      "lean_theorem": "VizingTotal.paper_peel_odd_cycle_complete",
+      "fidelity": "exact",
+      "justification": "The cycle has 2m+1 vertices with m≥1, so the first instance is the triangle. Both graph families quantify over every seed and exclude any certificate at maximum degree plus one.",
+      "lean_statement_sha256": "431128e175a8194f7a84dc5cb01271b5e45dbd67507ae49493c8f681c5e443d2"
+    },
+    {
+      "claim_id": "prop_auxcounts",
+      "informal_statement": "Let (H, J) be in A_D with center v_0 and M the set of edges of J not at v_0. Then d_H(v_0) + |M| = D and H has 1 + d_H(v_0) + 2|M| vertices. If |M| = 0, every proper k-edge coloring of H, for any k, is rainbow on J.",
+      "lean_theorem": "VizingTotal.paper_aux_counts",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_aux_counts_nonvacuous",
+      "justification": "Membership fixes the size of J, includes the center star and covers every other vertex exactly once. Filtering J off the center gives the intended M. Both identities and rainbow injectivity for every proper coloring with M empty follow the source. Sanity instantiates the premises with the auxiliary Kempe graph with D=3, center 0 and J={01,02,34}.",
+      "lean_statement_sha256": "fc41dedacd276b6995e63e8bfc11e06b1395eb6e989c08ccd7dbeb2f123745fd"
+    },
+    {
+      "claim_id": "prop_auxmonotone",
+      "informal_statement": "Let H_1 be a subgraph of H_2 on the same vertex set, let (H_1, J) be in A_D with center v_0, and suppose Delta(H_2) <= D and every neighbor of v_0 in H_2 is a neighbor of v_0 in H_1. Then (H_2, J) is in A_D with center v_0, and if H_2 has a proper k-edge coloring rainbow on J, so has H_1.",
+      "lean_theorem": "VizingTotal.paper_aux_monotone",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_aux_monotone_nonvacuous",
+      "justification": "The edge-set inclusion preserves the underlying unordered pair. The same J is transported by its image. The center hypothesis excludes new neighbors, and the rainbow-coloring implication runs from the larger graph to the smaller. Sanity instantiates the premises with the same auxiliary Kempe graph on both sides, D=3, k=4 and the identity edge inclusion.",
+      "lean_statement_sha256": "0fdeae0d3cda0611a72a86d45eb5e4c6b1493b898c647c9a3cb66e187b4e620b"
+    },
+    {
+      "claim_id": "lem_fan",
+      "informal_statement": "Let phi be a proper coloring with colors {0, ..., k - 1} of a set F of edges of a graph, and let vw be an edge not in F. If a color is missing at v, and each vertex of {w} + {y : vy in F} has a missing color, which may differ from vertex to vertex, then the colors of F can be changed so that F together with vw is properly colored with the same k colors.",
+      "lean_theorem": "VizingTotal.vizing_fan_lemma",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.vizing_fan_lemma_nonvacuous",
+      "justification": "An option-valued function is a coloring on its some-valued domain. The missing neighbor color may depend on that neighbor. The new properly colored domain is exactly the old one plus vw, and no agreement on recolored old edges is imposed. Sanity instantiates the premises with one edge on two vertices with empty partial coloring and two available colors.",
+      "lean_statement_sha256": "c99ad57572407fd125d90b58937da1a3eeb43f0049e94eb6d28bfe2e402c89a3"
+    },
+    {
+      "claim_id": "lem_forestpeel",
+      "informal_statement": "Let (H, J) be in A_D with center v_0 and M = {x_1 y_1, e_2}. Let M_1' be a maximal matching of H - {v_0, x_1, y_1} with the edge e_2 deleted, and M_D = {x_1 y_1} + M_1'. Then the only edge of H - M_D that can join two vertices of degree D in H - M_D is e_2.",
+      "lean_theorem": "VizingTotal.paper_forestpeel",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.paper_forestpeel_nonvacuous",
+      "justification": "The two distinguished noncentral edges are distinct, and the auxiliary matching equals their pair. The maximality test excludes three vertices and the second edge. The conclusion identifies any surviving D-to-D edge with that second unordered edge without demanding its ends attain D. Sanity instantiates the premises with the graph of mask 1182211 on seven labels with D=4, center 0, distinguished off-center edges 34 and 56, and matching {15,26}.",
+      "lean_statement_sha256": "667e3da29362bd8e0c6c786cbddcd29c6f8e5a2af5d4050cb00d203dd105f904"
+    },
+    {
+      "claim_id": "lem_forcing",
+      "informal_statement": "Let Delta >= 2 and let psi be a proper total coloring of K_{Delta-1,Delta}, with sides P of Delta - 1 vertices and T of Delta vertices, by a set C of Delta + 1 colors. Then some color c* is given to every vertex of P and to no edge; the vertices of T get distinct colors, which are exactly the colors other than c*; at each vertex t of T the edges carry every color other than c* and psi(t); and every color other than c* is on exactly Delta - 1 edges.",
+      "lean_theorem": "VizingTotal.k_pred_succ_monochromatic_forcing",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.k_pred_succ_monochromatic_forcing_nonvacuous",
+      "justification": "At Δ≥2 the smaller side is nonempty. The conclusion singles out its common edge-free color, gives injectivity and exhaustiveness on the other side, the full incident palette by properness plus coverage, and the exact multiplicity Δ−1 for each remaining edge color. Sanity instantiates the premises with the explicit three-color total coloring on the complete bipartite graph with sides of sizes one and two.",
+      "lean_statement_sha256": "b182d91c6fca5fbf691ceaf63692e7ea7aba685b7e0cc4ed3fba876829f7ea5c"
+    },
+    {
+      "claim_id": "prop_gthree",
+      "informal_statement": "G*_3 has 20 vertices and 30 edges, and every proper 4-total coloring has one class of 14 elements and three classes of 12.",
+      "lean_theorem": "VizingTotal.gDeltaStar_three_profile",
+      "fidelity": "exact",
+      "justification": "The fixed graph has 20 vertices and 30 edges. Every proper four-coloring has one distinguished fiber of size 14 and each of the other three has size 12. These sum to 50.",
+      "lean_statement_sha256": "c24b75612eb989a0011d02d871648ad45e448fa851342fafbde576c0b3aadd3f"
+    },
+    {
+      "claim_id": "prop_hfour",
+      "informal_statement": "Let H_4^(4) consist of four copies B_0, ..., B_3 of K_{3,4}, with private vertices p_{i,r} and terminals t_{i,j}, and the cross edges t_{i,2} t_{i+1,0} and t_{i,3} t_{i+1,1} for i in Z_4. It has 28 vertices and 56 edges, is 4-regular and bipartite, is of Type 1, and its list total chromatic number is 6.",
+      "lean_theorem": "VizingTotal.paper_hFourFour",
+      "fidelity": "exact",
+      "justification": "The four blocks of seven vertices contain all internal private–terminal edges. The two specified cyclic links per block produce 56 total edges. The conjunction includes 4-regularity, bipartiteness, Type 1 and exact list optimum 6.",
+      "lean_statement_sha256": "b1dc924d2e680435b8c30f9d742dab730246e96de8450386fc5739d1baa12ab9"
+    },
+    {
+      "claim_id": "helper_totalAdj_symm",
+      "informal_statement": "For every simple graph G, the adjacency relation `totalAdj G` of the total graph T(G) on the vertices and edges of G (two vertices are adjacent when they are adjacent in G, a vertex and an edge when the vertex lies on the edge, and two distinct edges when they share a vertex) is symmetric.",
+      "lean_theorem": "VizingTotal.totalAdj_symm",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.totalAdj_symm_nonvacuous",
+      "justification": "Vertex adjacency is symmetric, incidence uses the same membership either way, and the common-end condition on distinct edges reverses. Sanity instantiates the premises with the eight-vertex Möbius ladder.",
+      "lean_statement_sha256": "ef46ae094ebd4a6ad3363e5f80e5abe6a7e2d3348e873ad2ef293e48369bb6c9"
+    },
+    {
+      "claim_id": "helper_totalAdj_loopless",
+      "informal_statement": "For every simple graph G, the adjacency relation `totalAdj G` of the total graph T(G) on the vertices and edges of G (two vertices are adjacent when they are adjacent in G, a vertex and an edge when the vertex lies on the edge, and two distinct edges when they share a vertex) is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.totalAdj_loopless",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.totalAdj_loopless_nonvacuous",
+      "justification": "The vertex diagonal is excluded by graph looplessness and the edge diagonal by the explicit inequality. Incidence cannot lie on the diagonal of the disjoint sum. Sanity instantiates the premises with the eight-vertex Möbius ladder.",
+      "lean_statement_sha256": "1b376b78d73ed429c798629b6fadd603a8d31222cfd9091370fedeec74240ddd"
+    },
+    {
+      "claim_id": "helper_CompleteBipartite_symm",
+      "informal_statement": "For every n, the relation on two copies {0, ..., n - 1} + {0, ..., n - 1} that joins every element of the left copy to every element of the right copy and nothing else (the adjacency of K_{n,n} = `CompleteBipartite n`) is symmetric.",
+      "lean_theorem": "VizingTotal.CompleteBipartite_symm",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.CompleteBipartite_symm_nonvacuous",
+      "justification": "Reversing the ordered pair exchanges the two opposite-side clauses for all n. Sanity instantiates the premises with n=3.",
+      "lean_statement_sha256": "fa4a614c946e2ff794cf67b39876a6affb40428d59e06df6f5d4b9f87a61bcc9"
+    },
+    {
+      "claim_id": "helper_CompleteBipartite_loopless",
+      "informal_statement": "For every n, the relation on two copies {0, ..., n - 1} + {0, ..., n - 1} that joins every element of the left copy to every element of the right copy and nothing else (the adjacency of K_{n,n} = `CompleteBipartite n`) is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.CompleteBipartite_loopless",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.CompleteBipartite_loopless_nonvacuous",
+      "justification": "The two tags of a sum cannot both occur on the same vertex. Sanity instantiates the premises with n=3.",
+      "lean_statement_sha256": "8c19c5f51bcf7f2665eb4bd1caf353c9aaff8434005bf190299737e027a1dc57"
+    },
+    {
+      "claim_id": "helper_CrownGraph_symm",
+      "informal_statement": "For every n, the relation on two copies {0, ..., n - 1} + {0, ..., n - 1} that joins left i to right j exactly when i != j (the adjacency of the crown graph `CrownGraph n`) is symmetric.",
+      "lean_theorem": "VizingTotal.CrownGraph_symm",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.CrownGraph_symm_nonvacuous",
+      "justification": "In the two mixed cases the crown compares the same left and right indices for inequality. Sanity instantiates the premises with n=3.",
+      "lean_statement_sha256": "b6153f241712d36a94c7554e6fda9da851316f6922fc9446d624b0d79b1100ce"
+    },
+    {
+      "claim_id": "helper_CrownGraph_loopless",
+      "informal_statement": "For every n, the relation on two copies {0, ..., n - 1} + {0, ..., n - 1} that joins left i to right j exactly when i != j (the adjacency of the crown graph `CrownGraph n`) is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.CrownGraph_loopless",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.CrownGraph_loopless_nonvacuous",
+      "justification": "Both same-side branches of crown adjacency are false, including on the diagonal. Sanity instantiates the premises with n=3.",
+      "lean_statement_sha256": "cbf79fcd33842593ab70e4960b8bafa0aeba563487b976e289bab70fb8c53d78"
+    },
+    {
+      "claim_id": "helper_PrismGraph_symm",
+      "informal_statement": "For every n, the adjacency relation of the prism `PrismGraph n` on {0, ..., 2n - 1}, which joins distinct x and y when x, y < n and one is the other plus 1 mod n, or when x, y >= n and x - n, y - n differ in the same way, or when one is the other plus n, is symmetric.",
+      "lean_theorem": "VizingTotal.PrismGraph_symm",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.PrismGraph_symm_nonvacuous",
+      "justification": "Cyclic successor is tested in both directions on each layer, and both orientations of a rung are present. The shifted coordinates are used only on the upper layer. Sanity instantiates the premises with n=3.",
+      "lean_statement_sha256": "0496d379b190cd56f14a8e8383b2950e75bb305ebec07c708781249196412bea"
+    },
+    {
+      "claim_id": "helper_MobiusLadder_symm",
+      "informal_statement": "For every k, the adjacency relation of `MobiusLadder k` on {0, ..., 2k - 1}, which joins distinct x and y when one is the other plus 1 mod 2k or y = x + k mod 2k, is symmetric.",
+      "lean_theorem": "VizingTotal.MobiusLadder_symm",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.MobiusLadder_symm_nonvacuous",
+      "justification": "The two cyclic steps reverse each other and adding k twice is zero modulo 2k. At k=0 the vertex type is empty. Sanity instantiates the premises with k=4.",
+      "lean_statement_sha256": "fc52e2bf3849852b2a26c75ce482c194b02e24a50b1d72c9f501391e90090fa1"
+    },
+    {
+      "claim_id": "helper_auxCexGraph_symm",
+      "informal_statement": "The adjacency relation of the graph `auxCexGraph` on {0, 1, 2, 3, 4} whose edges are 01, 02, 34, 13, 14, 23 and 24 (the graph H of thm_kempe) is symmetric.",
+      "lean_theorem": "VizingTotal.auxCexGraph_symm",
+      "fidelity": "exact",
+      "justification": "All seven unordered pairs occur in both orders in the five-vertex relation.",
+      "lean_statement_sha256": "1bba1101d45fc62623b1a586715d85b5b7b7aae489e53f5ea07b8c687c43109d"
+    },
+    {
+      "claim_id": "helper_auxCexGraph_loopless",
+      "informal_statement": "The adjacency relation of the graph `auxCexGraph` on {0, 1, 2, 3, 4} whose edges are 01, 02, 34, 13, 14, 23 and 24 (the graph H of thm_kempe) is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.auxCexGraph_loopless",
+      "fidelity": "exact",
+      "justification": "The cases 01, 02, 34 and the four pairs crossing {1,2} to {3,4} each have distinct endpoints.",
+      "lean_statement_sha256": "4a4a4dad7642dacdaf8492d3f5824b4a57f57ff276b2092d90ed9f0ec02307a4"
+    },
+    {
+      "claim_id": "helper_cexE01_mem",
+      "informal_statement": "The pair {0, 1} is an edge of `auxCexGraph` (the graph H of thm_kempe).",
+      "lean_theorem": "VizingTotal.cexE01_mem",
+      "fidelity": "exact",
+      "justification": "The center–1 disjunct contains the unordered edge 01.",
+      "lean_statement_sha256": "1927d13b5c37082dd64a000f93c045177c723a11903243f0d9f6ae4e908a9409"
+    },
+    {
+      "claim_id": "helper_cexE02_mem",
+      "informal_statement": "The pair {0, 2} is an edge of `auxCexGraph` (the graph H of thm_kempe).",
+      "lean_theorem": "VizingTotal.cexE02_mem",
+      "fidelity": "exact",
+      "justification": "The center–2 disjunct contains the unordered edge 02.",
+      "lean_statement_sha256": "daf2b3e5299d6bf254af339ae7706be32c97c6f4c3ee688fec4d12fb0f97358c"
+    },
+    {
+      "claim_id": "helper_cexE34_mem",
+      "informal_statement": "The pair {3, 4} is an edge of `auxCexGraph` (the graph H of thm_kempe).",
+      "lean_theorem": "VizingTotal.cexE34_mem",
+      "fidelity": "exact",
+      "justification": "The explicit 3–4 disjunct contains the unordered edge 34.",
+      "lean_statement_sha256": "48ff759767190bd42809cd5d477d5efe505f720d87e60a15ef0e68fb4740a164"
+    },
+    {
+      "claim_id": "helper_cexE13_mem",
+      "informal_statement": "The pair {1, 3} is an edge of `auxCexGraph` (the graph H of thm_kempe).",
+      "lean_theorem": "VizingTotal.cexE13_mem",
+      "fidelity": "exact",
+      "justification": "The cross-pair disjunct contains 13.",
+      "lean_statement_sha256": "0e0d7e590f44ccd33980afaf453228a3bd162712eed62b68311e8e46d1dcad97"
+    },
+    {
+      "claim_id": "helper_cexE14_mem",
+      "informal_statement": "The pair {1, 4} is an edge of `auxCexGraph` (the graph H of thm_kempe).",
+      "lean_theorem": "VizingTotal.cexE14_mem",
+      "fidelity": "exact",
+      "justification": "The cross-pair disjunct contains 14.",
+      "lean_statement_sha256": "df1baab2aa4cea04e13cd02343b1657199b370d49b544c78428a492f508ad122"
+    },
+    {
+      "claim_id": "helper_cexE23_mem",
+      "informal_statement": "The pair {2, 3} is an edge of `auxCexGraph` (the graph H of thm_kempe).",
+      "lean_theorem": "VizingTotal.cexE23_mem",
+      "fidelity": "exact",
+      "justification": "The cross-pair disjunct contains 23.",
+      "lean_statement_sha256": "320082d77fc78dc3626ffb1a8541ac9d2ce28727cf13036b87798410bcad30c0"
+    },
+    {
+      "claim_id": "helper_PrismL10_symm",
+      "informal_statement": "The adjacency relation of `PrismL10` on {0, ..., 9}, the prism C_5 x K_2 given by the formula of `PrismGraph` with n = 5, is symmetric.",
+      "lean_theorem": "VizingTotal.PrismL10_symm",
+      "fidelity": "exact",
+      "justification": "The two five-cycles and rungs on ten labels treat both endpoint orders symmetrically.",
+      "lean_statement_sha256": "a126af1c6691057f91ff56613a3c931dc18331333a11f2095d524f1ba23b4418"
+    },
+    {
+      "claim_id": "helper_CompC3uC4_symm",
+      "informal_statement": "The adjacency relation of `CompC3uC4` on {0, ..., 6}, which joins every vertex of {0, 1, 2} to every vertex of {3, 4, 5, 6} and also has the edges 35 and 46 (the complement of C_3 + C_4) is symmetric.",
+      "lean_theorem": "VizingTotal.CompC3uC4_symm",
+      "fidelity": "exact",
+      "justification": "The complement includes all cross-part pairs and both orientations of diagonals 35 and 46.",
+      "lean_statement_sha256": "17bc9b8a5df7198f6ee20cdbfb84d404c46a3c10987b5f9de3d0c926fc6efd01"
+    },
+    {
+      "claim_id": "helper_CompC3uC4_loopless",
+      "informal_statement": "The adjacency relation of `CompC3uC4` on {0, ..., 6}, which joins every vertex of {0, 1, 2} to every vertex of {3, 4, 5, 6} and also has the edges 35 and 46 (the complement of C_3 + C_4) is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.CompC3uC4_loopless",
+      "fidelity": "exact",
+      "justification": "Distinct parts and the two distinct-endpoint diagonals exclude all loops.",
+      "lean_statement_sha256": "737deaf9ff4060585cfe1e2228ad663f7094b86aad55c373342ec6bb1855581c"
+    },
+    {
+      "claim_id": "helper_C3uC4_symm",
+      "informal_statement": "The adjacency relation of `C3uC4` on {0, ..., 6}, a triangle on {0, 1, 2} together with the 4-cycle 3-4-5-6-3 is symmetric.",
+      "lean_theorem": "VizingTotal.C3uC4_symm",
+      "fidelity": "exact",
+      "justification": "The triangle uses unequal vertices. The four-cycle lists each neighbor in both directions.",
+      "lean_statement_sha256": "098cfd12bcd8c32a401d1854ba05e847a8531bb51dba1ebdff01ed21a9432ae7"
+    },
+    {
+      "claim_id": "helper_C3uC4_loopless",
+      "informal_statement": "The adjacency relation of `C3uC4` on {0, ..., 6}, a triangle on {0, 1, 2} together with the 4-cycle 3-4-5-6-3 is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.C3uC4_loopless",
+      "fidelity": "exact",
+      "justification": "The triangle has a diagonal guard and no listed edge of the square repeats a vertex.",
+      "lean_statement_sha256": "053eb6873590500d55e248dc355f4eee9cbf1da7f0d3cbc7bf540d28f2b7d102"
+    },
+    {
+      "claim_id": "helper_KBi_symm",
+      "informal_statement": "For all a and b, the adjacency relation of `KBi a b` = K_{a,b} on {0, ..., a - 1} + {0, ..., b - 1}, which joins every left element to every right element and nothing else is symmetric.",
+      "lean_theorem": "VizingTotal.KBi_symm",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.KBi_symm_nonvacuous",
+      "justification": "The disjoint union has cross-tag adjacency in either order for all part sizes, including empty parts. Sanity instantiates the premises with parts of sizes one and two.",
+      "lean_statement_sha256": "4435f7a5c5711be2f3ce2e8aec0031c61ab797937efaa6559a90203feeb614f2"
+    },
+    {
+      "claim_id": "helper_KBi_loopless",
+      "informal_statement": "For all a and b, the adjacency relation of `KBi a b` = K_{a,b} on {0, ..., a - 1} + {0, ..., b - 1}, which joins every left element to every right element and nothing else is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.KBi_loopless",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.KBi_loopless_nonvacuous",
+      "justification": "An endpoint tag cannot be opposite to itself, independently of the two part sizes. Sanity instantiates the premises with parts of sizes one and two.",
+      "lean_statement_sha256": "11dc553e1e69ea94809eef2ef8df6646c895f056aa2415e95cf48d4790ec1aa6"
+    },
+    {
+      "claim_id": "helper_gDeltaVertEquiv_left",
+      "informal_statement": "For every Delta, sending a vertex of G*_Delta (`GDeltaVert Delta`: a private vertex (i, r) with i < Delta + 1 and r < Delta - 1, or a terminal (i, j) with i != j < Delta + 1) to its coordinate pair and decoding the pair again returns the same vertex.",
+      "lean_theorem": "VizingTotal.gDeltaVertEquiv_left",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.gDeltaVertEquiv_left_nonvacuous",
+      "justification": "Starting with a vertex, encoding and decoding recover its constructor and indices. The inequality proof is immaterial to equality. Sanity instantiates the premises with Δ=3.",
+      "lean_statement_sha256": "1712df53d24a856e9773246124ff87ab16b9fcfc5f2cf2a7e00ab05ccdf1be0c"
+    },
+    {
+      "claim_id": "helper_gDeltaVertEquiv_right",
+      "informal_statement": "For every Delta, decoding a coordinate pair (i, r) or (i, j) with i != j into a vertex of G*_Delta and taking that vertex's coordinate pair returns the same pair.",
+      "lean_theorem": "VizingTotal.gDeltaVertEquiv_right",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.gDeltaVertEquiv_right_nonvacuous",
+      "justification": "Starting with a tagged coordinate, decoding and encoding recover its pair and tag, including the off-diagonal restriction on terminals. Sanity instantiates the premises with Δ=3.",
+      "lean_statement_sha256": "ac4b1a2f17bdb96f46019384284a2554216d930c2efcdb36182dffafd020c3d2"
+    },
+    {
+      "claim_id": "helper_GDeltaStar_symm",
+      "informal_statement": "For every Delta, the adjacency `gDeltaAdj` of G*_Delta, in which a private vertex (i, r) is adjacent to every terminal (i, j) of the same block i, two terminals (i, j) and (i', j') are adjacent when i = j' and j = i', and no two private vertices are adjacent is symmetric.",
+      "lean_theorem": "VizingTotal.GDeltaStar_symm",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.GDeltaStar_symm_nonvacuous",
+      "justification": "The mixed cases test the same block. Reversing the terminal pair exchanges the two transposition equalities. Sanity instantiates the premises with Δ=3.",
+      "lean_statement_sha256": "7f8a17627522f739be50219a7cd93fc45f1cfab3a7ad57227dc11d6091b62602"
+    },
+    {
+      "claim_id": "helper_GDeltaStar_loopless",
+      "informal_statement": "For every Delta, the adjacency `gDeltaAdj` of G*_Delta, in which a private vertex (i, r) is adjacent to every terminal (i, j) of the same block i, two terminals (i, j) and (i', j') are adjacent when i = j' and j = i', and no two private vertices are adjacent is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.GDeltaStar_loopless",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.GDeltaStar_loopless_nonvacuous",
+      "justification": "A self-cross-link would require equal terminal indices, excluded by the vertex type. Private vertices never join each other. Sanity instantiates the premises with Δ=3.",
+      "lean_statement_sha256": "5f77f21424ef63474ca3c5a21b88ebf3622df5fc6dfd226f3bda75782cdf8475"
+    },
+    {
+      "claim_id": "helper_hDeltaVert_left",
+      "informal_statement": "For every Delta, decoding a coordinate pair (b, r) with b < 2 and r < Delta - 1, or (b, j) with b < 2 and j < Delta, into a vertex of H*_Delta (`hDeltaVertFromSum`) and encoding it again (`hDeltaVertToSum`) returns the same pair.",
+      "lean_theorem": "VizingTotal.hDeltaVert_left",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.hDeltaVert_left_nonvacuous",
+      "justification": "Here the left law starts with coordinates: encoding after decoding recovers the pair in its tagged summand. Sanity instantiates the premises with Δ=3.",
+      "lean_statement_sha256": "4475fc268c21d6a968670a6c284fdd51f20d0495956fc7169cab08b895e97ce9"
+    },
+    {
+      "claim_id": "helper_hDeltaVert_right",
+      "informal_statement": "For every Delta, encoding a vertex of H*_Delta as its coordinate pair (`hDeltaVertToSum`) and decoding it again (`hDeltaVertFromSum`) returns the same vertex.",
+      "lean_theorem": "VizingTotal.hDeltaVert_right",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.hDeltaVert_right_nonvacuous",
+      "justification": "Here the right law starts with a vertex: decoding after encoding recovers the original vertex. Sanity instantiates the premises with Δ=3.",
+      "lean_statement_sha256": "e4f23b50e583806ad812098717d7576e9c59ee095872e9cf3df224a79c268aac"
+    },
+    {
+      "claim_id": "helper_HDeltaStar_symm",
+      "informal_statement": "For every Delta, the adjacency relation of H*_Delta = `HDeltaStar Delta`, in which a private vertex (b, r) is adjacent to every terminal (b, j) on the same side b, two terminals (b, j) and (b', j') are adjacent when b != b' and j = j', and no two private vertices are adjacent is symmetric.",
+      "lean_theorem": "VizingTotal.HDeltaStar_symm",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.HDeltaStar_symm_nonvacuous",
+      "justification": "Mixed adjacency tests equal blocks, and terminal adjacency tests different blocks with equal labels. Both are symmetric. Sanity instantiates the premises with Δ=3.",
+      "lean_statement_sha256": "4ae04bc2af190b5c0887ef4c07ce1c253e807ae87161da6fbf8e14013108c5fe"
+    },
+    {
+      "claim_id": "helper_HDeltaStar_loopless",
+      "informal_statement": "For every Delta, the adjacency relation of H*_Delta = `HDeltaStar Delta`, in which a private vertex (b, r) is adjacent to every terminal (b, j) on the same side b, two terminals (b, j) and (b', j') are adjacent when b != b' and j = j', and no two private vertices are adjacent is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.HDeltaStar_loopless",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.HDeltaStar_loopless_nonvacuous",
+      "justification": "Terminal self-adjacency would require unequal copies of its own block label. Private self-adjacency is false. Sanity instantiates the premises with Δ=3.",
+      "lean_statement_sha256": "40d864a4b75bf8d08f62f70299bd5a8626f124466a8acb19227d2fd446513039"
+    },
+    {
+      "claim_id": "helper_hFourVert_left",
+      "informal_statement": "Decoding a coordinate pair (i, r) with i < 4 and r < 3, or (i, j) with i, j < 4, into a vertex of H_4^(4) (`hFourVertFromSum`) and encoding it again (`hFourVertToSum`) returns the same pair.",
+      "lean_theorem": "VizingTotal.hFourVert_left",
+      "fidelity": "exact",
+      "justification": "For four fixed blocks the coordinate round trip starts in the tagged sum with private range three and terminal range four.",
+      "lean_statement_sha256": "6d30f7c35153cf3f2372319b23b1e85eed3cd67cfb88588054d6b281b769d647"
+    },
+    {
+      "claim_id": "helper_hFourVert_right",
+      "informal_statement": "Encoding a vertex of H_4^(4) as its coordinate pair (`hFourVertToSum`) and decoding it again (`hFourVertFromSum`) returns the same vertex.",
+      "lean_theorem": "VizingTotal.hFourVert_right",
+      "fidelity": "exact",
+      "justification": "For four fixed blocks the reverse round trip starts with the corresponding vertex constructor.",
+      "lean_statement_sha256": "ecce380c6571171801ee1148c7f1a5f3f89023cf14d50af02e128bc16777498c"
+    },
+    {
+      "claim_id": "helper_HFourGraph_symm",
+      "informal_statement": "The adjacency relation of H_4^(4) = `HFourGraph`, in which a private vertex (i, r) is adjacent to every terminal (i, j) of the same copy i, the terminals (i, 2) and (i + 1 mod 4, 0) are adjacent, the terminals (i, 3) and (i + 1 mod 4, 1) are adjacent, and there are no other edges is symmetric.",
+      "lean_theorem": "VizingTotal.HFourGraph_symm",
+      "fidelity": "exact",
+      "justification": "The terminal rule explicitly includes the forward and reverse cyclic links, and the internal rule is equality of block labels.",
+      "lean_statement_sha256": "72fae19008fb73966268c7ba06b53142a510ba7f1d9b7733fc33d2a29d1ad518"
+    },
+    {
+      "claim_id": "helper_HFourGraph_loopless",
+      "informal_statement": "The adjacency relation of H_4^(4) = `HFourGraph`, in which a private vertex (i, r) is adjacent to every terminal (i, j) of the same copy i, the terminals (i, 2) and (i + 1 mod 4, 0) are adjacent, the terminals (i, 3) and (i + 1 mod 4, 1) are adjacent, and there are no other edges is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.HFourGraph_loopless",
+      "fidelity": "exact",
+      "justification": "An internal edge changes constructor and a cyclic link changes terminal label as well as block. Neither permits a loop.",
+      "lean_statement_sha256": "b91ab17c3d641287709fc40d9508f599f9bba7b882534763c77b67009a9ddc58"
+    },
+    {
+      "claim_id": "helper_mapEdgeIso_toFun_mem",
+      "informal_statement": "For finite types V and W with decidable equality, simple graphs G on V and H on W, and every graph isomorphism e from G to H, the image under e of every edge of G is an edge of H.",
+      "lean_theorem": "VizingTotal.mapEdgeIso_toFun_mem",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.mapEdgeIso_toFun_mem_nonvacuous",
+      "justification": "The direct endpoint map along an isomorphism sends each unordered source edge to a target edge. Sanity instantiates the premises with the identity on the Kempe graph and edge 13.",
+      "lean_statement_sha256": "94d019efa48690cf22589967cd623811e5432aab65a8d5efce73b362ca65b68e"
+    },
+    {
+      "claim_id": "helper_mapEdgeIso_invFun_mem",
+      "informal_statement": "For finite types V and W with decidable equality, simple graphs G on V and H on W, and every graph isomorphism e from G to H, the image under the inverse of e of every edge of H is an edge of G.",
+      "lean_theorem": "VizingTotal.mapEdgeIso_invFun_mem",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.mapEdgeIso_invFun_mem_nonvacuous",
+      "justification": "The inverse endpoint map sends each unordered target edge to a source edge. Sanity instantiates the premises with the identity on the Kempe graph and edge 01.",
+      "lean_statement_sha256": "c4f2af79d4d6588287f932c638833e0b8ecf4a7bbec06b244e699ad7a998d05b"
+    },
+    {
+      "claim_id": "helper_mapEdgeIso_left",
+      "informal_statement": "For finite types V and W with decidable equality, simple graphs G on V and H on W, and every graph isomorphism e from G to H, mapping an edge of G to H by e and back by the inverse of e returns the same edge.",
+      "lean_theorem": "VizingTotal.mapEdgeIso_left",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.mapEdgeIso_left_nonvacuous",
+      "justification": "Mapping both endpoints forward and back gives equality in the subtype of source edges. Sanity instantiates the premises with the identity on the Kempe graph and edge 01.",
+      "lean_statement_sha256": "0be702b861d99f602e5969644ea244af5715f7c0aec1b6fc52bd984f756c5eb0"
+    },
+    {
+      "claim_id": "helper_mapEdgeIso_right",
+      "informal_statement": "For finite types V and W with decidable equality, simple graphs G on V and H on W, and every graph isomorphism e from G to H, mapping an edge of H to G by the inverse of e and back by e returns the same edge.",
+      "lean_theorem": "VizingTotal.mapEdgeIso_right",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.mapEdgeIso_right_nonvacuous",
+      "justification": "Mapping both endpoints back and forward gives equality in the subtype of target edges. Sanity instantiates the premises with the identity on the Kempe graph and edge 13.",
+      "lean_statement_sha256": "ac3541453f2fd2a2dd8c55035af934d63343e42c9aacad166c451e1f7bbce59d"
+    },
+    {
+      "claim_id": "helper_C4SplitFactor_symm",
+      "informal_statement": "For every n, the relation on two copies {0, ..., n - 1} + {0, ..., n - 1} that joins left i to right j when i < 2 and j < 2, or when i >= 2, j >= 2 and j - 2 equals i - 2 or (i - 2 + 1) mod (n - 2) (the adjacency of `C4SplitFactor n`) is symmetric.",
+      "lean_theorem": "VizingTotal.C4SplitFactor_symm",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.C4SplitFactor_symm_nonvacuous",
+      "justification": "On reversing a cross pair the rule still uses the left index as i and the right as j. The shifted modular branch requires both at least two. Sanity instantiates the premises with n=4.",
+      "lean_statement_sha256": "1e27eab476c05ca77f10a07250bd326d10947311334be56716bbcfb2f2f4b02d"
+    },
+    {
+      "claim_id": "helper_C4SplitFactor_loopless",
+      "informal_statement": "For every n, the relation on two copies {0, ..., n - 1} + {0, ..., n - 1} that joins left i to right j when i < 2 and j < 2, or when i >= 2, j >= 2 and j - 2 equals i - 2 or (i - 2 + 1) mod (n - 2) (the adjacency of `C4SplitFactor n`) is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.C4SplitFactor_loopless",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.C4SplitFactor_loopless_nonvacuous",
+      "justification": "Both same-side branches are false. No lower bound on n is needed for this law. Sanity instantiates the premises with n=4.",
+      "lean_statement_sha256": "5658015bc596326824bb7d8b0d7074a456f6196c037acbedf82f3e15ef62df7b"
+    },
+    {
+      "claim_id": "helper_simpleGraphEquivPairs_symm",
+      "informal_statement": "For every n and every Boolean function f on the pairs (u, v) with u < v < n, the relation on {0, ..., n - 1} that joins u and v exactly when u != v and f is true on the pair (min(u, v), max(u, v)) is symmetric.",
+      "lean_theorem": "VizingTotal.simpleGraphEquivPairs_symm",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.simpleGraphEquivPairs_symm_nonvacuous",
+      "justification": "Sorting unequal endpoints selects the same increasing pair in either order and reads the same Boolean. Sanity instantiates the premises with n=3 and the Boolean test that the larger label equals 2.",
+      "lean_statement_sha256": "9289543a14eae00e0060da92cc3f7f4fc040d25c9f237f2a3ff171e6d7432b93"
+    },
+    {
+      "claim_id": "helper_simpleGraphEquivPairs_loopless",
+      "informal_statement": "For every n and every Boolean function f on the pairs (u, v) with u < v < n, the relation on {0, ..., n - 1} that joins u and v exactly when u != v and f is true on the pair (min(u, v), max(u, v)) is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.simpleGraphEquivPairs_loopless",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.simpleGraphEquivPairs_loopless_nonvacuous",
+      "justification": "Equal labels satisfy neither strict comparison and the resulting relation is false. Sanity instantiates the premises with n=3 and the Boolean test that the larger label equals 2.",
+      "lean_statement_sha256": "3a9cab81ce203b0ae33b03ffcc1399350f98e1d33955f1343634e149f0f6bf55"
+    },
+    {
+      "claim_id": "helper_simpleGraphEquivPairs_left",
+      "informal_statement": "For every n and every simple graph G on {0, ..., n - 1}, the graph `simpleGraphOfPairs n f` built from the Boolean function f that is true on a pair u < v exactly when u and v are adjacent in G equals G.",
+      "lean_theorem": "VizingTotal.simpleGraphEquivPairs_left",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.simpleGraphEquivPairs_left_nonvacuous",
+      "justification": "Rebuilding from the adjacency bits on increasing pairs gives the original graph, by symmetry and the false diagonal. Sanity instantiates the premises with the eight-vertex Möbius ladder.",
+      "lean_statement_sha256": "5dd4b42dfb11c909c9f746f33ec566bd21478a06d7d5e925fa147c6708b358f6"
+    },
+    {
+      "claim_id": "helper_simpleGraphEquivPairs_right",
+      "informal_statement": "For every n and every Boolean function f on the pairs (u, v) with u < v < n, the Boolean function that is true on a pair u < v exactly when u and v are adjacent in `simpleGraphOfPairs n f` equals f.",
+      "lean_theorem": "VizingTotal.simpleGraphEquivPairs_right",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.simpleGraphEquivPairs_right_nonvacuous",
+      "justification": "Reading the rebuilt adjacency at an increasing pair gives precisely the original function value at that pair. Sanity instantiates the premises with n=3 and the Boolean test that the larger label equals 2.",
+      "lean_statement_sha256": "359e23d720a2a3706ec51d029d38a87037979e30454557e037a18249fadc3567"
+    },
+    {
+      "claim_id": "helper_connected_iff_of_iso",
+      "informal_statement": "If G and H are isomorphic simple graphs, then G is connected if and only if H is connected.",
+      "lean_theorem": "VizingTotal.connected_iff_of_iso",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.connected_iff_of_iso_nonvacuous",
+      "justification": "The isomorphism gives a two-way equivalence of connectedness, even without a finiteness assumption. Sanity instantiates the premises with the identity isomorphism on the eight-vertex Möbius ladder.",
+      "lean_statement_sha256": "33355c3d656982baaa143905f62db908d009929fd6bd29d4e397b047f2aecdf7"
+    },
+    {
+      "claim_id": "helper_bitGraph_symm",
+      "informal_statement": "For all n and mask, the relation `bitAdj mask u v` on {0, ..., n - 1}, which holds when u != v and bit number b(b - 1)/2 + a of mask is 1, where a = min(u, v) and b = max(u, v) is symmetric.",
+      "lean_theorem": "VizingTotal.bitGraph_symm",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.bitGraph_symm_nonvacuous",
+      "justification": "The bit index uses the minimum and maximum of the two labels and is unchanged by swapping them. Sanity instantiates the premises with four vertices and mask 30.",
+      "lean_statement_sha256": "710e0ea6930ab0b1a5a8b07588ae2afa781f381ecdd91e8e70ab2c2e690e6180"
+    },
+    {
+      "claim_id": "helper_bitGraph_loopless",
+      "informal_statement": "For all n and mask, the relation `bitAdj mask u v` on {0, ..., n - 1}, which holds when u != v and bit number b(b - 1)/2 + a of mask is 1, where a = min(u, v) and b = max(u, v) is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.bitGraph_loopless",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.bitGraph_loopless_nonvacuous",
+      "justification": "The unequal-label test suppresses the diagonal for every mask, independently of its bits. Sanity instantiates the premises with four vertices and mask 30.",
+      "lean_statement_sha256": "00955104955d43a0e77eec30b63cacaa7f3cd0658d7b07cdf9b1ba7eff412fef"
+    },
+    {
+      "claim_id": "helper_unlabeledIsType1_sound",
+      "informal_statement": "For every n and all isomorphic labeled graphs G and H on {0, ..., n - 1}, the proposition that G is of Type 1 equals the proposition that H is of Type 1.",
+      "lean_theorem": "VizingTotal.unlabeledIsType1_sound",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.unlabeledIsType1_sound_nonvacuous",
+      "justification": "The relation between labeled graphs is existence of a graph isomorphism. The two Type 1 propositions are equal and therefore equivalent. Sanity instantiates the premises with the Möbius ladder of order eight isomorphic to itself.",
+      "lean_statement_sha256": "a7acd1fa7d1730ffad2b0889f2a3b69857c8879814fa4c9cf07f067f5366faf3"
+    },
+    {
+      "claim_id": "helper_unlabeledIsType2_sound",
+      "informal_statement": "For every n and all isomorphic labeled graphs G and H on {0, ..., n - 1}, the proposition that G is of Type 2 equals the proposition that H is of Type 2.",
+      "lean_theorem": "VizingTotal.unlabeledIsType2_sound",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.unlabeledIsType2_sound_nonvacuous",
+      "justification": "The same isomorphism relation makes the two Type 2 propositions equal, including both coloring conditions. Sanity instantiates the premises with the Möbius ladder of order eight isomorphic to itself.",
+      "lean_statement_sha256": "7e47f9fe9fec4fa6c400df9aac578ad8c9d06f48da8b8448c1ab40c520bf34c4"
+    },
+    {
+      "claim_id": "helper_unlabeledConnCubic8_sound",
+      "informal_statement": "For all isomorphic labeled graphs G and H on {0, ..., 7}, the proposition that G is connected and 3-regular equals the proposition that H is connected and 3-regular.",
+      "lean_theorem": "VizingTotal.unlabeledConnCubic8_sound",
+      "fidelity": "exact",
+      "nonvacuous_witness": "VizingTotal.unlabeledConnCubic8_sound_nonvacuous",
+      "justification": "Equality applies to the whole conjunction of connectedness and degree-three regularity at order eight. Sanity instantiates the premises with the Möbius ladder of order eight isomorphic to itself.",
+      "lean_statement_sha256": "e02fd628914d4f832ca5132995f016c388d37e9d307e4393cb645f5778c4bf22"
+    },
+    {
+      "claim_id": "helper_PetersenGraph_symm",
+      "informal_statement": "The adjacency relation `petersenAdj` of the Petersen graph on {0, ..., 9} is symmetric.",
+      "lean_theorem": "VizingTotal.PetersenGraph_symm",
+      "fidelity": "exact",
+      "justification": "The explicit edge list on ten vertices uses sorted endpoints. It is the outer pentagon, spokes and inner pentagram.",
+      "lean_statement_sha256": "99fad9da43d8ed8209a043bdf914c5c0fe8e812179d8325e7725dcdec4e336c7"
+    },
+    {
+      "claim_id": "helper_PetersenGraph_loopless",
+      "informal_statement": "The adjacency relation `petersenAdj` of the Petersen graph on {0, ..., 9} is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.PetersenGraph_loopless",
+      "fidelity": "exact",
+      "justification": "Every listed Petersen pair has different endpoints.",
+      "lean_statement_sha256": "6623cd2853a82bd40fe00ee40ce16ea2be653cf33dbd22b0e2a97b6249f3bf48"
+    },
+    {
+      "claim_id": "helper_BridgedCubic10_symm",
+      "informal_statement": "The adjacency relation `bridgedCubic10Adj` of the cubic graph B_10 with a bridge on {0, ..., 9} is symmetric.",
+      "lean_theorem": "VizingTotal.BridgedCubic10_symm",
+      "fidelity": "exact",
+      "justification": "The two five-vertex halves with the single link 49 are specified by sorted endpoints, making the relation symmetric.",
+      "lean_statement_sha256": "33d7d5f17006b2541e045e53bf8d025f3af1e6de8b4b2edbcff4379e6e10b7ca"
+    },
+    {
+      "claim_id": "helper_BridgedCubic10_loopless",
+      "informal_statement": "The adjacency relation `bridgedCubic10Adj` of the cubic graph B_10 with a bridge on {0, ..., 9} is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.BridgedCubic10_loopless",
+      "fidelity": "exact",
+      "justification": "Each entry in the bridged cubic graph joins different labels and the bridge joins different halves.",
+      "lean_statement_sha256": "169405bde9cca9c627fe55b879a09e01f3c14a785c05abb9cf89eed6d62ea743"
+    },
+    {
+      "claim_id": "helper_TietzeGraph_symm",
+      "informal_statement": "The adjacency relation `tietzeAdj` of the Tietze graph on {0, ..., 11} is symmetric.",
+      "lean_theorem": "VizingTotal.TietzeGraph_symm",
+      "fidelity": "exact",
+      "justification": "Sorted pairs describe the Petersen graph with one vertex expanded into the triangle on 0,10,11. The rule is symmetric.",
+      "lean_statement_sha256": "b26b841a9d8a8858d9cb5d75676601a415db85943d510413ade334aa82d1048a"
+    },
+    {
+      "claim_id": "helper_TietzeGraph_loopless",
+      "informal_statement": "The adjacency relation `tietzeAdj` of the Tietze graph on {0, ..., 11} is irreflexive: no element is adjacent to itself.",
+      "lean_theorem": "VizingTotal.TietzeGraph_loopless",
+      "fidelity": "exact",
+      "justification": "Every internal triangle edge and every retained or reattached Petersen edge has different endpoints.",
+      "lean_statement_sha256": "faa3e1c4a9991389263d16724f04d54393470c4817d76c28cc08c1d08d546e99"
+    },
+    {
+      "claim_id": "prop_auxcensus",
+      "informal_statement": "`prop_auxcensus` is checked by an external certificate shipped with the manuscript, not by Lean, and is not part of this package.",
+      "fidelity": "unformalized",
+      "outside_lean_class": "external_compute_scale",
+      "outside_lean_barrier": "The source ledger assigns this census to an external manuscript certificate. The clean-room inputs contain neither the census statement with its counts nor its certificate or a corresponding Lean declaration.",
+      "justification": "The ledger explicitly excludes this item from the Lean package. No compared theorem uses the certificate as a hypothesis."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.C4SplitFactor",
+      "justification": "The upper block uses a cyclic successor modulo n−2. A valid upper index is at least 2 and below n, forcing n−2 ≥ 1. At n=3 the shift coincides with the identity."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.C4SplitFactor",
+      "justification": "The upper branch requires both indices at least two. For n≤2 it is unreachable, so truncating the offsets or the modulus creates no spurious edge."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.C4SplitFactor_loopless",
+      "justification": "The upper block uses a cyclic successor modulo n−2. A valid upper index is at least 2 and below n, forcing n−2 ≥ 1. At n=3 the shift coincides with the identity."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.C4SplitFactor_loopless",
+      "justification": "The upper branch requires both indices at least two. For n≤2 it is unreachable, so truncating the offsets or the modulus creates no spurious edge."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.C4SplitFactor_symm",
+      "justification": "The upper block uses a cyclic successor modulo n−2. A valid upper index is at least 2 and below n, forcing n−2 ≥ 1. At n=3 the shift coincides with the identity."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.C4SplitFactor_symm",
+      "justification": "The upper branch requires both indices at least two. For n≤2 it is unreachable, so truncating the offsets or the modulus creates no spurious edge."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.GDeltaVert",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.GDeltaVert.priv",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.GDeltaVert.priv.inj",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.GDeltaVert.priv.injEq",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.GDeltaVert.rec",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.HDeltaStar",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.HDeltaStar_loopless",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.HDeltaStar_symm",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.HDeltaVert",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.HDeltaVert.priv",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.HDeltaVert.priv.inj",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.HDeltaVert.priv.injEq",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.HDeltaVert.rec",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.HFourGraph",
+      "justification": "The cyclic successor of a block is taken modulo the fixed positive size four, including the link from block 3 to block 0."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.HFourGraph_loopless",
+      "justification": "The cyclic successor of a block is taken modulo the fixed positive size four, including the link from block 3 to block 0."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.HFourGraph_symm",
+      "justification": "The cyclic successor of a block is taken modulo the fixed positive size four, including the link from block 3 to block 0."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.IndependentSeedPeelCertificate",
+      "justification": "The strict bound uses max(q−degree,0) by definition of a peel certificate in the ledger. A complement vertex with degree at least q fails the bound, while an empty complement has no vertex to test. The generated declarations carry this same field."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.IndependentSeedPeelCertificate.mk",
+      "justification": "The strict bound uses max(q−degree,0) by definition of a peel certificate in the ledger. A complement vertex with degree at least q fails the bound, while an empty complement has no vertex to test. The generated declarations carry this same field."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.IndependentSeedPeelCertificate.mk.inj",
+      "justification": "The strict bound uses max(q−degree,0) by definition of a peel certificate in the ledger. A complement vertex with degree at least q fails the bound, while an empty complement has no vertex to test. The generated declarations carry this same field."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.IndependentSeedPeelCertificate.mk.injEq",
+      "justification": "The strict bound uses max(q−degree,0) by definition of a peel certificate in the ledger. A complement vertex with degree at least q fails the bound, while an empty complement has no vertex to test. The generated declarations carry this same field."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.IndependentSeedPeelCertificate.rec",
+      "justification": "The strict bound uses max(q−degree,0) by definition of a peel certificate in the ledger. A complement vertex with degree at least q fails the bound, while an empty complement has no vertex to test. The generated declarations carry this same field."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.IsConformable",
+      "justification": "Both remainders are taken modulo two. All palette labels are tested, so an unused class contributes parity zero."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.MobiusLadder",
+      "justification": "A vertex label below 2k forces k positive, so modular shifts act on a positive cycle. At k=0 there is no label pair."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.MobiusLadder_symm",
+      "justification": "A vertex label below 2k forces k positive, so modular shifts act on a positive cycle. At k=0 there is no label pair."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.OddCycle",
+      "justification": "The modulus 2m+1 is always positive. At m=0 the separate inequality of the endpoints suppresses a loop."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.PrismGraph",
+      "justification": "Remainder modulo n defines cyclic succession in each layer. When n=0 the vertex type is empty and at n=1 the unequal-endpoint guard excludes layer loops."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.PrismGraph",
+      "justification": "The upper-layer branch requires each endpoint at least n before its offset by n affects adjacency."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.PrismGraph_symm",
+      "justification": "Remainder modulo n defines cyclic succession in each layer. When n=0 the vertex type is empty and at n=1 the unequal-endpoint guard excludes layer loops."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.PrismGraph_symm",
+      "justification": "The upper-layer branch requires each endpoint at least n before its offset by n affects adjacency."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.PrismL10",
+      "justification": "Remainder modulo 5 defines cyclic succession in each layer. The modulus is the positive constant five."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.PrismL10",
+      "justification": "The upper-layer branch requires each endpoint at least 5 before its offset by 5 affects adjacency."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.PrismL10_symm",
+      "justification": "Remainder modulo 5 defines cyclic succession in each layer. The modulus is the positive constant five."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.PrismL10_symm",
+      "justification": "The upper-layer branch requires each endpoint at least 5 before its offset by 5 affects adjacency."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "VizingTotal.alphaTotal",
+      "justification": "The empty set is independent, hence the family over which the finite supremum is taken is nonempty. Its maximum is attained and equals zero on the empty graph."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.deficiency",
+      "justification": "A vertex degree is at most the graph maximum. If there are no vertices the sum is empty."
+    },
+    {
+      "kind": "shadows_library_name",
+      "declaration": "VizingTotal.deleteEdges",
+      "justification": "The qualified local operation retains the vertex type and excludes exactly the given underlying unordered edges from adjacency."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.gDeltaAdj",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.gDeltaVertEquiv",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.gDeltaVertEquiv_left",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.gDeltaVertEquiv_right",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.hDeltaIntEdge",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.hDeltaVertFromSum",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.hDeltaVertToSum",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.hDeltaVert_left",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.hDeltaVert_right",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.instDecidableEqGDeltaVert.decEq",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "shadows_library_name",
+      "declaration": "VizingTotal.instDecidableEqGDeltaVert.decEq",
+      "justification": "The type fixes the generated decidable equality on this vertex family. Its successful and unsuccessful branches carry proofs of equality and inequality for those vertices."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.instDecidableEqHDeltaVert.decEq",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "shadows_library_name",
+      "declaration": "VizingTotal.instDecidableEqHDeltaVert.decEq",
+      "justification": "The type fixes the generated decidable equality on this vertex family. Its successful and unsuccessful branches carry proofs of equality and inequality for those vertices."
+    },
+    {
+      "kind": "shadows_library_name",
+      "declaration": "VizingTotal.instDecidableEqHFourVert.decEq",
+      "justification": "The type fixes the generated decidable equality on this vertex family. Its successful and unsuccessful branches carry proofs of equality and inequality for those vertices."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.instDecidableRelC4SplitFactor",
+      "justification": "The upper block uses a cyclic successor modulo n−2. A valid upper index is at least 2 and below n, forcing n−2 ≥ 1. At n=3 the shift coincides with the identity."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.instDecidableRelC4SplitFactor",
+      "justification": "The upper branch requires both indices at least two. For n≤2 it is unreachable, so truncating the offsets or the modulus creates no spurious edge."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.instDecidableRelGDeltaStar",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.instDecidableRelHDeltaStar",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.instDecidableRelHFourGraph",
+      "justification": "The cyclic successor of a block is taken modulo the fixed positive size four, including the link from block 3 to block 0."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.instDecidableRelMobiusLadder",
+      "justification": "A vertex label below 2k forces k positive, so modular shifts act on a positive cycle. At k=0 there is no label pair."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.instDecidableRelOddCycle",
+      "justification": "The modulus 2m+1 is always positive. At m=0 the separate inequality of the endpoints suppresses a loop."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.instDecidableRelPrismGraph",
+      "justification": "Remainder modulo n defines cyclic succession in each layer. When n=0 the vertex type is empty and at n=1 the unequal-endpoint guard excludes layer loops."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.instDecidableRelPrismGraph",
+      "justification": "The upper-layer branch requires each endpoint at least n before its offset by n affects adjacency."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.instDecidableRelPrismL10",
+      "justification": "Remainder modulo 5 defines cyclic succession in each layer. The modulus is the positive constant five."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.instDecidableRelPrismL10",
+      "justification": "The upper-layer branch requires each endpoint at least 5 before its offset by 5 affects adjacency."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.instFintypeGDeltaVert",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.instFintypeHDeltaVert",
+      "justification": "The private coordinate lies in Fin (Δ−1). This is the specified empty private range at Δ=0 or 1, and exactly Δ−1 labels for Δ≥2. The same range occurs on both sides of coordinate conversions and in dependent constructor cases."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.k_pred_succ_monochromatic_forcing",
+      "justification": "Δ ≥ 2 gives Δ−1 ≥ 1 for the smaller part, the private index range and the edge multiplicities."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "VizingTotal.mobiusChiF",
+      "justification": "The exceptional fractions are formed in the rationals with denominators 6, 7 and 11."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "VizingTotal.omegaTotal",
+      "justification": "The empty set is a clique, hence the family over which the finite supremum is taken is nonempty. Its maximum is attained and equals zero on the empty graph."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "VizingTotal.pairBit",
+      "justification": "Consecutive factors b(b−1) have even product. At zero the product is zero. Natural division by two gives the exact triangular offset."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.pairBit",
+      "justification": "For distinct sorted labels a<b the larger b is positive. Underflow can only occur for b=0, where both labels are zero and the diagonal is rejected."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "VizingTotal.paper_bipartite",
+      "justification": "The rational bound has n+k in the denominator only under n ≥ 1. The matching bound also covers the empty case without division."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.paper_bipartite",
+      "justification": "In both the degree and the numerator, k ≤ n ensures the natural difference n−k is exact, including equality."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "VizingTotal.paper_c2n",
+      "justification": "Both occurrences of n are cast to rationals before forming the quotient, and n+1 is positive."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.paper_c4split_of_iso",
+      "justification": "The test at modulus two is oddness and applies only to the branch with n ≥ 5."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "VizingTotal.paper_census_full",
+      "justification": "The four nonintegral representative optima use rational division by three. Neither the inequalities nor the exact optima round them down."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "VizingTotal.paper_deficiency_dual",
+      "justification": "Finiteness and a nonempty vertex type make the rational vertex-count denominator positive in both bounds."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.paper_deficiency_dual",
+      "justification": "The subtraction in the displayed bound has rational type. Inside deficiency the natural summands subtract each degree from its maximum, which bounds it."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.paper_fanpeel_full",
+      "justification": "The universal parameter satisfies D ≥ 3 before the center-degree test D−1."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.paper_gDeltaStar",
+      "justification": "The vertex count, the doubled class count and the private offsets use 2Δ−1, 3Δ−2 and Δ−1 with Δ ≥ 3."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "VizingTotal.paper_gDeltaStar_equitable",
+      "justification": "In the odd branch Δ+1 is even, hence dividing (Δ+1)(2Δ−1) by two in the naturals is exact."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.paper_gDeltaStar_equitable",
+      "justification": "Remainder one modulo two encodes precisely the odd branch. The even branch separately assumes Δ=2q."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.paper_gDeltaStar_equitable",
+      "justification": "Δ ≥ 3 ensures 2Δ−1 is positive, and Δ=2q then gives q ≥ 2, so the smaller even-case class size is positive."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.paper_hDeltaStar",
+      "justification": "Δ ≥ 3 guards 4Δ−2, 2Δ−1 and 3Δ−2. The private range at four uses 4−1=3."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "VizingTotal.paper_mobius",
+      "justification": "The quotient of the natural matching count by 3 takes its floor, as specified."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.paper_mobius",
+      "justification": "At k ≥ 2, 4k−1 ≥ 7, so the natural numerator cannot underflow."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "VizingTotal.paper_peel",
+      "justification": "The odd cycle length 2m+1 is positive even at m=0. The latter would require a loop, whereas m=1 has a triangle instance."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.paper_peel",
+      "justification": "The ledger specifies truncated q−degree. If degree ≥ q the singleton subset at that vertex fails strict degeneracy and the vertex cannot occur in the complement order."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "VizingTotal.paper_prism",
+      "justification": "The matching bound floors 4n/3 in the naturals. The fractional optimum at five uses 25/6 in the rationals. Both denominators are positive."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "VizingTotal.paper_small_regular",
+      "justification": "25/6, 7/2 and 21/4 are rational numbers with strictly positive denominators."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "VizingTotal.paper_twofactor",
+      "justification": "The denominator n+1 is positive and division takes place in the rationals."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "VizingTotal.paper_twofactor",
+      "justification": "The outer n ≥ 3 ensures that the degree n−2 is positive."
+    }
+  ],
+  "external_hypotheses": [],
+  "shipped_source_files": 20
+}

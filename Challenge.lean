@@ -369,10 +369,12 @@ def C4SplitFactor (n : ℕ) : SimpleGraph (Fin n ⊕ Fin n) where
   loopless := C4SplitFactor_loopless n
 instance instDecidableRelC4SplitFactor (n : ℕ) : DecidableRel (C4SplitFactor n).Adj := fun x y => Sum.casesOn x (fun i => Sum.casesOn y (fun _ => inferInstanceAs (Decidable False)) (fun j => inferInstanceAs (Decidable ((i.val < 2 ∧ j.val < 2) ∨ (2 ≤ i.val ∧ 2 ≤ j.val ∧ (j.val - 2 = i.val - 2 ∨ j.val - 2 = (i.val - 2 + 1) % (n - 2))))))) (fun j => Sum.casesOn y (fun i => inferInstanceAs (Decidable ((i.val < 2 ∧ j.val < 2) ∨ (2 ≤ i.val ∧ 2 ≤ j.val ∧ (j.val - 2 = i.val - 2 ∨ j.val - 2 = (i.val - 2 + 1) % (n - 2)))))) (fun _ => inferInstanceAs (Decidable False)))
 def ChiEdgeEq {V : Type*} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj] (k : ℕ) : Prop := (∃ c : G.edgeSet → Fin k, IsProperEdgeColoring G k c) ∧ ∀ m : ℕ, m < k → ¬ ∃ c : G.edgeSet → Fin m, IsProperEdgeColoring G m c
-def graphIsoSetoid (n : ℕ) : Setoid (SimpleGraph (Fin n)) where
-  r G H := Nonempty (G ≃g H)
+structure LabeledGraph (n : ℕ) where
+  val : SimpleGraph (Fin n)
+def graphIsoSetoid (n : ℕ) : Setoid (LabeledGraph n) where
+  r G H := Nonempty (G.val ≃g H.val)
   iseqv :=
-    ⟨fun G => ⟨SimpleGraph.Iso.refl⟩,
+    ⟨fun _ => ⟨SimpleGraph.Iso.refl⟩,
      fun ⟨e⟩ => ⟨e.symm⟩,
      fun ⟨e₁⟩ ⟨e₂⟩ => ⟨e₁.trans e₂⟩⟩
 abbrev UnlabeledGraph (n : ℕ) : Type := Quotient (graphIsoSetoid n)
@@ -394,10 +396,16 @@ noncomputable def simpleGraphEquivPairs (n : ℕ) :
   invFun := simpleGraphOfPairs n
   left_inv := simpleGraphEquivPairs_left n
   right_inv := simpleGraphEquivPairs_right n
-noncomputable instance instFintypeSimpleGraphFin (n : ℕ) : Fintype (SimpleGraph (Fin n)) :=
-  Fintype.ofEquiv _ (simpleGraphEquivPairs n).symm
+noncomputable def labeledGraphEquivPairs (n : ℕ) :
+    LabeledGraph n ≃ ({p : Fin n × Fin n // p.1.val < p.2.val} → Bool) where
+  toFun := fun G => simpleGraphEquivPairs n G.val
+  invFun := fun f => ⟨(simpleGraphEquivPairs n).symm f⟩
+  left_inv := fun G => congrArg LabeledGraph.mk ((simpleGraphEquivPairs n).left_inv G.val)
+  right_inv := fun f => (simpleGraphEquivPairs n).right_inv f
+noncomputable instance instFintypeLabeledGraph (n : ℕ) : Fintype (LabeledGraph n) :=
+  Fintype.ofEquiv _ (labeledGraphEquivPairs n).symm
 noncomputable instance instFintypeUnlabeledGraph (n : ℕ) : Fintype (UnlabeledGraph n) :=
-  @Quotient.fintype (SimpleGraph (Fin n)) (instFintypeSimpleGraphFin n) (graphIsoSetoid n) (Classical.decRel _)
+  @Quotient.fintype (LabeledGraph n) (instFintypeLabeledGraph n) (graphIsoSetoid n) (Classical.decRel _)
 theorem connected_iff_of_iso {V W : Type*} {G : SimpleGraph V} {H : SimpleGraph W} (e : G ≃g H) : G.Connected ↔ H.Connected := by sorry
 def pairBit (u v : ℕ) : ℕ :=
   let a := min u v
@@ -411,11 +419,11 @@ def bitGraph (n mask : ℕ) : SimpleGraph (Fin n) where
   symm := ⟨bitGraph_symm n mask⟩
   loopless := bitGraph_loopless n mask
 instance instDecidableRelBitGraph (n mask : ℕ) : DecidableRel (bitGraph n mask).Adj := fun u v => inferInstanceAs (Decidable (bitAdj mask u.val v.val = true))
-def UnlabeledConnected {n : ℕ} : UnlabeledGraph n → Prop := Quotient.lift (fun G => G.Connected) (fun _ _ ⟨e⟩ => propext (connected_iff_of_iso e))
-theorem unlabeledIsType1_sound {n : ℕ} (G H : SimpleGraph (Fin n)) (h : (graphIsoSetoid n).r G H) : (@IsType1 (Fin n) _ G (Classical.decRel G.Adj)) = (@IsType1 (Fin n) _ H (Classical.decRel H.Adj)) := by sorry
-theorem unlabeledIsType2_sound {n : ℕ} (G H : SimpleGraph (Fin n)) (h : (graphIsoSetoid n).r G H) : (@IsType2 (Fin n) _ G (Classical.decRel G.Adj)) = (@IsType2 (Fin n) _ H (Classical.decRel H.Adj)) := by sorry
-def UnlabeledIsType1 {n : ℕ} : UnlabeledGraph n → Prop := Quotient.lift (fun G => @IsType1 (Fin n) _ G (Classical.decRel G.Adj)) unlabeledIsType1_sound
-def UnlabeledIsType2 {n : ℕ} : UnlabeledGraph n → Prop := Quotient.lift (fun G => @IsType2 (Fin n) _ G (Classical.decRel G.Adj)) unlabeledIsType2_sound
+def UnlabeledConnected {n : ℕ} : UnlabeledGraph n → Prop := Quotient.lift (fun G => G.val.Connected) (fun _ _ ⟨e⟩ => propext (connected_iff_of_iso e))
+theorem unlabeledIsType1_sound {n : ℕ} (G H : LabeledGraph n) (h : (graphIsoSetoid n).r G H) : (@IsType1 (Fin n) _ G.val (Classical.decRel G.val.Adj)) = (@IsType1 (Fin n) _ H.val (Classical.decRel H.val.Adj)) := by sorry
+theorem unlabeledIsType2_sound {n : ℕ} (G H : LabeledGraph n) (h : (graphIsoSetoid n).r G H) : (@IsType2 (Fin n) _ G.val (Classical.decRel G.val.Adj)) = (@IsType2 (Fin n) _ H.val (Classical.decRel H.val.Adj)) := by sorry
+def UnlabeledIsType1 {n : ℕ} : UnlabeledGraph n → Prop := Quotient.lift (fun G => @IsType1 (Fin n) _ G.val (Classical.decRel G.val.Adj)) unlabeledIsType1_sound
+def UnlabeledIsType2 {n : ℕ} : UnlabeledGraph n → Prop := Quotient.lift (fun G => @IsType2 (Fin n) _ G.val (Classical.decRel G.val.Adj)) unlabeledIsType2_sound
 abbrev T2_K2 : SimpleGraph (Fin 2) := bitGraph 2 1
 abbrev T2_C4 : SimpleGraph (Fin 4) := bitGraph 4 30
 abbrev T2_K4 : SimpleGraph (Fin 4) := bitGraph 4 63
@@ -425,8 +433,8 @@ abbrev T2_K33 : SimpleGraph (Fin 6) := bitGraph 6 7672
 abbrev T2_K6MinusK13K2 : SimpleGraph (Fin 6) := bitGraph 6 4094
 abbrev T2_K6MinusE : SimpleGraph (Fin 6) := bitGraph 6 16383
 abbrev T2_K6 : SimpleGraph (Fin 6) := bitGraph 6 32767
-theorem unlabeledConnCubic8_sound (G H : SimpleGraph (Fin 8)) (h : (graphIsoSetoid 8).r G H) : (G.Connected ∧ @SimpleGraph.IsRegularOfDegree (Fin 8) G (fun v => @Subtype.fintype _ _ (Classical.decPred _) _) 3) = (H.Connected ∧ @SimpleGraph.IsRegularOfDegree (Fin 8) H (fun v => @Subtype.fintype _ _ (Classical.decPred _) _) 3) := by sorry
-def UnlabeledConnCubic8 : UnlabeledGraph 8 → Prop := Quotient.lift (fun G => G.Connected ∧ @SimpleGraph.IsRegularOfDegree (Fin 8) G (fun v => @Subtype.fintype _ _ (Classical.decPred _) _) 3) unlabeledConnCubic8_sound
+theorem unlabeledConnCubic8_sound (G H : LabeledGraph 8) (h : (graphIsoSetoid 8).r G H) : (G.val.Connected ∧ @SimpleGraph.IsRegularOfDegree (Fin 8) G.val (fun v => @Subtype.fintype _ _ (Classical.decPred _) _) 3) = (H.val.Connected ∧ @SimpleGraph.IsRegularOfDegree (Fin 8) H.val (fun v => @Subtype.fintype _ _ (Classical.decPred _) _) 3) := by sorry
+def UnlabeledConnCubic8 : UnlabeledGraph 8 → Prop := Quotient.lift (fun G => G.val.Connected ∧ @SimpleGraph.IsRegularOfDegree (Fin 8) G.val (fun v => @Subtype.fintype _ _ (Classical.decPred _) _) 3) unlabeledConnCubic8_sound
 def petersenAdj (u v : Fin 10) : Prop :=
   let a := min u.val v.val; let b := max u.val v.val
   (a = 0 ∧ (b = 1 ∨ b = 4 ∨ b = 5)) ∨
@@ -652,7 +660,7 @@ theorem paper_census_full :
      letI := Classical.decPred (fun q : UnlabeledGraph 8 => UnlabeledConnCubic8 q ∧ UnlabeledIsType2 q)
      (Finset.univ.filter UnlabeledConnCubic8).card = 5 ∧
      (Finset.univ.filter fun q : UnlabeledGraph 8 => UnlabeledConnCubic8 q ∧ UnlabeledIsType2 q) =
-       {Quotient.mk (graphIsoSetoid 8) (MobiusLadder 4)} ∧
+       {Quotient.mk (graphIsoSetoid 8) ⟨MobiusLadder 4⟩} ∧
      IsConformable (MobiusLadder 4) ∧ FracTotalEq (MobiusLadder 4) 4) ∧
     ((PetersenGraph.IsRegularOfDegree 3 ∧ ChiEdgeEq PetersenGraph 4 ∧ ChiTotalEq PetersenGraph 4) ∧
      (BridgedCubic10.Connected ∧ BridgedCubic10.IsRegularOfDegree 3 ∧
