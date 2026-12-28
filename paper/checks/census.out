@@ -1,0 +1,34 @@
+census of simple graphs on 2..6 vertices (connected classes)
+n=2: unlabeled 2, connected 1, Type 1 0, Type 2 1
+n=3: unlabeled 4, connected 2, Type 1 2, Type 2 0
+n=4: unlabeled 11, connected 6, Type 1 4, Type 2 2
+n=5: unlabeled 34, connected 21, Type 1 20, Type 2 1
+n=6: unlabeled 156, connected 112, Type 1 107, Type 2 5
+totals 2<=n<=6: unlabeled 207, connected 142, Type 1 133, Type 2 9
+stratum I: 6
+   n=2 edges 1: [(0, 1)]  chi_f''=3
+   n=4 edges 6: [(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)]  chi_f''=5
+   n=5 edges 5: [(0, 3), (0, 4), (1, 2), (1, 4), (2, 3)]  chi_f''=10/3
+   n=6 edges 9: [(0, 3), (0, 4), (0, 5), (1, 3), (1, 4), (1, 5), (2, 3), (2, 4), (2, 5)]  chi_f''=5
+   n=6 edges 14: [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (1, 2), (1, 3), (1, 4), (1, 5), (2, 3), (2, 4), (2, 5), (3, 4), (3, 5)]  chi_f''=19/3
+   n=6 edges 15: [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (1, 2), (1, 3), (1, 4), (1, 5), (2, 3), (2, 4), (2, 5), (3, 4), (3, 5), (4, 5)]  chi_f''=7
+stratum II: 0
+stratum III: 3
+   n=4 edges 4: [(0, 2), (0, 3), (1, 2), (1, 3)]  chi_f''=4
+   n=6 edges 8: [(0, 3), (0, 4), (0, 5), (1, 3), (1, 4), (1, 5), (2, 3), (2, 4)]  chi_f''=13/3
+   n=6 edges 11: [(0, 2), (0, 3), (0, 4), (0, 5), (1, 2), (1, 3), (1, 4), (1, 5), (2, 3), (2, 4), (3, 4)]  chi_f''=16/3
+stratum IV: 0
+every connected graph with 2<=n<=6 vertices has ceil(chi_f'') = chi'' : verified
+connected cubic graphs on 8 vertices
+labeled connected cubic graphs up to isomorphism: 5
+   Type 2: conformable=True chi_f''=4 edges [(0, 1), (0, 2), (0, 3), (1, 4), (1, 5), (2, 4), (2, 6), (3, 5), (3, 7), (4, 7), (5, 6), (6, 7)]
+exactly 1 of the 5 is Type 2 (the Wagner graph M_8): conformable, chi_f''=4
+selected cubic graphs of order 10 and 12
+   Petersen: chi'' = 4
+   Petersen: no proper 3-edge coloring, a proper 4-edge coloring: chi' = 4
+   pentagonal prism L10: chi'' = 5
+   bridged cubic graph B10: chi'' = 4
+   bridged cubic graph B10: no proper 3-edge coloring, a proper 4-edge coloring: chi' = 4
+   Tietze graph: chi'' = 4
+   Tietze graph: no proper 3-edge coloring, a proper 4-edge coloring: chi' = 4
+CENSUS CHECK: PASS

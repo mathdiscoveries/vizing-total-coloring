@@ -1,0 +1,24 @@
+auxiliary class A_D, D <= 5 (all strata s + p = D, 2 <= s <= D)
+labeled members: vertex set {0, ..., s + 2p}, center 0, J = the star 0i (1 <= i <= s) and the matching (s+1)(s+2), ..., (s+2p-1)(s+2p); star fixed: c(0i) = i - 1
+  stratum D=2 s=2 p=0: |V|=3 unlabeled 1 labeled 1 every maximal member has a (D+1)-edge coloring rainbow on J: True Kempe-audit scope: trivial_p0
+  stratum D=3 s=3 p=0: |V|=4 unlabeled 1 labeled 1 every maximal member has a (D+1)-edge coloring rainbow on J: True Kempe-audit scope: trivial_p0
+  stratum D=3 s=2 p=1: |V|=5 unlabeled 3 labeled 5 every maximal member has a (D+1)-edge coloring rainbow on J: True Kempe-audit scope: exhaustive_all_proper_colorings
+  stratum D=4 s=4 p=0: |V|=5 unlabeled 1 labeled 1 every maximal member has a (D+1)-edge coloring rainbow on J: True Kempe-audit scope: trivial_p0
+  stratum D=4 s=3 p=1: |V|=6 unlabeled 4 labeled 17 every maximal member has a (D+1)-edge coloring rainbow on J: True Kempe-audit scope: exhaustive_all_proper_colorings
+  stratum D=4 s=2 p=2: |V|=7 unlabeled 17 labeled 138 every maximal member has a (D+1)-edge coloring rainbow on J: True Kempe-audit scope: existence_only
+  stratum D=5 s=5 p=0: |V|=6 unlabeled 1 labeled 1 every maximal member has a (D+1)-edge coloring rainbow on J: True Kempe-audit scope: trivial_p0
+  stratum D=5 s=4 p=1: |V|=7 unlabeled 8 labeled 71 every maximal member has a (D+1)-edge coloring rainbow on J: True Kempe-audit scope: seeded_single_coloring_per_maximal_graph
+  stratum D=5 s=3 p=2: |V|=8 unlabeled 62 labeled 1449 every maximal member has a (D+1)-edge coloring rainbow on J: True Kempe-audit scope: existence_only
+  stratum D=5 s=2 p=3: |V|=9 unlabeled 604 labeled 42963 every maximal member has a (D+1)-edge coloring rainbow on J: True Kempe-audit scope: existence_only
+totals over the ten strata: unlabeled 702, labeled 44647
+  of which D=5: unlabeled 675, labeled 44484
+  (D,s,p)=(3,2,1): 76 star-fixed proper 4-edge colorings, largest Kempe distance to a rainbow coloring = 2
+  (D,s,p)=(4,3,1): 3276 star-fixed proper 5-edge colorings, largest Kempe distance to a rainbow coloring = 2
+connected labeled graphs on 5 vertices: 728 checked, 565 admit an independent-seed peel certificate at q = Delta + 1
+(3,2,1) Kempe-distance histogram over 76 star-fixed colorings: {0: 40, 1: 32, 2: 4}; over all 912 proper 4-edge-colorings: {0: 480, 1: 384, 2: 48}
+  (3, 2, 1): 5 labeled maximal graphs, 76 star-fixed colorings, every one reaches a rainbow coloring; unrestricted single-chain distance histogram {0: 40, 1: 32, 2: 4}
+  (4, 3, 1): 17 labeled maximal graphs, 3276 star-fixed colorings, every one reaches a rainbow coloring; unrestricted single-chain distance histogram {0: 1008, 1: 1752, 2: 516}
+  (5, 4, 1): 71 labeled maximal graphs, 473088 star-fixed colorings, every one reaches a rainbow coloring; unrestricted single-chain distance histogram {0: 145824, 1: 258192, 2: 68832, 3: 240}
+(4, 3, 1): 196560 proper 5-edge colorings in all, 3276 for each of the 60 ordered assignments of three star colors
+(4,2,2): 17 classes / 138 labeled maximal graphs; Lemma 27 holds for both choices of x1y1 and all 580 maximal M1prime; a matching through x1y1 avoiding v0 and e2 covers the degree-4 vertices of H for at least one choice in 14/17 classes and for both in 9/17
+AUXILIARY CHECK: PASS

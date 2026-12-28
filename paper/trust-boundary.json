@@ -1,0 +1,4659 @@
+{
+  "schema_version": 2,
+  "paper_title": "Partial Results on Total Coloring: Mobius Ladders, Prisms, Dense Bipartite Graphs, and Separating Families",
+  "human_referee_status": "unrefereed",
+  "lean": {
+    "enabled": true,
+    "leandir": "lean",
+    "target": "VizingTotal",
+    "root_module": "VizingTotal",
+    "verify_file": "VizingTotal/Verify.lean",
+    "axioms_out": "VizingTotal/axioms.out",
+    "receipt_json": "VizingTotal/receipt.json",
+    "allow_native_decide": false,
+    "allow_partial_in_helpers": false,
+    "require_full_verify_coverage": true,
+    "closure_hashes": {
+      "VizingTotal.lean": "e8b7c5aa41565c8298c7bf8ea591bc2d447f3f48a0379ad2cc6372b0078b8d01",
+      "VizingTotal/AuxiliaryKempe.lean": "c4c72b68709741b022e46a97d933bf99d7551edfc0fca6a40bdbf813c4d75429",
+      "VizingTotal/Basic.lean": "e2fc7ad4c0182678564ec3491d699f128d770802c4deb3d93caf315281af753a",
+      "VizingTotal/BipartiteTwoFactor.lean": "a11ff1211d61f6f72837a19be70a351535596e26991c58e1dff42065bd20a43a",
+      "VizingTotal/DeltaSeparation.lean": "fc3238c15c36299ee74c370ebc5d28070e943962c8294773b91c0a689be3363a",
+      "VizingTotal/EquitableGDelta.lean": "cde7afdaf734d73c2c1d9fa658b555ed1968c84c7079a050cad7c01d6e29f4a6",
+      "VizingTotal/FanPeel.lean": "8f31469960be2e79f15e4e4da4fd002fe3453b3725d3f3602950081859d51808",
+      "VizingTotal/GalvinHDelta.lean": "c7d98921b066086c5c910c1bfb17cb92ebb1a54fcf53c50a01aa9493ec28213c",
+      "VizingTotal/IndependentSeedBarrier.lean": "ab63f400721bb5403154f6606550b320671528e0e500b7a7ad6a6d134e866c4a",
+      "VizingTotal/MobiusFrobenius.lean": "b2a134712d1c781fc568875a533cd23b5fc25b21a51b7819a89a151b0eddf6ac",
+      "VizingTotal/PaperDraft1.lean": "0c267d7ed94acb9d345814b72005bb5a85a1cc68d6cdd58e8aac107eab8e0a3e",
+      "VizingTotal/PaperDraft2.lean": "4724e4ede83c93e5e780f198be4b6915b7a5981c647501081d11361a02bb23a1",
+      "VizingTotal/Prisms.lean": "618e49719c70b7f1d70641b7a5293a81e419396913776552badbd55cfb5df725",
+      "VizingTotal/SmallCensus.lean": "61077fe3f5ab62e3e4454fb6124bc073eb346fbae4bdf47a6ada9abe81d9bd87",
+      "VizingTotal/SmallRegularRounding.lean": "c95f9a494cd979414c6d939e6d28138a3b52345a0718f45960ce148a567cc641"
+    },
+    "config_hashes": {
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "lake-manifest.json": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+      "lakefile_stanzas": "d9a49d1878e1b71d67631253d32af2475ee6da8c043fd038a02a3411ca56d796"
+    },
+    "closure_code_signatures": {
+      "VizingTotal.lean": {
+        "code_sha256": "40b797485aba98820bc52f3b3696eb47e07640e04327c1c07ca2f94fe95e6f9a",
+        "code_lines": 15,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "VizingTotal/AuxiliaryKempe.lean": {
+        "code_sha256": "18f78e1a05376ff37e963f53ef3a2bbc984f7a3dacfbb43bf70e572fc14c00f6",
+        "code_lines": 1467,
+        "doc_slots": [
+          [
+            6,
+            false,
+            "mod_doc"
+          ],
+          [
+            9,
+            false,
+            "mod_doc"
+          ],
+          [
+            11,
+            false,
+            "decl_doc"
+          ],
+          [
+            19,
+            false,
+            "decl_doc"
+          ],
+          [
+            22,
+            false,
+            "decl_doc"
+          ],
+          [
+            39,
+            false,
+            "decl_doc"
+          ],
+          [
+            113,
+            false,
+            "decl_doc"
+          ],
+          [
+            115,
+            false,
+            "decl_doc"
+          ],
+          [
+            117,
+            false,
+            "decl_doc"
+          ],
+          [
+            133,
+            false,
+            "decl_doc"
+          ],
+          [
+            185,
+            false,
+            "mod_doc"
+          ],
+          [
+            187,
+            false,
+            "decl_doc"
+          ],
+          [
+            192,
+            false,
+            "decl_doc"
+          ],
+          [
+            196,
+            false,
+            "decl_doc"
+          ],
+          [
+            241,
+            false,
+            "decl_doc"
+          ],
+          [
+            263,
+            false,
+            "decl_doc"
+          ],
+          [
+            270,
+            false,
+            "decl_doc"
+          ],
+          [
+            280,
+            false,
+            "decl_doc"
+          ],
+          [
+            294,
+            false,
+            "decl_doc"
+          ],
+          [
+            367,
+            false,
+            "decl_doc"
+          ],
+          [
+            390,
+            false,
+            "decl_doc"
+          ],
+          [
+            409,
+            false,
+            "mod_doc"
+          ],
+          [
+            410,
+            false,
+            "decl_doc"
+          ],
+          [
+            445,
+            false,
+            "decl_doc"
+          ],
+          [
+            468,
+            false,
+            "decl_doc"
+          ],
+          [
+            470,
+            false,
+            "decl_doc"
+          ],
+          [
+            472,
+            false,
+            "decl_doc"
+          ],
+          [
+            474,
+            false,
+            "decl_doc"
+          ],
+          [
+            650,
+            false,
+            "decl_doc"
+          ],
+          [
+            659,
+            false,
+            "decl_doc"
+          ],
+          [
+            664,
+            false,
+            "decl_doc"
+          ],
+          [
+            701,
+            false,
+            "decl_doc"
+          ],
+          [
+            960,
+            false,
+            "decl_doc"
+          ],
+          [
+            1062,
+            false,
+            "decl_doc"
+          ],
+          [
+            1074,
+            false,
+            "decl_doc"
+          ],
+          [
+            1080,
+            false,
+            "decl_doc"
+          ],
+          [
+            1147,
+            false,
+            "decl_doc"
+          ],
+          [
+            1159,
+            false,
+            "decl_doc"
+          ],
+          [
+            1249,
+            false,
+            "decl_doc"
+          ],
+          [
+            1265,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "VizingTotal/Basic.lean": {
+        "code_sha256": "ea08d22ca8066d25487d9e3f958423ed7f444f46c82f8fa8e8cd29e812a216fd",
+        "code_lines": 1996,
+        "doc_slots": [
+          [
+            16,
+            false,
+            "mod_doc"
+          ],
+          [
+            19,
+            false,
+            "mod_doc"
+          ],
+          [
+            21,
+            false,
+            "decl_doc"
+          ],
+          [
+            22,
+            false,
+            "decl_doc"
+          ],
+          [
+            38,
+            false,
+            "decl_doc"
+          ],
+          [
+            52,
+            false,
+            "decl_doc"
+          ],
+          [
+            62,
+            false,
+            "decl_doc"
+          ],
+          [
+            78,
+            false,
+            "decl_doc"
+          ],
+          [
+            81,
+            false,
+            "decl_doc"
+          ],
+          [
+            89,
+            false,
+            "decl_doc"
+          ],
+          [
+            91,
+            false,
+            "decl_doc"
+          ],
+          [
+            99,
+            false,
+            "decl_doc"
+          ],
+          [
+            135,
+            false,
+            "decl_doc"
+          ],
+          [
+            141,
+            false,
+            "decl_doc"
+          ],
+          [
+            169,
+            false,
+            "decl_doc"
+          ],
+          [
+            173,
+            false,
+            "decl_doc"
+          ],
+          [
+            184,
+            false,
+            "decl_doc"
+          ],
+          [
+            186,
+            false,
+            "decl_doc"
+          ],
+          [
+            188,
+            false,
+            "decl_doc"
+          ],
+          [
+            198,
+            false,
+            "decl_doc"
+          ],
+          [
+            251,
+            false,
+            "decl_doc"
+          ],
+          [
+            253,
+            false,
+            "decl_doc"
+          ],
+          [
+            255,
+            false,
+            "decl_doc"
+          ],
+          [
+            265,
+            false,
+            "decl_doc"
+          ],
+          [
+            267,
+            false,
+            "decl_doc"
+          ],
+          [
+            273,
+            false,
+            "mod_doc"
+          ],
+          [
+            273,
+            false,
+            "decl_doc"
+          ],
+          [
+            278,
+            false,
+            "decl_doc"
+          ],
+          [
+            280,
+            false,
+            "decl_doc"
+          ],
+          [
+            284,
+            false,
+            "decl_doc"
+          ],
+          [
+            286,
+            false,
+            "decl_doc"
+          ],
+          [
+            316,
+            false,
+            "decl_doc"
+          ],
+          [
+            334,
+            false,
+            "decl_doc"
+          ],
+          [
+            381,
+            false,
+            "decl_doc"
+          ],
+          [
+            405,
+            false,
+            "mod_doc"
+          ],
+          [
+            405,
+            false,
+            "decl_doc"
+          ],
+          [
+            476,
+            false,
+            "decl_doc"
+          ],
+          [
+            675,
+            false,
+            "decl_doc"
+          ],
+          [
+            711,
+            false,
+            "decl_doc"
+          ],
+          [
+            725,
+            false,
+            "decl_doc"
+          ],
+          [
+            739,
+            false,
+            "decl_doc"
+          ],
+          [
+            847,
+            false,
+            "decl_doc"
+          ],
+          [
+            953,
+            false,
+            "mod_doc"
+          ],
+          [
+            954,
+            false,
+            "decl_doc"
+          ],
+          [
+            956,
+            false,
+            "decl_doc"
+          ],
+          [
+            1087,
+            false,
+            "decl_doc"
+          ],
+          [
+            1118,
+            false,
+            "decl_doc"
+          ],
+          [
+            1126,
+            false,
+            "decl_doc"
+          ],
+          [
+            1140,
+            false,
+            "decl_doc"
+          ],
+          [
+            1190,
+            false,
+            "decl_doc"
+          ],
+          [
+            1202,
+            false,
+            "decl_doc"
+          ],
+          [
+            1342,
+            false,
+            "decl_doc"
+          ],
+          [
+            1381,
+            false,
+            "decl_doc"
+          ],
+          [
+            1415,
+            false,
+            "decl_doc"
+          ],
+          [
+            1667,
+            false,
+            "decl_doc"
+          ],
+          [
+            1783,
+            false,
+            "decl_doc"
+          ],
+          [
+            1864,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "VizingTotal/BipartiteTwoFactor.lean": {
+        "code_sha256": "d0ce04d644bb3c98868fa3cd9c7a80efeac39dde1cfbebcdc0f45144acb610ed",
+        "code_lines": 3632,
+        "doc_slots": [
+          [
+            10,
+            false,
+            "mod_doc"
+          ],
+          [
+            13,
+            false,
+            "mod_doc"
+          ],
+          [
+            33,
+            false,
+            "decl_doc"
+          ],
+          [
+            39,
+            false,
+            "decl_doc"
+          ],
+          [
+            130,
+            false,
+            "decl_doc"
+          ],
+          [
+            193,
+            false,
+            "mod_doc"
+          ],
+          [
+            194,
+            false,
+            "decl_doc"
+          ],
+          [
+            196,
+            false,
+            "decl_doc"
+          ],
+          [
+            200,
+            false,
+            "decl_doc"
+          ],
+          [
+            254,
+            false,
+            "decl_doc"
+          ],
+          [
+            326,
+            false,
+            "decl_doc"
+          ],
+          [
+            502,
+            false,
+            "mod_doc"
+          ],
+          [
+            503,
+            false,
+            "decl_doc"
+          ],
+          [
+            505,
+            false,
+            "decl_doc"
+          ],
+          [
+            507,
+            false,
+            "decl_doc"
+          ],
+          [
+            565,
+            false,
+            "decl_doc"
+          ],
+          [
+            574,
+            false,
+            "decl_doc"
+          ],
+          [
+            648,
+            false,
+            "decl_doc"
+          ],
+          [
+            914,
+            false,
+            "mod_doc"
+          ],
+          [
+            914,
+            false,
+            "decl_doc"
+          ],
+          [
+            924,
+            false,
+            "decl_doc"
+          ],
+          [
+            968,
+            false,
+            "decl_doc"
+          ],
+          [
+            1051,
+            false,
+            "decl_doc"
+          ],
+          [
+            1053,
+            false,
+            "decl_doc"
+          ],
+          [
+            1301,
+            false,
+            "mod_doc"
+          ],
+          [
+            1351,
+            false,
+            "mod_doc"
+          ],
+          [
+            1351,
+            false,
+            "decl_doc"
+          ],
+          [
+            1393,
+            false,
+            "decl_doc"
+          ],
+          [
+            1447,
+            false,
+            "decl_doc"
+          ],
+          [
+            1458,
+            false,
+            "decl_doc"
+          ],
+          [
+            1480,
+            false,
+            "decl_doc"
+          ],
+          [
+            1811,
+            false,
+            "decl_doc"
+          ],
+          [
+            2101,
+            false,
+            "mod_doc"
+          ],
+          [
+            2101,
+            false,
+            "decl_doc"
+          ],
+          [
+            2180,
+            false,
+            "decl_doc"
+          ],
+          [
+            2271,
+            false,
+            "decl_doc"
+          ],
+          [
+            2535,
+            false,
+            "decl_doc"
+          ],
+          [
+            2570,
+            false,
+            "decl_doc"
+          ],
+          [
+            2590,
+            false,
+            "mod_doc"
+          ],
+          [
+            2613,
+            false,
+            "decl_doc"
+          ],
+          [
+            2740,
+            false,
+            "decl_doc"
+          ],
+          [
+            2820,
+            false,
+            "decl_doc"
+          ],
+          [
+            2885,
+            false,
+            "decl_doc"
+          ],
+          [
+            3269,
+            false,
+            "decl_doc"
+          ],
+          [
+            3274,
+            false,
+            "decl_doc"
+          ],
+          [
+            3277,
+            false,
+            "decl_doc"
+          ],
+          [
+            3318,
+            false,
+            "decl_doc"
+          ],
+          [
+            3322,
+            false,
+            "decl_doc"
+          ],
+          [
+            3325,
+            false,
+            "decl_doc"
+          ],
+          [
+            3494,
+            false,
+            "decl_doc"
+          ],
+          [
+            3616,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "VizingTotal/DeltaSeparation.lean": {
+        "code_sha256": "3a4869aaa0c5cd167418487c87012d8d8f4f016e3e2e863264b8a70b0a64878c",
+        "code_lines": 1491,
+        "doc_slots": [
+          [
+            5,
+            false,
+            "mod_doc"
+          ],
+          [
+            8,
+            false,
+            "mod_doc"
+          ],
+          [
+            14,
+            false,
+            "decl_doc"
+          ],
+          [
+            20,
+            false,
+            "decl_doc"
+          ],
+          [
+            44,
+            false,
+            "decl_doc"
+          ],
+          [
+            46,
+            false,
+            "decl_doc"
+          ],
+          [
+            256,
+            false,
+            "mod_doc"
+          ],
+          [
+            256,
+            false,
+            "decl_doc"
+          ],
+          [
+            272,
+            false,
+            "decl_doc"
+          ],
+          [
+            310,
+            false,
+            "decl_doc"
+          ],
+          [
+            325,
+            false,
+            "decl_doc"
+          ],
+          [
+            460,
+            false,
+            "mod_doc"
+          ],
+          [
+            460,
+            false,
+            "decl_doc"
+          ],
+          [
+            462,
+            false,
+            "decl_doc"
+          ],
+          [
+            519,
+            false,
+            "decl_doc"
+          ],
+          [
+            784,
+            false,
+            "decl_doc"
+          ],
+          [
+            795,
+            false,
+            "mod_doc"
+          ],
+          [
+            795,
+            false,
+            "decl_doc"
+          ],
+          [
+            812,
+            false,
+            "decl_doc"
+          ],
+          [
+            833,
+            false,
+            "decl_doc"
+          ],
+          [
+            844,
+            false,
+            "decl_doc"
+          ],
+          [
+            846,
+            false,
+            "decl_doc"
+          ],
+          [
+            850,
+            false,
+            "decl_doc"
+          ],
+          [
+            1138,
+            false,
+            "decl_doc"
+          ],
+          [
+            1152,
+            false,
+            "decl_doc"
+          ],
+          [
+            1165,
+            false,
+            "mod_doc"
+          ],
+          [
+            1165,
+            false,
+            "decl_doc"
+          ],
+          [
+            1168,
+            false,
+            "decl_doc"
+          ],
+          [
+            1171,
+            false,
+            "decl_doc"
+          ],
+          [
+            1253,
+            false,
+            "decl_doc"
+          ],
+          [
+            1255,
+            false,
+            "decl_doc"
+          ],
+          [
+            1263,
+            false,
+            "decl_doc"
+          ],
+          [
+            1299,
+            false,
+            "decl_doc"
+          ],
+          [
+            1315,
+            false,
+            "decl_doc"
+          ],
+          [
+            1322,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "VizingTotal/EquitableGDelta.lean": {
+        "code_sha256": "9f74cb9fb21706d9e1998c4fc3c9c03b6f13ee2d05239fa0a38322df203e5364",
+        "code_lines": 1200,
+        "doc_slots": [
+          [
+            6,
+            false,
+            "mod_doc"
+          ],
+          [
+            9,
+            false,
+            "mod_doc"
+          ],
+          [
+            11,
+            false,
+            "decl_doc"
+          ],
+          [
+            56,
+            false,
+            "mod_doc"
+          ],
+          [
+            56,
+            false,
+            "decl_doc"
+          ],
+          [
+            68,
+            false,
+            "decl_doc"
+          ],
+          [
+            77,
+            false,
+            "decl_doc"
+          ],
+          [
+            93,
+            false,
+            "decl_doc"
+          ],
+          [
+            102,
+            false,
+            "decl_doc"
+          ],
+          [
+            156,
+            false,
+            "mod_doc"
+          ],
+          [
+            156,
+            false,
+            "decl_doc"
+          ],
+          [
+            457,
+            false,
+            "mod_doc"
+          ],
+          [
+            457,
+            false,
+            "decl_doc"
+          ],
+          [
+            570,
+            false,
+            "decl_doc"
+          ],
+          [
+            1162,
+            false,
+            "decl_doc"
+          ],
+          [
+            1166,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "VizingTotal/FanPeel.lean": {
+        "code_sha256": "72c067f8032f1a72e9f82c972f10bd35a2803af584ffb9b1a3ea30413ed4b3bb",
+        "code_lines": 1362,
+        "doc_slots": [
+          [
+            6,
+            false,
+            "mod_doc"
+          ],
+          [
+            9,
+            false,
+            "mod_doc"
+          ],
+          [
+            64,
+            false,
+            "decl_doc"
+          ],
+          [
+            86,
+            false,
+            "mod_doc"
+          ],
+          [
+            88,
+            false,
+            "decl_doc"
+          ],
+          [
+            91,
+            false,
+            "decl_doc"
+          ],
+          [
+            94,
+            false,
+            "decl_doc"
+          ],
+          [
+            97,
+            false,
+            "decl_doc"
+          ],
+          [
+            118,
+            false,
+            "decl_doc"
+          ],
+          [
+            157,
+            false,
+            "decl_doc"
+          ],
+          [
+            221,
+            false,
+            "decl_doc"
+          ],
+          [
+            385,
+            false,
+            "mod_doc"
+          ],
+          [
+            460,
+            false,
+            "decl_doc"
+          ],
+          [
+            529,
+            false,
+            "mod_doc"
+          ],
+          [
+            680,
+            false,
+            "decl_doc"
+          ],
+          [
+            885,
+            false,
+            "mod_doc"
+          ],
+          [
+            885,
+            false,
+            "decl_doc"
+          ],
+          [
+            995,
+            false,
+            "decl_doc"
+          ],
+          [
+            997,
+            false,
+            "decl_doc"
+          ],
+          [
+            1028,
+            false,
+            "decl_doc"
+          ],
+          [
+            1035,
+            false,
+            "decl_doc"
+          ],
+          [
+            1075,
+            false,
+            "decl_doc"
+          ],
+          [
+            1177,
+            false,
+            "decl_doc"
+          ],
+          [
+            1216,
+            false,
+            "decl_doc"
+          ],
+          [
+            1308,
+            false,
+            "mod_doc"
+          ],
+          [
+            1308,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "VizingTotal/GalvinHDelta.lean": {
+        "code_sha256": "5525c3372cd320ede5821a28069ab18ab56e74cd632a5a8c2f8f5033a86fef37",
+        "code_lines": 2296,
+        "doc_slots": [
+          [
+            6,
+            false,
+            "mod_doc"
+          ],
+          [
+            9,
+            false,
+            "mod_doc"
+          ],
+          [
+            11,
+            false,
+            "decl_doc"
+          ],
+          [
+            15,
+            false,
+            "decl_doc"
+          ],
+          [
+            105,
+            false,
+            "decl_doc"
+          ],
+          [
+            127,
+            false,
+            "decl_doc"
+          ],
+          [
+            132,
+            false,
+            "decl_doc"
+          ],
+          [
+            217,
+            false,
+            "decl_doc"
+          ],
+          [
+            275,
+            false,
+            "decl_doc"
+          ],
+          [
+            372,
+            false,
+            "decl_doc"
+          ],
+          [
+            378,
+            false,
+            "mod_doc"
+          ],
+          [
+            379,
+            false,
+            "decl_doc"
+          ],
+          [
+            409,
+            false,
+            "decl_doc"
+          ],
+          [
+            425,
+            false,
+            "decl_doc"
+          ],
+          [
+            427,
+            false,
+            "decl_doc"
+          ],
+          [
+            484,
+            false,
+            "decl_doc"
+          ],
+          [
+            499,
+            false,
+            "decl_doc"
+          ],
+          [
+            515,
+            false,
+            "decl_doc"
+          ],
+          [
+            692,
+            false,
+            "decl_doc"
+          ],
+          [
+            810,
+            false,
+            "decl_doc"
+          ],
+          [
+            1048,
+            false,
+            "decl_doc"
+          ],
+          [
+            1200,
+            false,
+            "decl_doc"
+          ],
+          [
+            1429,
+            false,
+            "decl_doc"
+          ],
+          [
+            1867,
+            false,
+            "decl_doc"
+          ],
+          [
+            1870,
+            false,
+            "decl_doc"
+          ],
+          [
+            1916,
+            false,
+            "mod_doc"
+          ],
+          [
+            1917,
+            false,
+            "decl_doc"
+          ],
+          [
+            1959,
+            false,
+            "decl_doc"
+          ],
+          [
+            2083,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "VizingTotal/IndependentSeedBarrier.lean": {
+        "code_sha256": "088bfc4bad73254ab17f200dd9ed03866b7c9b322c9bafc5ceaba956e8649b0e",
+        "code_lines": 507,
+        "doc_slots": [
+          [
+            5,
+            false,
+            "mod_doc"
+          ],
+          [
+            10,
+            false,
+            "decl_doc"
+          ],
+          [
+            19,
+            false,
+            "decl_doc"
+          ],
+          [
+            125,
+            false,
+            "decl_doc"
+          ],
+          [
+            173,
+            false,
+            "decl_doc"
+          ],
+          [
+            175,
+            false,
+            "decl_doc"
+          ],
+          [
+            177,
+            false,
+            "decl_doc"
+          ],
+          [
+            208,
+            false,
+            "decl_doc"
+          ],
+          [
+            220,
+            false,
+            "decl_doc"
+          ],
+          [
+            234,
+            false,
+            "decl_doc"
+          ],
+          [
+            275,
+            false,
+            "decl_doc"
+          ],
+          [
+            341,
+            false,
+            "decl_doc"
+          ],
+          [
+            427,
+            false,
+            "mod_doc"
+          ],
+          [
+            428,
+            false,
+            "decl_doc"
+          ],
+          [
+            481,
+            false,
+            "decl_doc"
+          ],
+          [
+            489,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "VizingTotal/MobiusFrobenius.lean": {
+        "code_sha256": "dd6b5c9ced6a26dc70df7fcf2d394231e364f96ad7ea385847914aec4b33a782",
+        "code_lines": 2489,
+        "doc_slots": [
+          [
+            4,
+            false,
+            "mod_doc"
+          ],
+          [
+            7,
+            false,
+            "mod_doc"
+          ],
+          [
+            7,
+            false,
+            "decl_doc"
+          ],
+          [
+            29,
+            false,
+            "decl_doc"
+          ],
+          [
+            94,
+            false,
+            "decl_doc"
+          ],
+          [
+            103,
+            false,
+            "decl_doc"
+          ],
+          [
+            106,
+            false,
+            "decl_doc"
+          ],
+          [
+            198,
+            false,
+            "mod_doc"
+          ],
+          [
+            198,
+            false,
+            "decl_doc"
+          ],
+          [
+            265,
+            false,
+            "decl_doc"
+          ],
+          [
+            271,
+            false,
+            "decl_doc"
+          ],
+          [
+            571,
+            false,
+            "decl_doc"
+          ],
+          [
+            772,
+            false,
+            "mod_doc"
+          ],
+          [
+            772,
+            false,
+            "decl_doc"
+          ],
+          [
+            775,
+            false,
+            "decl_doc"
+          ],
+          [
+            777,
+            false,
+            "decl_doc"
+          ],
+          [
+            779,
+            false,
+            "decl_doc"
+          ],
+          [
+            781,
+            false,
+            "decl_doc"
+          ],
+          [
+            783,
+            false,
+            "decl_doc"
+          ],
+          [
+            786,
+            false,
+            "decl_doc"
+          ],
+          [
+            789,
+            false,
+            "decl_doc"
+          ],
+          [
+            800,
+            false,
+            "decl_doc"
+          ],
+          [
+            802,
+            false,
+            "decl_doc"
+          ],
+          [
+            811,
+            false,
+            "decl_doc"
+          ],
+          [
+            820,
+            false,
+            "decl_doc"
+          ],
+          [
+            823,
+            false,
+            "decl_doc"
+          ],
+          [
+            825,
+            false,
+            "decl_doc"
+          ],
+          [
+            835,
+            false,
+            "decl_doc"
+          ],
+          [
+            860,
+            false,
+            "decl_doc"
+          ],
+          [
+            866,
+            false,
+            "decl_doc"
+          ],
+          [
+            872,
+            false,
+            "decl_doc"
+          ],
+          [
+            879,
+            false,
+            "decl_doc"
+          ],
+          [
+            886,
+            false,
+            "decl_doc"
+          ],
+          [
+            893,
+            false,
+            "decl_doc"
+          ],
+          [
+            902,
+            false,
+            "decl_doc"
+          ],
+          [
+            924,
+            false,
+            "decl_doc"
+          ],
+          [
+            926,
+            false,
+            "decl_doc"
+          ],
+          [
+            928,
+            false,
+            "decl_doc"
+          ],
+          [
+            1354,
+            false,
+            "decl_doc"
+          ],
+          [
+            1597,
+            false,
+            "decl_doc"
+          ],
+          [
+            1601,
+            false,
+            "mod_doc"
+          ],
+          [
+            1601,
+            false,
+            "decl_doc"
+          ],
+          [
+            1602,
+            false,
+            "decl_doc"
+          ],
+          [
+            1615,
+            false,
+            "decl_doc"
+          ],
+          [
+            1632,
+            false,
+            "decl_doc"
+          ],
+          [
+            1673,
+            false,
+            "decl_doc"
+          ],
+          [
+            1722,
+            false,
+            "decl_doc"
+          ],
+          [
+            1726,
+            false,
+            "decl_doc"
+          ],
+          [
+            1851,
+            false,
+            "decl_doc"
+          ],
+          [
+            1858,
+            false,
+            "decl_doc"
+          ],
+          [
+            1877,
+            false,
+            "decl_doc"
+          ],
+          [
+            1898,
+            false,
+            "decl_doc"
+          ],
+          [
+            1917,
+            false,
+            "decl_doc"
+          ],
+          [
+            1936,
+            false,
+            "decl_doc"
+          ],
+          [
+            1957,
+            false,
+            "decl_doc"
+          ],
+          [
+            1963,
+            false,
+            "decl_doc"
+          ],
+          [
+            1986,
+            false,
+            "mod_doc"
+          ],
+          [
+            1986,
+            false,
+            "decl_doc"
+          ],
+          [
+            1993,
+            false,
+            "decl_doc"
+          ],
+          [
+            2069,
+            false,
+            "decl_doc"
+          ],
+          [
+            2301,
+            false,
+            "decl_doc"
+          ],
+          [
+            2484,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "VizingTotal/PaperDraft1.lean": {
+        "code_sha256": "246692e4013c155167bf9d35bba272ff55f5866ef521c4f60afda92fafa36408",
+        "code_lines": 267,
+        "doc_slots": [
+          [
+            7,
+            false,
+            "mod_doc"
+          ],
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            21,
+            false,
+            "decl_doc"
+          ],
+          [
+            50,
+            false,
+            "decl_doc"
+          ],
+          [
+            56,
+            false,
+            "decl_doc"
+          ],
+          [
+            68,
+            false,
+            "decl_doc"
+          ],
+          [
+            101,
+            false,
+            "decl_doc"
+          ],
+          [
+            117,
+            false,
+            "decl_doc"
+          ],
+          [
+            121,
+            false,
+            "decl_doc"
+          ],
+          [
+            129,
+            false,
+            "decl_doc"
+          ],
+          [
+            139,
+            false,
+            "decl_doc"
+          ],
+          [
+            164,
+            false,
+            "decl_doc"
+          ],
+          [
+            178,
+            false,
+            "decl_doc"
+          ],
+          [
+            188,
+            false,
+            "decl_doc"
+          ],
+          [
+            198,
+            false,
+            "decl_doc"
+          ],
+          [
+            206,
+            false,
+            "decl_doc"
+          ],
+          [
+            217,
+            false,
+            "decl_doc"
+          ],
+          [
+            231,
+            false,
+            "decl_doc"
+          ],
+          [
+            260,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "VizingTotal/PaperDraft2.lean": {
+        "code_sha256": "11fed9a3bcecc39be96128c34af5b7a8c82f8daf9a7d1adc0277b88398079908",
+        "code_lines": 9,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "VizingTotal/Prisms.lean": {
+        "code_sha256": "79677b3f2df89efca46d965a3d71763d1c246e4df4354b655a2daa0be0061438",
+        "code_lines": 1062,
+        "doc_slots": [
+          [
+            9,
+            false,
+            "mod_doc"
+          ],
+          [
+            12,
+            false,
+            "mod_doc"
+          ],
+          [
+            27,
+            false,
+            "decl_doc"
+          ],
+          [
+            41,
+            false,
+            "decl_doc"
+          ],
+          [
+            42,
+            false,
+            "decl_doc"
+          ],
+          [
+            44,
+            false,
+            "decl_doc"
+          ],
+          [
+            46,
+            false,
+            "decl_doc"
+          ],
+          [
+            48,
+            false,
+            "decl_doc"
+          ],
+          [
+            80,
+            false,
+            "decl_doc"
+          ],
+          [
+            86,
+            false,
+            "decl_doc"
+          ],
+          [
+            94,
+            false,
+            "decl_doc"
+          ],
+          [
+            241,
+            false,
+            "mod_doc"
+          ],
+          [
+            241,
+            false,
+            "decl_doc"
+          ],
+          [
+            467,
+            false,
+            "decl_doc"
+          ],
+          [
+            654,
+            false,
+            "mod_doc"
+          ],
+          [
+            654,
+            false,
+            "decl_doc"
+          ],
+          [
+            661,
+            false,
+            "decl_doc"
+          ],
+          [
+            667,
+            false,
+            "decl_doc"
+          ],
+          [
+            671,
+            false,
+            "decl_doc"
+          ],
+          [
+            693,
+            false,
+            "decl_doc"
+          ],
+          [
+            941,
+            false,
+            "decl_doc"
+          ],
+          [
+            1011,
+            false,
+            "decl_doc"
+          ],
+          [
+            1021,
+            false,
+            "decl_doc"
+          ],
+          [
+            1036,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "VizingTotal/SmallCensus.lean": {
+        "code_sha256": "15cc3541dde6fbef4526e67242ee7695ae42b977a37fdf4df07d1a337a191ee3",
+        "code_lines": 3261,
+        "doc_slots": [
+          [
+            9,
+            false,
+            "mod_doc"
+          ],
+          [
+            12,
+            false,
+            "mod_doc"
+          ],
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            16,
+            false,
+            "decl_doc"
+          ],
+          [
+            18,
+            false,
+            "decl_doc"
+          ],
+          [
+            24,
+            false,
+            "decl_doc"
+          ],
+          [
+            68,
+            false,
+            "decl_doc"
+          ],
+          [
+            206,
+            false,
+            "decl_doc"
+          ],
+          [
+            215,
+            false,
+            "decl_doc"
+          ],
+          [
+            218,
+            false,
+            "decl_doc"
+          ],
+          [
+            246,
+            false,
+            "mod_doc"
+          ],
+          [
+            246,
+            false,
+            "decl_doc"
+          ],
+          [
+            252,
+            false,
+            "decl_doc"
+          ],
+          [
+            268,
+            false,
+            "decl_doc"
+          ],
+          [
+            274,
+            false,
+            "decl_doc"
+          ],
+          [
+            281,
+            false,
+            "decl_doc"
+          ],
+          [
+            334,
+            false,
+            "decl_doc"
+          ],
+          [
+            389,
+            false,
+            "decl_doc"
+          ],
+          [
+            403,
+            false,
+            "decl_doc"
+          ],
+          [
+            558,
+            false,
+            "decl_doc"
+          ],
+          [
+            721,
+            false,
+            "decl_doc"
+          ],
+          [
+            742,
+            false,
+            "decl_doc"
+          ],
+          [
+            830,
+            false,
+            "decl_doc"
+          ],
+          [
+            993,
+            false,
+            "decl_doc"
+          ],
+          [
+            1122,
+            false,
+            "mod_doc"
+          ],
+          [
+            1366,
+            false,
+            "decl_doc"
+          ],
+          [
+            1380,
+            false,
+            "mod_doc"
+          ],
+          [
+            1380,
+            false,
+            "decl_doc"
+          ],
+          [
+            1396,
+            false,
+            "decl_doc"
+          ],
+          [
+            1399,
+            false,
+            "decl_doc"
+          ],
+          [
+            1435,
+            false,
+            "decl_doc"
+          ],
+          [
+            1449,
+            false,
+            "decl_doc"
+          ],
+          [
+            1474,
+            false,
+            "decl_doc"
+          ],
+          [
+            1502,
+            false,
+            "decl_doc"
+          ],
+          [
+            1528,
+            false,
+            "decl_doc"
+          ],
+          [
+            1567,
+            false,
+            "decl_doc"
+          ],
+          [
+            1656,
+            false,
+            "decl_doc"
+          ],
+          [
+            1775,
+            false,
+            "decl_doc"
+          ],
+          [
+            1838,
+            false,
+            "decl_doc"
+          ],
+          [
+            1953,
+            false,
+            "decl_doc"
+          ],
+          [
+            2032,
+            false,
+            "decl_doc"
+          ],
+          [
+            2071,
+            false,
+            "decl_doc"
+          ],
+          [
+            2326,
+            false,
+            "mod_doc"
+          ],
+          [
+            2341,
+            false,
+            "decl_doc"
+          ],
+          [
+            2505,
+            false,
+            "mod_doc"
+          ],
+          [
+            2505,
+            false,
+            "decl_doc"
+          ],
+          [
+            2546,
+            false,
+            "decl_doc"
+          ],
+          [
+            2596,
+            false,
+            "decl_doc"
+          ],
+          [
+            2605,
+            false,
+            "decl_doc"
+          ],
+          [
+            2745,
+            false,
+            "decl_doc"
+          ],
+          [
+            2786,
+            false,
+            "decl_doc"
+          ],
+          [
+            2796,
+            false,
+            "decl_doc"
+          ],
+          [
+            2884,
+            false,
+            "decl_doc"
+          ],
+          [
+            2967,
+            false,
+            "decl_doc"
+          ],
+          [
+            2977,
+            false,
+            "decl_doc"
+          ],
+          [
+            3056,
+            false,
+            "decl_doc"
+          ],
+          [
+            3087,
+            false,
+            "mod_doc"
+          ],
+          [
+            3087,
+            false,
+            "decl_doc"
+          ],
+          [
+            3163,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "VizingTotal/SmallRegularRounding.lean": {
+        "code_sha256": "eaa4529f73fa05ffb7b76dd69b61de9083a66bddc1d805a8663170f63dc0858c",
+        "code_lines": 2914,
+        "doc_slots": [
+          [
+            8,
+            false,
+            "mod_doc"
+          ],
+          [
+            11,
+            false,
+            "mod_doc"
+          ],
+          [
+            11,
+            false,
+            "decl_doc"
+          ],
+          [
+            22,
+            false,
+            "decl_doc"
+          ],
+          [
+            35,
+            false,
+            "decl_doc"
+          ],
+          [
+            52,
+            false,
+            "decl_doc"
+          ],
+          [
+            73,
+            false,
+            "decl_doc"
+          ],
+          [
+            154,
+            false,
+            "decl_doc"
+          ],
+          [
+            209,
+            false,
+            "decl_doc"
+          ],
+          [
+            230,
+            false,
+            "decl_doc"
+          ],
+          [
+            257,
+            false,
+            "decl_doc"
+          ],
+          [
+            304,
+            false,
+            "mod_doc"
+          ],
+          [
+            304,
+            false,
+            "decl_doc"
+          ],
+          [
+            309,
+            false,
+            "decl_doc"
+          ],
+          [
+            314,
+            false,
+            "decl_doc"
+          ],
+          [
+            319,
+            false,
+            "decl_doc"
+          ],
+          [
+            325,
+            false,
+            "decl_doc"
+          ],
+          [
+            331,
+            false,
+            "decl_doc"
+          ],
+          [
+            460,
+            false,
+            "decl_doc"
+          ],
+          [
+            489,
+            false,
+            "decl_doc"
+          ],
+          [
+            567,
+            false,
+            "decl_doc"
+          ],
+          [
+            587,
+            false,
+            "decl_doc"
+          ],
+          [
+            734,
+            false,
+            "mod_doc"
+          ],
+          [
+            734,
+            false,
+            "decl_doc"
+          ],
+          [
+            742,
+            false,
+            "decl_doc"
+          ],
+          [
+            749,
+            false,
+            "decl_doc"
+          ],
+          [
+            760,
+            false,
+            "decl_doc"
+          ],
+          [
+            767,
+            false,
+            "decl_doc"
+          ],
+          [
+            774,
+            false,
+            "decl_doc"
+          ],
+          [
+            826,
+            false,
+            "decl_doc"
+          ],
+          [
+            910,
+            false,
+            "decl_doc"
+          ],
+          [
+            948,
+            false,
+            "decl_doc"
+          ],
+          [
+            1121,
+            false,
+            "decl_doc"
+          ],
+          [
+            1429,
+            false,
+            "decl_doc"
+          ],
+          [
+            1786,
+            false,
+            "decl_doc"
+          ],
+          [
+            1792,
+            false,
+            "mod_doc"
+          ],
+          [
+            1792,
+            false,
+            "decl_doc"
+          ],
+          [
+            1857,
+            false,
+            "decl_doc"
+          ],
+          [
+            1875,
+            false,
+            "decl_doc"
+          ],
+          [
+            1889,
+            false,
+            "decl_doc"
+          ],
+          [
+            2862,
+            false,
+            "decl_doc"
+          ],
+          [
+            2874,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      }
+    }
+  },
+  "core_definitions": [
+    {
+      "name": "VizingTotal.TotalElem",
+      "role": "core",
+      "prose_ref": "Total graph T(G) (Section 2)",
+      "note": "The elements of T(G): the vertices and the edges of G."
+    },
+    {
+      "name": "VizingTotal.totalAdj",
+      "role": "core",
+      "prose_ref": "Total graph T(G) (Section 1)",
+      "note": "Adjacency in T(G): adjacent vertices, a vertex and an edge at it, or two edges with a common end."
+    },
+    {
+      "name": "VizingTotal.TotalGraph",
+      "role": "core",
+      "prose_ref": "Total graph T(G) (Section 1)",
+      "note": "The graph T(G)."
+    },
+    {
+      "name": "VizingTotal.IsTotalIndep",
+      "role": "core",
+      "prose_ref": "Total matchings (Section 1)",
+      "note": "A total matching: an independent set of T(G)."
+    },
+    {
+      "name": "VizingTotal.alphaTotal",
+      "role": "core",
+      "prose_ref": "Total matchings (Section 1)",
+      "note": "The largest size of a total matching."
+    },
+    {
+      "name": "VizingTotal.IsTotalClique",
+      "role": "core",
+      "prose_ref": "Cliques of T(G) (Proposition on cliques)",
+      "note": "A clique of T(G)."
+    },
+    {
+      "name": "VizingTotal.omegaTotal",
+      "role": "core",
+      "prose_ref": "Cliques of T(G) (Proposition on cliques)",
+      "note": "The largest size of a clique of T(G)."
+    },
+    {
+      "name": "VizingTotal.IsProperTotalColoring",
+      "role": "core",
+      "prose_ref": "Total colorings (Section 2)",
+      "note": "A proper k-total coloring."
+    },
+    {
+      "name": "VizingTotal.HasProperTotalColoring",
+      "role": "core",
+      "prose_ref": "Total colorings (Section 2)",
+      "note": "G has a proper k-total coloring."
+    },
+    {
+      "name": "VizingTotal.IsType1",
+      "role": "core",
+      "prose_ref": "Total colorings (Section 2)",
+      "note": "Type 1: a proper (Delta + 1)-total coloring exists."
+    },
+    {
+      "name": "VizingTotal.IsType2",
+      "role": "core",
+      "prose_ref": "Total colorings (Section 2)",
+      "note": "Type 2: none with Delta + 1 colors, one with Delta + 2."
+    },
+    {
+      "name": "VizingTotal.deficiency",
+      "role": "core",
+      "prose_ref": "Total colorings (Section 2)",
+      "note": "def(G), the sum over vertices of Delta - d(v)."
+    },
+    {
+      "name": "VizingTotal.IsStarSaturated",
+      "role": "core",
+      "prose_ref": "Total colorings (Section 2)",
+      "note": "A total matching with |S| + 2|M| = |V|."
+    },
+    {
+      "name": "VizingTotal.IsConformable",
+      "role": "core",
+      "prose_ref": "Total colorings (Section 2)",
+      "note": "Chetwynd and Hilton conformability."
+    },
+    {
+      "name": "VizingTotal.FractionalTotalColoring",
+      "role": "core",
+      "prose_ref": "Fractional total colorings (Section 2)",
+      "note": "Nonnegative rational weights on total matchings covering every element at least once."
+    },
+    {
+      "name": "VizingTotal.FractionalTotalColoring.totalWeight",
+      "role": "core",
+      "prose_ref": "Fractional total colorings (Section 2)",
+      "note": "The sum of the weights."
+    },
+    {
+      "name": "VizingTotal.FracTotalEq",
+      "role": "core",
+      "prose_ref": "Fractional total colorings (Section 2)",
+      "note": "chi_f(G) = q: some fractional total coloring has weight q and none has smaller weight."
+    },
+    {
+      "name": "VizingTotal.MobiusLadder",
+      "role": "core",
+      "prose_ref": "Graph families (Section 2)",
+      "note": "The Mobius ladder M_2k on Fin (2k)."
+    },
+    {
+      "name": "VizingTotal.mobiusChiF",
+      "role": "core",
+      "prose_ref": "Theorem on Mobius ladders",
+      "note": "The function m(k) of the theorem on Mobius ladders."
+    },
+    {
+      "name": "VizingTotal.RungState",
+      "role": "core",
+      "prose_ref": "Mobius ladders and prisms (Section 3)",
+      "note": "The 8 states of a rung."
+    },
+    {
+      "name": "VizingTotal.RungState.phi",
+      "role": "core",
+      "prose_ref": "Mobius ladders and prisms (Section 3)",
+      "note": "The potential phi."
+    },
+    {
+      "name": "VizingTotal.RungTransition",
+      "role": "core",
+      "prose_ref": "Mobius ladders and prisms (Section 3)",
+      "note": "A step with its five bits."
+    },
+    {
+      "name": "VizingTotal.RungTransition.isLegal",
+      "role": "core",
+      "prose_ref": "Mobius ladders and prisms (Section 3)",
+      "note": "The legality conditions of a step."
+    },
+    {
+      "name": "VizingTotal.RungTransition.delta",
+      "role": "core",
+      "prose_ref": "Mobius ladders and prisms (Section 3)",
+      "note": "The number delta of elements a step adds."
+    },
+    {
+      "name": "VizingTotal.RungTransition.reducedWeight",
+      "role": "core",
+      "prose_ref": "Mobius ladders and prisms (Section 3)",
+      "note": "The reduced weight of a step."
+    },
+    {
+      "name": "VizingTotal.allLegalTransitions",
+      "role": "core",
+      "prose_ref": "Mobius ladders and prisms (Section 3)",
+      "note": "The list of legal steps."
+    },
+    {
+      "name": "VizingTotal.PrismL10",
+      "role": "core",
+      "prose_ref": "Graph families (Section 2)",
+      "note": "The prism Y_5."
+    },
+    {
+      "name": "VizingTotal.CompleteBipartite",
+      "role": "core",
+      "prose_ref": "Graph families (Section 2)",
+      "note": "K_{n,n}."
+    },
+    {
+      "name": "VizingTotal.CrownGraph",
+      "role": "core",
+      "prose_ref": "Graph families (Section 2)",
+      "note": "The crown Cr_n."
+    },
+    {
+      "name": "VizingTotal.IsBipartiteParts",
+      "role": "core",
+      "prose_ref": "Proposition on regular bipartite graphs",
+      "note": "Every edge joins the two copies of Fin n."
+    },
+    {
+      "name": "VizingTotal.OddCycle",
+      "role": "core",
+      "prose_ref": "Proposition on small regular witnesses",
+      "note": "The cycle C_{2m+1} on Fin (2m + 1)."
+    },
+    {
+      "name": "VizingTotal.C3uC4",
+      "role": "core",
+      "prose_ref": "Proposition on small regular witnesses",
+      "note": "The graph C_3 + C_4 on Fin 7."
+    },
+    {
+      "name": "VizingTotal.CompC7",
+      "role": "core",
+      "prose_ref": "Proposition on small regular witnesses",
+      "note": "The complement of C_7."
+    },
+    {
+      "name": "VizingTotal.CompC3uC4",
+      "role": "core",
+      "prose_ref": "Proposition on small regular witnesses",
+      "note": "The complement of C_3 + C_4."
+    },
+    {
+      "name": "VizingTotal.GDeltaVert",
+      "role": "core",
+      "prose_ref": "Graph families (Section 2)",
+      "note": "The vertices of G*_Delta: private vertices and terminals."
+    },
+    {
+      "name": "VizingTotal.gDeltaAdj",
+      "role": "core",
+      "prose_ref": "Graph families (Section 2)",
+      "note": "Adjacency in G*_Delta."
+    },
+    {
+      "name": "VizingTotal.GDeltaStar",
+      "role": "core",
+      "prose_ref": "Graph families (Section 2)",
+      "note": "The graph G*_Delta."
+    },
+    {
+      "name": "VizingTotal.crossEdge",
+      "role": "core",
+      "prose_ref": "Graph families (Section 2)",
+      "note": "The cross edge of G*_Delta."
+    },
+    {
+      "name": "VizingTotal.colorClass",
+      "role": "core",
+      "prose_ref": "Theorem on the family G*_Delta",
+      "note": "The class of a color."
+    },
+    {
+      "name": "VizingTotal.IsEquitableTotalColoring",
+      "role": "core",
+      "prose_ref": "Equitable and list colorings (Section 2)",
+      "note": "An equitable proper total coloring."
+    },
+    {
+      "name": "VizingTotal.IsProperListTotalColoring",
+      "role": "core",
+      "prose_ref": "Equitable and list colorings (Section 2)",
+      "note": "A proper total coloring from given lists."
+    },
+    {
+      "name": "VizingTotal.HasListTotalColoring",
+      "role": "core",
+      "prose_ref": "Equitable and list colorings (Section 2)",
+      "note": "k-list-total colorability."
+    },
+    {
+      "name": "VizingTotal.KBi",
+      "role": "core",
+      "prose_ref": "Lemma on forcing",
+      "note": "The complete bipartite graph K_{a,b}."
+    },
+    {
+      "name": "VizingTotal.IsProperTotalColoringIn",
+      "role": "core",
+      "prose_ref": "Lemma on forcing",
+      "note": "A proper total coloring with values in any type."
+    },
+    {
+      "name": "VizingTotal.IndependentSeedPeelCertificate",
+      "role": "core",
+      "prose_ref": "Peel certificates; the auxiliary class (Section 2)",
+      "note": "A peel certificate for (G, A, q)."
+    },
+    {
+      "name": "VizingTotal.IsStrictFDegenerate",
+      "role": "core",
+      "prose_ref": "Peel certificates and the auxiliary class (Section 1)",
+      "note": "Strict f-degeneracy of G[U]."
+    },
+    {
+      "name": "VizingTotal.maxDegVerts",
+      "role": "core",
+      "prose_ref": "Peel certificates (Section 1)",
+      "note": "The set of vertices of degree Delta(G)."
+    },
+    {
+      "name": "VizingTotal.CoreIsBipartite",
+      "role": "core",
+      "prose_ref": "Theorem on peel certificates",
+      "note": "The vertices of degree Delta(G) induce a bipartite graph."
+    },
+    {
+      "name": "VizingTotal.IsAuxiliaryClassMember",
+      "role": "core",
+      "prose_ref": "Peel certificates; the auxiliary class (Section 2)",
+      "note": "Membership of (H, J) in A_D with center v_0."
+    },
+    {
+      "name": "VizingTotal.auxMatching",
+      "role": "core",
+      "prose_ref": "Peel certificates; the auxiliary class (Section 2)",
+      "note": "M, the edges of J not at v_0."
+    },
+    {
+      "name": "VizingTotal.IsProperEdgeColoring",
+      "role": "core",
+      "prose_ref": "Peel certificates; the auxiliary class (Section 2)",
+      "note": "A proper k-edge coloring."
+    },
+    {
+      "name": "VizingTotal.IsRainbowOn",
+      "role": "core",
+      "prose_ref": "Peel certificates; the auxiliary class (Section 2)",
+      "note": "Distinct colors on the edges of J."
+    },
+    {
+      "name": "VizingTotal.IsKempeClosed",
+      "role": "core",
+      "prose_ref": "Peel certificates; the auxiliary class (Section 2)",
+      "note": "A Kempe-closed set for two colors."
+    },
+    {
+      "name": "VizingTotal.kempeFlip",
+      "role": "core",
+      "prose_ref": "Peel certificates; the auxiliary class (Section 2)",
+      "note": "The Kempe change on a set."
+    },
+    {
+      "name": "VizingTotal.auxCexGraph",
+      "role": "core",
+      "prose_ref": "Theorem on Kempe distance two",
+      "note": "The graph H of the theorem."
+    },
+    {
+      "name": "VizingTotal.auxCexJ",
+      "role": "core",
+      "prose_ref": "Theorem on Kempe distance two",
+      "note": "The set J."
+    },
+    {
+      "name": "VizingTotal.auxCexPsi",
+      "role": "core",
+      "prose_ref": "Theorem on Kempe distance two",
+      "note": "The coloring psi."
+    },
+    {
+      "name": "VizingTotal.kbiEdge",
+      "role": "core",
+      "prose_ref": "Lemma on forcing",
+      "note": "The edge pt of K_{a,b}."
+    },
+    {
+      "name": "VizingTotal.cexE01",
+      "role": "core",
+      "prose_ref": "Theorem on Kempe distance two",
+      "note": "The edge 01 of H."
+    },
+    {
+      "name": "VizingTotal.cexE02",
+      "role": "core",
+      "prose_ref": "Theorem on Kempe distance two",
+      "note": "The edge 02 of H."
+    },
+    {
+      "name": "VizingTotal.cexE13",
+      "role": "core",
+      "prose_ref": "Theorem on Kempe distance two",
+      "note": "The edge 13 of H."
+    },
+    {
+      "name": "VizingTotal.cexE14",
+      "role": "core",
+      "prose_ref": "Theorem on Kempe distance two",
+      "note": "The edge 14 of H."
+    },
+    {
+      "name": "VizingTotal.cexE23",
+      "role": "core",
+      "prose_ref": "Theorem on Kempe distance two",
+      "note": "The edge 23 of H."
+    },
+    {
+      "name": "VizingTotal.cexE34",
+      "role": "core",
+      "prose_ref": "Theorem on Kempe distance two",
+      "note": "The edge 34 of H."
+    },
+    {
+      "name": "VizingTotal.RungState.top",
+      "role": "core",
+      "prose_ref": "Mobius ladders and prisms (Section 3)",
+      "note": "The first coordinate a of a state (a, b)."
+    },
+    {
+      "name": "VizingTotal.RungState.bot",
+      "role": "core",
+      "prose_ref": "Mobius ladders and prisms (Section 3)",
+      "note": "The second coordinate b of a state (a, b)."
+    },
+    {
+      "name": "VizingTotal.indepVerts",
+      "role": "core",
+      "prose_ref": "Total colorings (Section 2)",
+      "note": "The vertex part S of a set of elements."
+    },
+    {
+      "name": "VizingTotal.indepEdges",
+      "role": "core",
+      "prose_ref": "Total colorings (Section 2)",
+      "note": "The edge part M of a set of elements."
+    },
+    {
+      "name": "VizingTotal.PrismGraph",
+      "role": "core",
+      "prose_ref": "Graph families (Section 2)",
+      "note": "The prism Y_n = C_n x K_2 on Fin (2n)."
+    },
+    {
+      "name": "VizingTotal.ChiTotalEq",
+      "role": "core",
+      "prose_ref": "Total colorings (Section 2)",
+      "note": "Exact total chromatic number chi''(G) = k."
+    },
+    {
+      "name": "VizingTotal.ChiEquitableEq",
+      "role": "core",
+      "prose_ref": "Equitable and list colorings (Section 2)",
+      "note": "Exact equitable total chromatic number chi_e''(G) = k."
+    },
+    {
+      "name": "VizingTotal.ChiListTotalEq",
+      "role": "core",
+      "prose_ref": "Equitable and list colorings (Section 2)",
+      "note": "Exact list total chromatic number chi_l''(G) = k."
+    },
+    {
+      "name": "VizingTotal.ChiEdgeEq",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Exact chromatic index chi'(G) = k."
+    },
+    {
+      "name": "VizingTotal.ZeroRoundingGap",
+      "role": "core",
+      "prose_ref": "Main results (Section 1)",
+      "note": "chi''(G) = ceil(chi_f''(G))."
+    },
+    {
+      "name": "VizingTotal.HDeltaVert",
+      "role": "core",
+      "prose_ref": "Graph families (Section 2)",
+      "note": "Vertices of the bipartite graph H*_Delta."
+    },
+    {
+      "name": "VizingTotal.HDeltaStar",
+      "role": "core",
+      "prose_ref": "Graph families (Section 2)",
+      "note": "The bipartite Delta-regular graph H*_Delta."
+    },
+    {
+      "name": "VizingTotal.hDeltaIntEdge",
+      "role": "core",
+      "prose_ref": "Graph families (Section 2)",
+      "note": "Internal block edges of H*_Delta."
+    },
+    {
+      "name": "VizingTotal.HFourVert",
+      "role": "core",
+      "prose_ref": "Four-block bipartite graph (Section 3)",
+      "note": "Vertices of H_4^(4) on 28 vertices."
+    },
+    {
+      "name": "VizingTotal.HFourGraph",
+      "role": "core",
+      "prose_ref": "Four-block bipartite graph (Section 3)",
+      "note": "The 28-vertex 4-regular bipartite graph H_4^(4)."
+    },
+    {
+      "name": "VizingTotal.IsBipartiteTwoFactor",
+      "role": "core",
+      "prose_ref": "Dense bipartite graphs (Section 3)",
+      "note": "2-regular bipartite subgraph of K_{n,n}."
+    },
+    {
+      "name": "VizingTotal.IsC4FreeBipartite",
+      "role": "core",
+      "prose_ref": "Dense bipartite graphs (Section 3)",
+      "note": "Absence of 4-cycles in a bipartite 2-factor."
+    },
+    {
+      "name": "VizingTotal.knnMinus",
+      "role": "core",
+      "prose_ref": "Dense bipartite graphs (Section 3)",
+      "note": "K_{n,n} minus a bipartite 2-factor F."
+    },
+    {
+      "name": "VizingTotal.C4SplitFactor",
+      "role": "core",
+      "prose_ref": "Dense bipartite graphs (Section 3)",
+      "note": "Canonical 2-factor C_4 + C_{2n-4} of K_{n,n}."
+    },
+    {
+      "name": "VizingTotal.IsProperPartialEdgeColoring",
+      "role": "core",
+      "prose_ref": "Peel certificates and fan lemma (Section 3)",
+      "note": "Proper partial k-edge coloring of a graph."
+    },
+    {
+      "name": "VizingTotal.coloredEdges",
+      "role": "core",
+      "prose_ref": "Peel certificates and fan lemma (Section 3)",
+      "note": "Set of edges colored by a partial edge coloring."
+    },
+    {
+      "name": "VizingTotal.colorMissingAt",
+      "role": "core",
+      "prose_ref": "Peel certificates and fan lemma (Section 3)",
+      "note": "A color absent from all colored edges incident to v."
+    },
+    {
+      "name": "VizingTotal.IsEdgeMatching",
+      "role": "core",
+      "prose_ref": "Peel certificates and fan lemma (Section 3)",
+      "note": "Pairwise vertex-disjoint finset of edges."
+    },
+    {
+      "name": "VizingTotal.deleteEdges",
+      "role": "core",
+      "prose_ref": "Peel certificates and fan lemma (Section 3)",
+      "note": "Subgraph obtained by deleting a finset of edges."
+    },
+    {
+      "name": "VizingTotal.IsMaximalMatchingAvoiding",
+      "role": "core",
+      "prose_ref": "Peel certificates and fan lemma (Section 3)",
+      "note": "Maximal matching avoiding a vertex set and excluded edges."
+    },
+    {
+      "name": "VizingTotal.graphIsoSetoid",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Graph isomorphism setoid on SimpleGraph (Fin n)."
+    },
+    {
+      "name": "VizingTotal.UnlabeledGraph",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Quotient of SimpleGraph (Fin n) by graph isomorphism."
+    },
+    {
+      "name": "VizingTotal.UnlabeledConnected",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Connectedness lifted to UnlabeledGraph n."
+    },
+    {
+      "name": "VizingTotal.UnlabeledIsType1",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Type-1 property lifted to UnlabeledGraph n."
+    },
+    {
+      "name": "VizingTotal.UnlabeledIsType2",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Type-2 property lifted to UnlabeledGraph n."
+    },
+    {
+      "name": "VizingTotal.UnlabeledConnCubic8",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Connected cubic 8-vertex isomorphism classes."
+    },
+    {
+      "name": "VizingTotal.pairBit",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Edge-bit index for pairs on Fin n."
+    },
+    {
+      "name": "VizingTotal.bitAdj",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Adjacency relation decoded from a natural-number bitmask."
+    },
+    {
+      "name": "VizingTotal.bitGraph",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "SimpleGraph (Fin n) decoded from a bitmask."
+    },
+    {
+      "name": "VizingTotal.T2_K2",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Bitmask representative of K_2."
+    },
+    {
+      "name": "VizingTotal.T2_C4",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Bitmask representative of C_4."
+    },
+    {
+      "name": "VizingTotal.T2_K4",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Bitmask representative of K_4."
+    },
+    {
+      "name": "VizingTotal.T2_C5",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Bitmask representative of C_5."
+    },
+    {
+      "name": "VizingTotal.T2_K33MinusE",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Bitmask representative of K_{3,3} - e."
+    },
+    {
+      "name": "VizingTotal.T2_K33",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Bitmask representative of K_{3,3}."
+    },
+    {
+      "name": "VizingTotal.T2_K6MinusK13K2",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Bitmask representative of K_6 - (K_{1,3} + K_2)."
+    },
+    {
+      "name": "VizingTotal.T2_K6MinusE",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Bitmask representative of K_6 - e."
+    },
+    {
+      "name": "VizingTotal.T2_K6",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Bitmask representative of K_6."
+    },
+    {
+      "name": "VizingTotal.PetersenGraph",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "The 10-vertex cubic Petersen graph P_10."
+    },
+    {
+      "name": "VizingTotal.BridgedCubic10",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "The 10-vertex cubic graph B_10 with a bridge."
+    },
+    {
+      "name": "VizingTotal.TietzeGraph",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "The 12-vertex cubic Tietze graph T_12."
+    },
+    {
+      "name": "VizingTotal.LabeledGraph",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Wrapper structure around SimpleGraph (Fin n); the census quotient UnlabeledGraph n is taken over it."
+    },
+    {
+      "name": "VizingTotal.petersenAdj",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Adjacency predicate on Fin 10 defining the Petersen graph P_10."
+    },
+    {
+      "name": "VizingTotal.bridgedCubic10Adj",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Adjacency predicate on Fin 10 defining the bridged cubic graph B_10."
+    },
+    {
+      "name": "VizingTotal.tietzeAdj",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Adjacency predicate on Fin 12 defining the Tietze graph T_12."
+    }
+  ],
+  "sanity_witnesses": [
+    {
+      "decl": "VizingTotal.sanity_mobiusChiF_five",
+      "expected_equality": "mobiusChiF 5 = 25 / 6",
+      "description": "The value m(5) of the theorem on Mobius ladders is 25/6."
+    },
+    {
+      "decl": "VizingTotal.sanity_mobiusChiF_ten",
+      "expected_equality": "mobiusChiF 10 = 4",
+      "description": "The value m(10) is 4."
+    },
+    {
+      "decl": "VizingTotal.sanity_card_gDeltaVert_three",
+      "expected_equality": "Fintype.card (GDeltaVert 3) = 20",
+      "description": "G*_3 has 20 vertices."
+    },
+    {
+      "decl": "VizingTotal.sanity_alphaTotal_mobius_four",
+      "expected_equality": "alphaTotal (MobiusLadder 4) = 5",
+      "description": "The largest total matching of M_8 has 5 elements."
+    }
+  ],
+  "theorem_signatures": [
+    {
+      "claim_id": "thm_mobius",
+      "decl": "VizingTotal.paper_mobius",
+      "applicability": "instantiable",
+      "assumptions_plain": "k is a natural number with 2 <= k; MobiusLadder k is the graph on Fin (2k) of Section 2, and mobiusChiF k is the function m(k) of the statement.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_mobius_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_prism",
+      "decl": "VizingTotal.paper_prism",
+      "applicability": "instantiable",
+      "assumptions_plain": "n is a natural number with 3 <= n; PrismGraph n is C_n x K_2 on Fin (2n).",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_prism_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_twofactor",
+      "decl": "VizingTotal.paper_twofactor",
+      "applicability": "instantiable",
+      "assumptions_plain": "n >= 3; F is a bipartite 2-factor of K_{n,n} without a 4-cycle; G = knnMinus n F.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_twofactor_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_c2n",
+      "decl": "VizingTotal.paper_c2n",
+      "applicability": "instantiable",
+      "assumptions_plain": "n >= 4; C is a connected bipartite 2-factor (Hamiltonian cycle) of K_{n,n}.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_c2n_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_nstar",
+      "decl": "VizingTotal.paper_nstar",
+      "applicability": "unconditional",
+      "assumptions_plain": "No top-level binders; universally quantifies over regular graphs on Fin n (n <= 7) and connected cubic graphs on Fin 8.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_peel",
+      "decl": "VizingTotal.paper_peel",
+      "applicability": "instantiable",
+      "assumptions_plain": "G is a simple graph on a finite vertex type with decidable adjacency. Part (i): A is a finset of pairwise non-adjacent vertices and q is any natural number. Part (ii) assumes a certificate for a finset A at Delta(G) + 1. Part (iii): m is any natural number and cyc maps Fin (2m + 1) to vertices of maximum degree, each adjacent to the next modulo 2m + 1; the conclusion ranges over every finset A.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_peel_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_fanpeel",
+      "decl": "VizingTotal.paper_fanpeel_full",
+      "applicability": "instantiable",
+      "assumptions_plain": "Finite simple graph H with decidable adjacency, D >= 3; first part quantifies over Delta(H) <= D, v_0 of degree <= D-1, non-incident edge xy, maximal avoiding matching M', and every proper D-coloring c' of H - M_c; second part quantifies over (H, J) in A_D with |M| = 1.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_fanpeel_full_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_kempe",
+      "decl": "VizingTotal.kempe_dist_eq_two_counterexample",
+      "applicability": "unconditional",
+      "assumptions_plain": "No binders: the graph auxCexGraph, the set auxCexJ and the coloring auxCexPsi are fixed. In the one-step clause a, b range over Fin 4 and S must be Kempe-closed for psi and colors a, b, and each of the two witnessed swaps is closed for its own colors in the coloring immediately before it.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_gdelta",
+      "decl": "VizingTotal.paper_gDeltaStar",
+      "applicability": "instantiable",
+      "assumptions_plain": "Delta is a natural number with 3 <= Delta; phi is any total coloring with values in Fin (Delta + 1) that is proper.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_gDeltaStar_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_gdeltaequitable",
+      "decl": "VizingTotal.paper_gDeltaStar_equitable",
+      "applicability": "instantiable",
+      "assumptions_plain": "Delta is a natural number with 3 <= Delta; even-Delta clause universally quantifies over q with Delta = 2q.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_gDeltaStar_equitable_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_hdelta",
+      "decl": "VizingTotal.paper_hDeltaStar",
+      "applicability": "instantiable",
+      "assumptions_plain": "Delta is a natural number with 3 <= Delta; class-size clause quantifies over any proper (Delta + 1)-total coloring of H*_Delta; Delta = 4 list clause quantifies over any 5-list assignment constant on B_0 and on B_1.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_hDeltaStar_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_clique",
+      "decl": "VizingTotal.paper_clique",
+      "applicability": "instantiable",
+      "assumptions_plain": "G is a simple graph on a finite, nonempty vertex type; P is any fractional total coloring of G.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_clique_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_defdual",
+      "decl": "VizingTotal.paper_deficiency_dual",
+      "applicability": "instantiable",
+      "assumptions_plain": "G is a simple graph on a finite, nonempty vertex type; P is any fractional total coloring; in the second part r is a natural number and G is r-regular.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_deficiency_dual_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_conformable",
+      "decl": "VizingTotal.paper_conformable",
+      "applicability": "instantiable",
+      "assumptions_plain": "G is a simple graph on a finite vertex type that has a proper (Delta + 1)-total coloring.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_conformable_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_bipartite",
+      "decl": "VizingTotal.paper_bipartite",
+      "applicability": "unconditional",
+      "assumptions_plain": "n and k are natural numbers with k <= n; G is a simple graph on Fin n + Fin n whose edges join the two copies, and G is (n - k)-regular. I is any total matching, and the bound for P assumes n >= 1. The complete bipartite and crown clauses have independent parameters, respectively n >= 1, n = 2, and n >= 3.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_complete",
+      "decl": "VizingTotal.paper_complete",
+      "applicability": "unconditional",
+      "assumptions_plain": "r is a natural number, with 1 <= r in the second part.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_c4split",
+      "decl": "VizingTotal.paper_c4split_of_iso",
+      "applicability": "unconditional",
+      "assumptions_plain": "n is a natural number and F is any bipartite 2-factor of K_{n,n} isomorphic to C4SplitFactor n, with clauses for n = 4, n = 6, and odd n >= 5.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "lem_chiral",
+      "decl": "VizingTotal.paper_chiral_table",
+      "applicability": "unconditional",
+      "assumptions_plain": "No binders except t, any transition datum satisfying t.isLegal = true in the weight bound; the table allLegalTransitions is a fixed finite list.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_census",
+      "decl": "VizingTotal.paper_census_full",
+      "applicability": "unconditional",
+      "assumptions_plain": "No top-level binders; universally quantifies over connected graphs on Fin 2..6 for the exact Type-2 classification, alongside exact quotient counts and concrete graphs P_10, B_10, T_12, Y_5.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_smallregular",
+      "decl": "VizingTotal.paper_small_regular",
+      "applicability": "unconditional",
+      "assumptions_plain": "The degree clause quantifies over G on Fin 7 and an implicit natural number r with G r-regular. Each fractional bound quantifies over P on the indicated graph.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_peelregular",
+      "decl": "VizingTotal.paper_peel_regular",
+      "applicability": "instantiable",
+      "assumptions_plain": "G is a simple graph on a finite, nonempty vertex type that is r-regular. The second equivalence additionally assumes G is connected and ranges over every proper 2-coloring col and every finset A.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_peel_regular_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "cor_peeloddcomplete",
+      "decl": "VizingTotal.paper_peel_odd_cycle_complete",
+      "applicability": "unconditional",
+      "assumptions_plain": "m is a natural number with 1 <= m, and n a natural number with 3 <= n; A is any finset of vertices.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_auxcounts",
+      "decl": "VizingTotal.paper_aux_counts",
+      "applicability": "instantiable",
+      "assumptions_plain": "H is a simple graph on a finite vertex type; (H, J) is a member of the auxiliary class with parameter D and center v_0. In the rainbow clause |M| = 0, k is any natural number, and c is any proper k-edge coloring.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_aux_counts_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_auxmonotone",
+      "decl": "VizingTotal.paper_aux_monotone",
+      "applicability": "instantiable",
+      "assumptions_plain": "H_1 <= H_2 are simple graphs on one finite vertex type; (H_1, J_1) is a member with parameter D and center v_0; the maximum degree of H_2 is at most D; every H_2-neighbor of v_0 is an H_1-neighbor; k is any natural number. The coloring implication assumes that H_2 has a proper k-edge coloring rainbow on the lifted J.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_aux_monotone_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "lem_fan",
+      "decl": "VizingTotal.vizing_fan_lemma",
+      "applicability": "instantiable",
+      "assumptions_plain": "Finite simple graph G with decidable adjacency, proper partial k-edge coloring phi, uncolored edge vw with missing color at v and at {w} union {y : vy in F}.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.vizing_fan_lemma_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "lem_forestpeel",
+      "decl": "VizingTotal.paper_forestpeel",
+      "applicability": "instantiable",
+      "assumptions_plain": "Finite simple graph H with decidable adjacency, (H, J) in A_D with center v_0 and M = {x_1 y_1, e_2} distinct, and maximal matching M_1' avoiding {v_0, x_1, y_1} and excluding e_2.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.paper_forestpeel_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "lem_forcing",
+      "decl": "VizingTotal.k_pred_succ_monochromatic_forcing",
+      "applicability": "instantiable",
+      "assumptions_plain": "Delta is a natural number with 2 <= Delta; C is a finite type with Delta + 1 elements; psi is a proper total coloring of KBi (Delta - 1) Delta with values in C.",
+      "witness_status": "pending_replay",
+      "witness_decl": "VizingTotal.k_pred_succ_monochromatic_forcing_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_gthree",
+      "decl": "VizingTotal.gDeltaStar_three_profile",
+      "applicability": "unconditional",
+      "assumptions_plain": "No binders except phi, any proper total coloring of G*_3 with values in Fin 4.",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_hfour",
+      "decl": "VizingTotal.paper_hFourFour",
+      "applicability": "unconditional",
+      "assumptions_plain": "No binders: HFourGraph is the fixed 28-vertex 4-regular bipartite graph H_4^(4).",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    }
+  ],
+  "type_trap_audit": [
+    {
+      "decl": "VizingTotal.GDeltaVert",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "1 <= Delta",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private vertices of a block are indexed by Fin (Delta - 1). Every theorem about G*_Delta assumes 3 <= Delta, so Delta - 1 is the ordinary difference and each block has Delta - 1 private vertices, as in Section 1."
+    },
+    {
+      "decl": "VizingTotal.IndependentSeedPeelCertificate",
+      "trap": "nat_sub",
+      "operand_key": "- G.degree",
+      "guarded_obligation": "none: truncation intended",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The bound q - d_G(u_i) is subtraction truncated at 0, exactly as the definition in Section 2 and Theorem on peel certificates state it: when d_G(u_i) >= q no vertex can be peeled at u_i."
+    },
+    {
+      "decl": "VizingTotal.IsConformable",
+      "trap": "nat_mod",
+      "operand_key": "% 2",
+      "guarded_obligation": "2 != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Parity of a class size and of |V|; the modulus 2 is not zero."
+    },
+    {
+      "decl": "VizingTotal.MobiusLadder",
+      "trap": "nat_mod",
+      "operand_key": "% (2 * k)",
+      "guarded_obligation": "0 < 2k",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Indices are taken modulo 2k on Fin (2k). For k = 0 the vertex type is empty; every theorem assumes 2 <= k, so the modulus is positive."
+    },
+    {
+      "decl": "VizingTotal.OddCycle",
+      "trap": "nat_mod",
+      "operand_key": "% (2 * m + 1)",
+      "guarded_obligation": "0 < 2m + 1",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The modulus 2m + 1 is positive for every m."
+    },
+    {
+      "decl": "VizingTotal.PrismL10",
+      "trap": "nat_mod",
+      "operand_key": "% 5",
+      "guarded_obligation": "5 != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Indices along each 5-cycle of the prism Y_5 are taken modulo 5."
+    },
+    {
+      "decl": "VizingTotal.PrismL10",
+      "trap": "nat_sub",
+      "operand_key": "- 5",
+      "guarded_obligation": "5 <= x and 5 <= y",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The differences x - 5 and y - 5 occur only in the conjunct that first requires 5 <= x and 5 <= y, so they are ordinary differences (the second 5-cycle)."
+    },
+    {
+      "decl": "VizingTotal.deficiency",
+      "trap": "nat_sub",
+      "operand_key": "- G.degree",
+      "guarded_obligation": "d_G(v) <= Delta(G)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Every degree is at most the maximum degree, so Delta(G) - d_G(v) is the ordinary difference (degree_le_maxDegree)."
+    },
+    {
+      "decl": "VizingTotal.k_pred_succ_monochromatic_forcing",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "1 <= Delta",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The graph is K_{Delta-1,Delta} with the hypothesis 2 <= Delta, so Delta - 1 is the ordinary difference."
+    },
+    {
+      "decl": "VizingTotal.mobiusChiF",
+      "trap": "nat_div",
+      "operand_key": "/ 6",
+      "guarded_obligation": "none: rational literal",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "25 / 6 is a literal of type Q (mobiusChiF has values in Q); this is exact rational division, not natural-number division."
+    },
+    {
+      "decl": "VizingTotal.mobiusChiF",
+      "trap": "nat_div",
+      "operand_key": "/ 7",
+      "guarded_obligation": "none: rational literal",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "30 / 7 is a literal of type Q; exact rational division."
+    },
+    {
+      "decl": "VizingTotal.mobiusChiF",
+      "trap": "nat_div",
+      "operand_key": "/ 11",
+      "guarded_obligation": "none: rational literal",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "45 / 11 is a literal of type Q; exact rational division."
+    },
+    {
+      "decl": "VizingTotal.paper_bipartite",
+      "trap": "nat_sub",
+      "operand_key": "- k",
+      "guarded_obligation": "k <= n",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The degree n - k is formed under the hypothesis k <= n of the same statement, so it is the ordinary difference."
+    },
+    {
+      "decl": "VizingTotal.paper_bipartite",
+      "trap": "nat_div",
+      "operand_key": "/ ((n + k : ℕ) : ℚ)",
+      "guarded_obligation": "n + k != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The division is in Q, after casting; it is used only under the hypothesis 1 <= n, so the divisor n + k is positive."
+    },
+    {
+      "decl": "VizingTotal.paper_deficiency_dual",
+      "trap": "nat_div",
+      "operand_key": "/ (Fintype.card V : ℚ)",
+      "guarded_obligation": "|V| != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The division is in Q; the statement assumes the vertex type is nonempty, so |V| >= 1."
+    },
+    {
+      "decl": "VizingTotal.paper_deficiency_dual",
+      "trap": "nat_sub",
+      "operand_key": "- (deficiency G : ℚ)",
+      "guarded_obligation": "none: rational subtraction",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The subtraction Delta(G) + 1 - def(G)/n is taken in Q after casting, so nothing is truncated."
+    },
+    {
+      "decl": "VizingTotal.paper_gDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "- 2",
+      "guarded_obligation": "3 <= Delta",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The natural-number expressions 3 Delta - 2 and 2 Delta - 1 occur under the hypothesis 3 <= Delta, so both are ordinary differences."
+    },
+    {
+      "decl": "VizingTotal.paper_mobius",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "2 <= k",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "4k - 1 is formed under the hypothesis 2 <= k, so it is the ordinary difference."
+    },
+    {
+      "decl": "VizingTotal.paper_mobius",
+      "trap": "nat_div",
+      "operand_key": "/ 3",
+      "guarded_obligation": "none: floor intended",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "(4k - 1) / 3 is natural-number division, the floor of (4k - 1)/3, which is the value the theorem states."
+    },
+    {
+      "decl": "VizingTotal.paper_peel",
+      "trap": "nat_sub",
+      "operand_key": "- G.degree",
+      "guarded_obligation": "none: truncation intended",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "q - d_G(v) is subtraction truncated at 0, as part (i) of the theorem states."
+    },
+    {
+      "decl": "VizingTotal.paper_peel",
+      "trap": "nat_mod",
+      "operand_key": "% (2 * m + 1)",
+      "guarded_obligation": "0 < 2m + 1",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The closed walk is indexed by Fin (2m + 1) and the successor of i is (i + 1) mod (2m + 1); the modulus is positive."
+    },
+    {
+      "decl": "VizingTotal.paper_small_regular",
+      "trap": "nat_div",
+      "operand_key": "/ 6",
+      "guarded_obligation": "none: rational literal",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "25 / 6 is a literal of type Q; exact rational division."
+    },
+    {
+      "decl": "VizingTotal.paper_small_regular",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "none: rational literal",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "7 / 2 is a literal of type Q; exact rational division."
+    },
+    {
+      "decl": "VizingTotal.paper_small_regular",
+      "trap": "nat_div",
+      "operand_key": "/ 4",
+      "guarded_obligation": "none: rational literal",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "21 / 4 is a literal of type Q; exact rational division."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelAuxCexGraph",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelAuxCexGraph",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of the graph H of the theorem on Kempe distance two, defined by unfolding the definition; a decidability instance is a subsingleton, so no statement depends on which instance is used."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismL10",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelPrismL10",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of the prism Y_5, defined by unfolding the definition; a decidability instance is a subsingleton, so no statement depends on which instance is used."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelCompC7",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelCompC7",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of the complement of C_7, defined by unfolding the definition; a decidability instance is a subsingleton, so no statement depends on which instance is used."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelCompC3uC4",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelCompC3uC4",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of the complement of C_3 + C_4, defined by unfolding the definition; a decidability instance is a subsingleton, so no statement depends on which instance is used."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelC3uC4",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelC3uC4",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of C_3 + C_4, defined by unfolding the definition; a decidability instance is a subsingleton, so no statement depends on which instance is used."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelTotalGraph",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelTotalGraph",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of the total graph T(G), defined by unfolding the definition; a decidability instance is a subsingleton, so no statement depends on which instance is used."
+    },
+    {
+      "decl": "VizingTotal.instDecidablePredIsTotalIndep",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidablePredIsTotalIndep",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for the predicate of being a total matching, defined by unfolding the definition; a decidability instance is a subsingleton, so no statement depends on which instance is used."
+    },
+    {
+      "decl": "VizingTotal.instDecidablePredIsTotalClique",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidablePredIsTotalClique",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for the predicate of being a clique of T(G), defined by unfolding the definition; a decidability instance is a subsingleton, so no statement depends on which instance is used."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelCompleteBipartite",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelCompleteBipartite",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of K_{n,n}, defined by unfolding the definition; a decidability instance is a subsingleton, so no statement depends on which instance is used."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelCrownGraph",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelCrownGraph",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of the crown Cr_n, defined by unfolding the definition; a decidability instance is a subsingleton, so no statement depends on which instance is used."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelKBi",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelKBi",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of K_{a,b}, defined by unfolding the definition; a decidability instance is a subsingleton, so no statement depends on which instance is used."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelGDeltaStar",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelGDeltaStar",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of G*_Delta, defined by unfolding the definition; a decidability instance is a subsingleton, so no statement depends on which instance is used."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelOddCycle",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelOddCycle",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of the cycle C_{2m+1}, defined by unfolding the definition; a decidability instance is a subsingleton, so no statement depends on which instance is used."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelMobiusLadder",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelMobiusLadder",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of M_2k, defined by unfolding the definition; a decidability instance is a subsingleton, so no statement depends on which instance is used."
+    },
+    {
+      "decl": "VizingTotal.instFintypeGDeltaVert",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instFintypeGDeltaVert",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Fintype instance for the vertices of G*_Delta, built from an explicit equivalence; Fintype is a subsingleton, so no cardinality depends on the instance chosen."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor",
+      "trap": "nat_sub",
+      "operand_key": "- 2",
+      "guarded_obligation": "2 <= n (used for n >= 4)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The split 2-factor C_4 + C_{2n-4} uses the modular index n - 2 only for n >= 4, where n - 2 >= 2 is ordinary subtraction."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor",
+      "trap": "nat_mod",
+      "operand_key": "% (n - 2)",
+      "guarded_obligation": "0 < n - 2 (used for n >= 4)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Modulo n - 2 indexes the cycle C_{2n-4} in C4SplitFactor n; every theorem assumes n = 4, n = 6, or odd n >= 5, so n - 2 >= 2 > 0."
+    },
+    {
+      "decl": "VizingTotal.HDeltaVert",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "1 <= Delta",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Private vertices in each block of H*_Delta are indexed by Fin (Delta - 1); every theorem assumes 3 <= Delta, so Delta - 1 >= 2 is ordinary subtraction."
+    },
+    {
+      "decl": "VizingTotal.HFourGraph",
+      "trap": "nat_mod",
+      "operand_key": "% 4",
+      "guarded_obligation": "4 != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Block indices of H_4^(4) are taken modulo 4; the modulus 4 is positive."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph",
+      "trap": "nat_mod",
+      "operand_key": "% n",
+      "guarded_obligation": "0 < n",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Indices around each n-cycle of the prism Y_n = C_n x K_2 are taken modulo n; paper_prism assumes 3 <= n, so n > 0."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph",
+      "trap": "nat_sub",
+      "operand_key": "- n",
+      "guarded_obligation": "n <= x and n <= y",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The differences x - n and y - n occur only inside the branch that first checks n <= x and n <= y (the second n-cycle of Y_n), so subtraction is exact."
+    },
+    {
+      "decl": "VizingTotal.hDeltaIntEdge",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "1 <= Delta",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Internal block edges of H*_Delta use Fin (Delta - 1) under the standing hypothesis 3 <= Delta, so Delta - 1 is ordinary subtraction."
+    },
+    {
+      "decl": "VizingTotal.pairBit",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "u != v (1 <= max u v)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "With a = min u v and b = max u v, pairBit u v is the triangular edge index b * (b - 1) / 2 + a, for either order of the arguments. It indexes edges, where u != v, so 1 <= b and b - 1 is ordinary subtraction there."
+    },
+    {
+      "decl": "VizingTotal.pairBit",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "2 divides b * (b - 1)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "With b = max u v, b * (b - 1) is always even, so the division by 2 is exact (triangular number C(b, 2))."
+    },
+    {
+      "decl": "VizingTotal.paper_c2n",
+      "trap": "nat_div",
+      "operand_key": "/ ((n : ℚ) + 1)",
+      "guarded_obligation": "(n : Q) + 1 != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Exact rational division in Q for n^2 / (n + 1); n >= 4 so n + 1 >= 5 != 0."
+    },
+    {
+      "decl": "VizingTotal.paper_c4split_of_iso",
+      "trap": "nat_mod",
+      "operand_key": "% 2",
+      "guarded_obligation": "2 != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Parity check n % 2 = 1 for odd n >= 5; the modulus 2 is nonzero."
+    },
+    {
+      "decl": "VizingTotal.paper_census_full",
+      "trap": "nat_div",
+      "operand_key": "/ 3",
+      "guarded_obligation": "none: rational literals",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "10/3, 13/3, 16/3, and 19/3 are exact rational literals in Q (chi_f'' values of C_5, K_{3,3} - e, K_6 - (K_{1,3} + K_2), and K_6 - e)."
+    },
+    {
+      "decl": "VizingTotal.paper_fanpeel_full",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "3 <= D",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The degree bound d_H(v_0) <= D - 1 occurs under the hypothesis 3 <= D, so D - 1 >= 2 is ordinary subtraction."
+    },
+    {
+      "decl": "VizingTotal.paper_gDeltaStar_equitable",
+      "trap": "nat_mod",
+      "operand_key": "% 2",
+      "guarded_obligation": "2 != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Parity check Delta % 2 = 1 for odd Delta; the modulus 2 is nonzero."
+    },
+    {
+      "decl": "VizingTotal.paper_gDeltaStar_equitable",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "3 <= Delta (q >= 2)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "2 * Delta - 1 (for Delta >= 3) and 4 * q^2 + q - 1 (for Delta = 2q >= 4, so q >= 2) are both strictly positive ordinary differences."
+    },
+    {
+      "decl": "VizingTotal.paper_gDeltaStar_equitable",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "guarded_obligation": "2 divides (Delta + 1) * (2 * Delta - 1)",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "For odd Delta, Delta + 1 is even, so ((Delta + 1) * (2 * Delta - 1)) / 2 is exact division."
+    },
+    {
+      "decl": "VizingTotal.paper_hDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "- 2",
+      "guarded_obligation": "3 <= Delta",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The vertex count 4 * Delta - 2 and class size 3 * Delta - 2 occur under 3 <= Delta, so both are ordinary positive differences."
+    },
+    {
+      "decl": "VizingTotal.paper_prism",
+      "trap": "nat_div",
+      "operand_key": "/ 3",
+      "guarded_obligation": "none: floor intended",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "(4 * n) / 3 is natural-number division computing floor(4n / 3), the exact value stated in Theorem on prisms."
+    },
+    {
+      "decl": "VizingTotal.paper_prism",
+      "trap": "nat_div",
+      "operand_key": "/ 6",
+      "guarded_obligation": "none: rational literal",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "25 / 6 is an exact rational literal in Q giving chi_f''(Y_5) = 25/6."
+    },
+    {
+      "decl": "VizingTotal.paper_twofactor",
+      "trap": "nat_sub",
+      "operand_key": "- 2",
+      "guarded_obligation": "3 <= n",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Delta(K_{n,n} - F) = n - 2 occurs under 3 <= n, so n - 2 >= 1 is ordinary subtraction."
+    },
+    {
+      "decl": "VizingTotal.paper_twofactor",
+      "trap": "nat_div",
+      "operand_key": "/ ((n : ℚ) + 1)",
+      "guarded_obligation": "(n : Q) + 1 != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Exact rational division in Q for n^2 / (n + 1); n >= 3 so n + 1 >= 4 != 0."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelKnnMinus",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelKnnMinus",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of K_{n,n} - F; Decidable is a subsingleton."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelHamCycleKnn",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelHamCycleKnn",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of the canonical Hamiltonian cycle of K_{n,n}; Decidable is a subsingleton."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelC4SplitFactor",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelC4SplitFactor",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of C_4 + C_{2n-4} in K_{n,n}; Decidable is a subsingleton."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelDeleteEdges",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelDeleteEdges",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for edge-deleted subgraph adjacency; Decidable is a subsingleton."
+    },
+    {
+      "decl": "VizingTotal.instFintypeHDeltaVert",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instFintypeHDeltaVert",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Fintype instance for the vertex type of H*_Delta; Fintype is a subsingleton."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelHDeltaStar",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelHDeltaStar",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of H*_Delta; Decidable is a subsingleton."
+    },
+    {
+      "decl": "VizingTotal.instFintypeHFourVert",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instFintypeHFourVert",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Fintype instance for the 28-vertex type of H_4^(4); Fintype is a subsingleton."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelHFourGraph",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelHFourGraph",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of H_4^(4); Decidable is a subsingleton."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismGraph",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelPrismGraph",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of the prism Y_n = C_n x K_2; Decidable is a subsingleton."
+    },
+    {
+      "decl": "VizingTotal.instFintypeSimpleGraphFin",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instFintypeSimpleGraphFin",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Fintype instance for SimpleGraph (Fin n) used in finite census quotients; Fintype is a subsingleton."
+    },
+    {
+      "decl": "VizingTotal.instFintypeUnlabeledGraph",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instFintypeUnlabeledGraph",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Fintype instance for UnlabeledGraph n (quotient of SimpleGraph (Fin n) by isomorphism); Fintype is a subsingleton."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelBitGraph",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelBitGraph",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for bitmask-decoded graph adjacency bitGraph; Decidable is a subsingleton."
+    },
+    {
+      "decl": "VizingTotal.paper_bipartite",
+      "trap": "real_div",
+      "operand_key": "((n + k : ℕ) : ℚ)",
+      "guarded_obligation": "n + k != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The division is exact division in Q after casting; the statement assumes 1 <= n, so the divisor n + k is positive."
+    },
+    {
+      "decl": "VizingTotal.paper_c2n",
+      "trap": "real_div",
+      "operand_key": "((n : ℚ) + 1)",
+      "guarded_obligation": "(n : Q) + 1 != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Exact rational division n^2 / (n + 1) in Q; the statement assumes n >= 4, so n + 1 >= 5 is nonzero."
+    },
+    {
+      "decl": "VizingTotal.paper_deficiency_dual",
+      "trap": "real_div",
+      "operand_key": "(Fintype.card V : ℚ)",
+      "guarded_obligation": "|V| != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Exact rational division def(G) / |V| in Q; the statement assumes the vertex type is nonempty, so |V| >= 1."
+    },
+    {
+      "decl": "VizingTotal.paper_twofactor",
+      "trap": "real_div",
+      "operand_key": "((n : ℚ) + 1)",
+      "guarded_obligation": "(n : Q) + 1 != 0",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Exact rational division n^2 / (n + 1) in Q; the statement assumes n >= 3, so n + 1 >= 4 is nonzero."
+    },
+    {
+      "decl": "VizingTotal.instFintypeLabeledGraph",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instFintypeLabeledGraph",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Fintype instance for LabeledGraph n, transported from the finite type of edge indicator functions along labeledGraphEquivPairs; Fintype is a subsingleton, so no cardinality depends on the choice."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPetersenGraph",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelPetersenGraph",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of the Petersen graph P_10, defined by unfolding the definition; Decidable is a subsingleton."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelBridgedCubic10",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelBridgedCubic10",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of the bridged cubic graph B_10, defined by unfolding the definition; Decidable is a subsingleton."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelTietzeGraph",
+      "trap": "local_instance_or_notation",
+      "operand_key": "instDecidableRelTietzeGraph",
+      "guarded_obligation": "None: an instance, not an arithmetic operation.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decidability instance for adjacency of the Tietze graph T_12, defined by unfolding the definition; Decidable is a subsingleton."
+    }
+  ],
+  "external_artifacts": [
+    {
+      "id": "census",
+      "role": "census of small graphs",
+      "path": "checks/census.py",
+      "sha256": "ff42470cc90737cb57e20e208a3d1f48ed7ea1413c38689eae2055ee8bea2a4b",
+      "input_files": [],
+      "discharged_hypothesis": "The values of the total and fractional total chromatic numbers of the graphs listed in the census proposition, the conformability decisions and the chromatic indices of the three cubic graphs.",
+      "acceptance_predicate": "The script exits 0 and its output, bound by hash, ends with the line CENSUS CHECK: PASS.",
+      "archive_status": "regenerable_deterministic",
+      "checker_cmd": "python3 checks/census.py",
+      "checker_stdout_path": "checks/census.out",
+      "checker_stdout_sha256": "f62329b347e2c856fac1204ab54d7ca62b123c448e02b153f9c6ed2c29ece4c6",
+      "success_pattern": "CENSUS CHECK: PASS",
+      "execution_mode": "pending_replay"
+    },
+    {
+      "id": "auxiliary",
+      "role": "auxiliary class for D <= 5",
+      "path": "checks/auxiliary.py",
+      "sha256": "bb3319c60b16c989558ae5db4267ff45d476dbd94a23420940bbc429363cd60e",
+      "input_files": [
+        {
+          "path": "checks/m1_verify.py",
+          "sha256": "8fcf72469e5afd36f3866c0fcc14c7cbfc2f4447ca4146305b909a3e03bef59c"
+        },
+        {
+          "path": "checks/charter_check.py",
+          "sha256": "4ed056dc7146c777b3898f04a82497e4088024de19f46c339324acfd6253933d"
+        }
+      ],
+      "discharged_hypothesis": "The counts of the proposition on the auxiliary class for D <= 5.",
+      "acceptance_predicate": "The script exits 0 and its output, bound by hash, ends with the line AUXILIARY CHECK: PASS.",
+      "archive_status": "regenerable_deterministic",
+      "checker_cmd": "python3 checks/auxiliary.py",
+      "checker_stdout_path": "checks/auxiliary.out",
+      "checker_stdout_sha256": "c942d68c6cb71988b8c9057e3131849404a0cb1b9e7b1c3dfe86e64de4639426",
+      "success_pattern": "AUXILIARY CHECK: PASS",
+      "execution_mode": "pending_replay"
+    }
+  ],
+  "claims": [
+    {
+      "id": "thm_mobius",
+      "tex_label": "thm:mobius",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Let k >= 2 and let M_2k be the Mobius ladder on Z_2k, in which x is adjacent to x + 1, x - 1 and x + k. Then (i) the largest total matching of M_2k has floor((4k - 1)/3) elements; (ii) some fractional total coloring of M_2k has weight m(k) and every one has weight at least m(k), where m(k) = 5 for k in {2, 3}, m(5) = 25/6, m(6) = 30/7, m(9) = 45/11 and m(k) = 4 for every other k; and m(k) > 4 exactly when k is in {2, 3, 5, 6, 9}; (iii) k is not in {2, 3, 5, 6, 9} exactly when k = 4a + 3b for some integers a >= 1 and b >= 0; (iv) M_2k is of Type 2",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_mobius",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_prism",
+      "tex_label": "thm:prism",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Let n >= 3 and let Y_n be the prism C_n x K_2. Its largest total matching has floor(4n/3) elements. If n != 5 then the fractional total chromatic number and the total chromatic number of Y_n both equal 4, so Y_n is of Type 1; Y_5 has fractional total chromatic number 25/6 and total chromatic number 5. In particular the ceiling of the fractional total chromatic number equals the total chromatic number for every n >= 3",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_prism",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_twofactor",
+      "tex_label": "thm:twofactor",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Let n >= 3, let F be a 2-factor of K_{n,n} that contains no 4-cycle, and let G = K_{n,n} - F. Then G is of Type 2, its total chromatic number is n = Delta(G) + 2, every total matching of G has at most n + 1 elements, and its fractional total chromatic number is at least n^2/(n + 1)",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_twofactor",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_c2n",
+      "tex_label": "thm:c2n",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every n >= 4 and every Hamiltonian cycle C of K_{n,n}, the fractional total chromatic number of K_{n,n} - C is n^2/(n + 1)",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_c2n",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_nstar",
+      "tex_label": "thm:nstar",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Every regular graph on at most 7 vertices has total chromatic number equal to the ceiling of its fractional total chromatic number. The Mobius ladder M_8 is cubic, has fractional total chromatic number 4 and total chromatic number 5, and is the only connected cubic graph on 8 vertices of Type 2. Hence 8 is the least order of a regular graph whose total chromatic number exceeds the ceiling of its fractional total chromatic number",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_nstar",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_peel",
+      "tex_label": "thm:peel",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every finite simple graph G: (i) for every independent set A and every natural number q, a peel certificate for (G, A, q) exists if and only if G[V \\ A] is strictly f-degenerate for f(v) = q - d_G(v), subtraction truncated at 0; (ii) if a peel certificate for (G, A, Delta(G) + 1) exists for some A, then the vertices of degree Delta(G) induce a bipartite graph; (iii) if G has a closed walk of odd length all of whose vertices have degree Delta(G), then no set A has a peel certificate for (G, A, Delta(G) + 1)",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_peel",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_fanpeel",
+      "tex_label": "thm:fanpeel",
+      "in_main": true,
+      "in_abstract": false,
+      "paper_claim": "Let D >= 3, let H be a finite simple graph with Delta(H) <= D, let v_0 be a vertex of degree at most D - 1, and let xy be an edge with x, y outside N[v_0]. Let M' be a maximal matching of H - {v_0, x, y} and M_c = {xy} + M'. Then the vertices of degree D in H - M_c are pairwise non-adjacent, H - M_c has a proper D-edge coloring, and the color D on M_c completes a proper (D + 1)-edge coloring of H that is rainbow on the edges at v_0 together with xy. In particular every member (H, J) of the auxiliary class A_D with |M| = 1 has a proper (D + 1)-edge coloring rainbow on J",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_fanpeel_full",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_kempe",
+      "tex_label": "thm:kempe",
+      "in_main": true,
+      "in_abstract": false,
+      "paper_claim": "Let H be the graph on {0, 1, 2, 3, 4} with the 7 edges 01, 02, 34, 13, 14, 23, 24 and J = {01, 02, 34}. Then (H, J) is in the auxiliary class A_3 with center 0, and the proper 4-edge coloring psi with the colors 0, 1, 0, 2, 3, 3, 2 on these edges in this order is not rainbow on J. For every two colors a, b and every Kempe-closed set S of psi for a, b, the coloring obtained by swapping a and b on S is not rainbow on J; and two successive Kempe changes give a proper 4-edge coloring that is rainbow on J",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.kempe_dist_eq_two_counterexample",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_gdelta",
+      "tex_label": "thm:gdelta",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every Delta >= 3 the graph G*_Delta has (Delta + 1)(2 Delta - 1) vertices, is Delta-regular and connected, has no triangle and contains a 4-cycle; it is of Type 1 and its fractional total chromatic number is Delta + 1. In every proper (Delta + 1)-total coloring some color c* is given to every private vertex and every cross edge, twice the size of its class is (Delta + 1)(3 Delta - 2), every other class has Delta(Delta + 1) elements, and every other class is smaller than the class of c* by at least 2. G*_Delta has no equitable (Delta + 1)-total coloring, and some assignment of lists of size Delta + 1 admits no proper total coloring from the lists",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_gDeltaStar",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_gdeltaequitable",
+      "tex_label": "thm:gdeltaequitable",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every Delta >= 3 the equitable total chromatic number of G*_Delta is Delta + 2. For odd Delta there is an equitable (Delta + 2)-total coloring whose classes all have (Delta + 1)(2 Delta - 1)/2 elements; for even Delta = 2q there is one with q + 1 classes of 4q^2 + q elements and q + 1 classes of 4q^2 + q - 1 elements",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_gDeltaStar_equitable",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_hdelta",
+      "tex_label": "thm:hdelta",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every Delta >= 3 the graph H*_Delta is bipartite and Delta-regular, with 4 Delta - 2 vertices and Delta(2 Delta - 1) edges, and contains a 4-cycle. It is of Type 1, and in every proper (Delta + 1)-total coloring one class has 3 Delta - 2 elements and each of the other Delta classes has 2 Delta. Its equitable total chromatic number is 4 for Delta = 3 and Delta + 2 for Delta >= 4, and its list total chromatic number is Delta + 2 for Delta >= 5. For Delta = 4, every list assignment that gives all elements of B_0 one list of 5 colors, all elements of B_1 one list of 5 colors, and each cross edge any list of 5 colors admits a proper total coloring from the lists",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_hDeltaStar",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_clique",
+      "tex_label": "prop:clique",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Let G have at least one vertex. If Delta(G) = 1, the largest clique of the total graph T(G) has 3 elements; otherwise it has Delta(G) + 1 elements. Every fractional total coloring of G has weight at least the clique number of T(G)",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_clique",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_defdual",
+      "tex_label": "prop:defdual",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Let G have n >= 1 vertices and m edges. Every fractional total coloring of G has weight at least 1 + 2m/n and at least Delta(G) + 1 - def(G)/n. If G is r-regular, every fractional total coloring has weight at least r + 1, and it has weight exactly r + 1 if and only if it covers every element with weight exactly 1 and every set of nonzero weight is a star-saturated total matching",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_deficiency_dual",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_conformable",
+      "tex_label": "prop:conformable",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Every graph of Type 1 is conformable",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_conformable",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_bipartite",
+      "tex_label": "prop:bipartite",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Let k <= n and let G be an (n - k)-regular graph on two disjoint copies of an n-element set whose edges all join the two copies. Every total matching of G has at most n + k elements, and if n >= 1 every fractional total coloring has weight at least n(n - k + 2)/(n + k). For n >= 1, K_{n,n} is of Type 2 and has fractional total chromatic number n + 2; the crown Cr_2 is of Type 2 and has fractional total chromatic number 3; for n >= 3 the crown Cr_n is of Type 1 and has fractional total chromatic number n",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_bipartite",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_complete",
+      "tex_label": "prop:complete",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "For every r >= 0 the complete graph K_{2r+1} is of Type 1, and for every r >= 1 the complete graph K_{2r} is of Type 2",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_complete",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_c4split",
+      "tex_label": "prop:c4split",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Let F be a 2-factor of K_{n,n} isomorphic to C_4 + C_{2n-4} and G = K_{n,n} - F. For n = 4, G is of Type 2. For n = 6 and for every odd n >= 5, G is of Type 1",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_c4split_of_iso",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_chiral",
+      "tex_label": "lem:chiral",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "There are exactly 39 legal steps; they join exactly 38 distinct ordered pairs of states; the legal steps of reduced weight 0 join exactly 11 distinct ordered pairs; and every legal step has reduced weight at most 0",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_chiral_table",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_census",
+      "tex_label": "prop:census",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Among the 207 unlabeled graphs on 2 to 6 vertices, 142 are connected; of these 133 are of Type 1 and 9 of Type 2, and each of the 9 has total chromatic number equal to the ceiling of its fractional total chromatic number; six of the 9 are not conformable (K_2, K_4, C_5, K_{3,3}, K_6 - e, K_6, with fractional total chromatic numbers 3, 5, 10/3, 5, 19/3, 7) and three are conformable (C_4, K_{3,3} - e and K_6 - (K_{1,3} + K_2), with 4, 13/3, 16/3). Of the 5 connected cubic graphs on 8 vertices exactly one, M_8, is of Type 2; it is conformable and has fractional total chromatic number 4. The Petersen graph, a cubic graph B_10 on 10 vertices with a bridge, and the Tietze graph have chromatic index 4 and total chromatic number 4, and Y_5 has total chromatic number 5",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_census_full",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_smallregular",
+      "tex_label": "prop:smallregular",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "M_8 has 12 edges, is cubic and conformable, its largest total matching has 5 elements, its fractional total chromatic number is 4, and it is of Type 2. Y_5 has 15 edges, is cubic and conformable, its largest total matching has 6 elements, its fractional total chromatic number is 25/6, and it is of Type 2. Every regular graph on 7 vertices has degree 0, 2, 4 or 6. The edgeless graph on 7 vertices and K_7 are of Type 1. Every fractional total coloring has weight at least 7/2 for C_7, at least 4 for C_3 + C_4, and at least 21/4 for the complement of C_7; the complement of C_7 has no proper 5-total coloring; and the complement of C_3 + C_4 is of Type 1",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_small_regular",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_peelregular",
+      "tex_label": "prop:peelregular",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Let G be r-regular with at least one vertex. Some set A has a peel certificate for (G, A, r + 1) if and only if G has a proper vertex 2-coloring. If moreover G is connected, then for every proper 2-coloring of G and every set A, a peel certificate for (G, A, r + 1) exists if and only if A is one of the two color classes",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_peel_regular",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_peeloddcomplete",
+      "tex_label": "cor:peeloddcomplete",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "For m >= 1 no set A of vertices of the cycle C_{2m+1} has a peel certificate for (C_{2m+1}, A, Delta(C_{2m+1}) + 1), and for n >= 3 no set A of vertices of K_n has a peel certificate for (K_n, A, Delta(K_n) + 1)",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_peel_odd_cycle_complete",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_auxcounts",
+      "tex_label": "prop:auxcounts",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Let (H, J) be in A_D with center v_0 and M the set of edges of J not at v_0. Then d_H(v_0) + |M| = D and H has 1 + d_H(v_0) + 2|M| vertices. If |M| = 0, every proper k-edge coloring of H, for any k, is rainbow on J",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_aux_counts",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_auxmonotone",
+      "tex_label": "prop:auxmonotone",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Let H_1 be a subgraph of H_2 on the same vertex set, let (H_1, J) be in A_D with center v_0, and suppose Delta(H_2) <= D and every neighbor of v_0 in H_2 is a neighbor of v_0 in H_1. Then (H_2, J) is in A_D with center v_0, and if H_2 has a proper k-edge coloring rainbow on J, so has H_1",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_aux_monotone",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_fan",
+      "tex_label": "lem:fan",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Let phi be a proper coloring with colors {0, ..., k - 1} of a set F of edges of a graph, and let vw be an edge not in F. If a color is missing at v, and each vertex of {w} + {y : vy in F} has a missing color, which may differ from vertex to vertex, then the colors of F can be changed so that F together with vw is properly colored with the same k colors",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.vizing_fan_lemma",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_forestpeel",
+      "tex_label": "lem:forestpeel",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Let (H, J) be in A_D with center v_0 and M = {x_1 y_1, e_2}. Let M_1' be a maximal matching of H - {v_0, x_1, y_1} with the edge e_2 deleted, and M_D = {x_1 y_1} + M_1'. Then the only edge of H - M_D that can join two vertices of degree D in H - M_D is e_2",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_forestpeel",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_auxcensus",
+      "tex_label": "prop:auxcensus",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "For a triple (D, s, p) with s + p = D and 2 <= s <= D, fix the vertex set {0, ..., s + 2p}, the center v_0 = 0 and J = {01, ..., 0s} + {(s+1)(s+2), ..., (s+2p-1)(s+2p)}; a labeled member is a graph H on this vertex set with (H, J) in A_D, and a coloring c has the star fixed if c(0i) = i - 1 for 1 <= i <= s. For each of the ten triples with D <= 5, every edge-maximal labeled member has a proper (D + 1)-edge coloring rainbow on J; there are 702 such graphs up to the symmetries of J and 44647 labeled ones, of which 675 and 44484 have D = 5. Every proper 4-edge coloring of a maximal member at (3, 2, 1) is within 2 single Kempe changes of a rainbow one: of the 76 with the star fixed the distances 0, 1, 2 occur 40, 32 and 4 times (480, 384 and 48 of all 912). With the star fixed, the distances 0, 1, 2 occur 1008, 1752 and 516 times among the 3276 colorings of the 17 labeled maximal members at (4, 3, 1) (196560 colorings without fixing the star), and the distances 0, 1, 2, 3 occur 145824, 258192, 68832 and 240 times among the 473088 colorings of the 71 labeled maximal members at (5, 4, 1). At (4, 2, 2) there are 17 maximal members up to symmetry (138 labeled). For either edge of M taken as x_1 y_1 and every maximal M_1', the peeling of the lemma leaves the vertices of degree 4 independent or joined only by e_2. A matching of H - v_0 that contains x_1 y_1 and not e_2 and covers every vertex of degree 4 in H exists for at least one choice of x_1 y_1 in 14 of the 17, and for both choices in 9. Of the 728 connected graphs on the vertex set {0, ..., 4}, 565 have a peel certificate at q = Delta + 1",
+      "tier": "cert_only",
+      "lean_decl": "",
+      "partial_lean_decl": "",
+      "assumptions": "Exhaustive computation by checks/auxiliary.py",
+      "artifact_ids": [
+        "auxiliary"
+      ]
+    },
+    {
+      "id": "lem_forcing",
+      "tex_label": "lem:forcing",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Let Delta >= 2 and let psi be a proper total coloring of K_{Delta-1,Delta}, with sides P of Delta - 1 vertices and T of Delta vertices, by a set C of Delta + 1 colors. Then some color c* is given to every vertex of P and to no edge; the vertices of T get distinct colors, which are exactly the colors other than c*; at each vertex t of T the edges carry every color other than c* and psi(t); and every color other than c* is on exactly Delta - 1 edges",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.k_pred_succ_monochromatic_forcing",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_gthree",
+      "tex_label": "prop:gthree",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "G*_3 has 20 vertices and 30 edges, and every proper 4-total coloring has one class of 14 elements and three classes of 12",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.gDeltaStar_three_profile",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_hfour",
+      "tex_label": "prop:hfour",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Let H_4^(4) consist of four copies B_0, ..., B_3 of K_{3,4}, with private vertices p_{i,r} and terminals t_{i,j}, and the cross edges t_{i,2} t_{i+1,0} and t_{i,3} t_{i+1,1} for i in Z_4. It has 28 vertices and 56 edges, is 4-regular and bipartite, is of Type 1, and its list total chromatic number is 6",
+      "tier": "lean_kernel",
+      "lean_decl": "VizingTotal.paper_hFourFour",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    }
+  ]
+}

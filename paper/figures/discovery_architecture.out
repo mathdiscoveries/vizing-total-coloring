@@ -1,0 +1,4 @@
+discovery_architecture.png 7.100 in x 3.950 in at 300 DPI
+minimum label size 8.0 pt at print scale
+declarations in axioms-draft2.out: 427
+claims by tier: {"cert_only": 1, "lean_kernel": 29}; main results by tier: {"lean_kernel": 11}

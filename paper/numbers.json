@@ -1,0 +1,1484 @@
+{
+  "checks": [
+    {
+      "detail": "[\"[(2, '5'), (3, '5'), (5, '25/6'), (6, '30/7'), (9, '45/11')]\", '[(3, 20, 2), (4, 35, 5), (5, 54, 9)]']",
+      "name": "python_box",
+      "ok": true
+    },
+    {
+      "detail": "{3: 150, 4: 150, 5: 150, 6: 150, 7: 150, 8: 150}",
+      "name": "fan_peel_counts",
+      "ok": true
+    },
+    {
+      "detail": "all 11 computational blocks passed",
+      "name": "all_blocks",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "alpha_kmax",
+      "note": "input_param: upper k for exhaustive total matching search in M_{2k}",
+      "raw": "5"
+    },
+    {
+      "key": "bip_nmax",
+      "note": "input_param: upper n for K_{n,n} and crown bound verification",
+      "raw": "60"
+    },
+    {
+      "key": "box_k_limit",
+      "note": "input_param: upper bound k in Section 1 Python box",
+      "raw": "40"
+    },
+    {
+      "key": "c4_odd_nmax",
+      "note": "input_param: odd n upper bound for C4+C_{2n-4} prolongation check",
+      "raw": "21"
+    },
+    {
+      "key": "dense_dmax",
+      "note": "input_param: upper D for greedy maximal member peel check",
+      "raw": "10"
+    },
+    {
+      "key": "fan_dmax",
+      "note": "input_param: upper D for two-phase random fan check",
+      "raw": "8"
+    },
+    {
+      "key": "fan_trials",
+      "note": "input_param: seeded random trials per D in two-phase fan check",
+      "raw": "150"
+    },
+    {
+      "key": "gdelta_eq_dmax",
+      "note": "input_param: upper Delta for equitable G_Delta^* verification",
+      "raw": "20"
+    },
+    {
+      "key": "h_dmax",
+      "note": "input_param: upper Delta for H_Delta^* recoloring check",
+      "raw": "8"
+    },
+    {
+      "key": "kc_gamma_nmax",
+      "note": "input_param: upper n for full Gamma-coverage check in Theorem 4",
+      "raw": "10"
+    },
+    {
+      "key": "kc_nmax",
+      "note": "input_param: upper n for K_{n,n}-C_{2n} column verification",
+      "raw": "40"
+    },
+    {
+      "key": "latin_nmax",
+      "note": "input_param: upper n for idempotent Latin square check",
+      "raw": "40"
+    },
+    {
+      "key": "mobius_formula_limit",
+      "note": "input_param: upper bound for Moebius semigroup formula check",
+      "raw": "400"
+    },
+    {
+      "key": "mobius_tab_kmax",
+      "note": "input_param: upper k in Table 1 Moebius summary",
+      "raw": "10"
+    },
+    {
+      "key": "om_dmax",
+      "note": "input_param: upper Delta for omission covering check",
+      "raw": "12"
+    },
+    {
+      "key": "prism_seed_nmax",
+      "note": "input_param: upper n for prism seed matching check",
+      "raw": "60"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "tab_mobius_rows": "    $2$ & $2$ & $5$ & $5$ \\\\\n    $3$ & $3$ & $5$ & $5$ \\\\\n    $4$ & $5$ & $4$ & $4$ \\\\\n    $5$ & $6$ & $25/6$ & $25/6$ \\\\\n    $6$ & $7$ & $30/7$ & $30/7$ \\\\\n    $7$ & $9$ & $35/9$ & $4$ \\\\\n    $8$ & $10$ & $4$ & $4$ \\\\\n    $9$ & $11$ & $45/11$ & $45/11$ \\\\\n    $10$ & $13$ & $50/13$ & $4$ \\\\"
+  },
+  "values": {
+    "abs_claims": {
+      "auxiliary": true,
+      "key": "abs_claims",
+      "note": "",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "abs_lean": {
+      "auxiliary": true,
+      "key": "abs_lean",
+      "note": "",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "all_claims": {
+      "auxiliary": false,
+      "key": "all_claims",
+      "note": "",
+      "ratio": null,
+      "raw": "30",
+      "tex": "30",
+      "word": "thirty"
+    },
+    "alpha_kmax": {
+      "auxiliary": false,
+      "key": "alpha_kmax",
+      "note": "input_param: upper k for exhaustive total matching search in M_{2k}",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "aux_d5_lab": {
+      "auxiliary": true,
+      "key": "aux_d5_lab",
+      "note": "",
+      "ratio": null,
+      "raw": "44484",
+      "tex": "44{,}484",
+      "word": "forty-four thousand four hundred eighty-four"
+    },
+    "aux_d5_unlab": {
+      "auxiliary": true,
+      "key": "aux_d5_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "675",
+      "tex": "675",
+      "word": "six hundred seventy-five"
+    },
+    "aux_k321_all": {
+      "auxiliary": true,
+      "key": "aux_k321_all",
+      "note": "",
+      "ratio": null,
+      "raw": "912",
+      "tex": "912",
+      "word": "nine hundred twelve"
+    },
+    "aux_k321_d2": {
+      "auxiliary": true,
+      "key": "aux_k321_d2",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "aux_k321_star": {
+      "auxiliary": true,
+      "key": "aux_k321_star",
+      "note": "",
+      "ratio": null,
+      "raw": "76",
+      "tex": "76",
+      "word": "seventy-six"
+    },
+    "aux_k422_both": {
+      "auxiliary": true,
+      "key": "aux_k422_both",
+      "note": "",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "aux_k422_lab": {
+      "auxiliary": true,
+      "key": "aux_k422_lab",
+      "note": "",
+      "ratio": null,
+      "raw": "138",
+      "tex": "138",
+      "word": "one hundred thirty-eight"
+    },
+    "aux_k422_m1p": {
+      "auxiliary": true,
+      "key": "aux_k422_m1p",
+      "note": "",
+      "ratio": null,
+      "raw": "580",
+      "tex": "580",
+      "word": "five hundred eighty"
+    },
+    "aux_k422_one": {
+      "auxiliary": true,
+      "key": "aux_k422_one",
+      "note": "",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "aux_k422_unlab": {
+      "auxiliary": true,
+      "key": "aux_k422_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "aux_k431_all": {
+      "auxiliary": true,
+      "key": "aux_k431_all",
+      "note": "",
+      "ratio": null,
+      "raw": "196560",
+      "tex": "196{,}560",
+      "word": "one hundred ninety-six thousand five hundred sixty"
+    },
+    "aux_k431_d0": {
+      "auxiliary": true,
+      "key": "aux_k431_d0",
+      "note": "",
+      "ratio": null,
+      "raw": "1008",
+      "tex": "1008",
+      "word": "one thousand eight"
+    },
+    "aux_k431_d1": {
+      "auxiliary": true,
+      "key": "aux_k431_d1",
+      "note": "",
+      "ratio": null,
+      "raw": "1752",
+      "tex": "1752",
+      "word": "one thousand seven hundred fifty-two"
+    },
+    "aux_k431_d2": {
+      "auxiliary": true,
+      "key": "aux_k431_d2",
+      "note": "",
+      "ratio": null,
+      "raw": "516",
+      "tex": "516",
+      "word": "five hundred sixteen"
+    },
+    "aux_k431_star": {
+      "auxiliary": true,
+      "key": "aux_k431_star",
+      "note": "",
+      "ratio": null,
+      "raw": "3276",
+      "tex": "3276",
+      "word": "three thousand two hundred seventy-six"
+    },
+    "aux_k541_d0": {
+      "auxiliary": true,
+      "key": "aux_k541_d0",
+      "note": "",
+      "ratio": null,
+      "raw": "145824",
+      "tex": "145{,}824",
+      "word": "one hundred forty-five thousand eight hundred twenty-four"
+    },
+    "aux_k541_d1": {
+      "auxiliary": true,
+      "key": "aux_k541_d1",
+      "note": "",
+      "ratio": null,
+      "raw": "258192",
+      "tex": "258{,}192",
+      "word": "two hundred fifty-eight thousand one hundred ninety-two"
+    },
+    "aux_k541_d2": {
+      "auxiliary": true,
+      "key": "aux_k541_d2",
+      "note": "",
+      "ratio": null,
+      "raw": "68832",
+      "tex": "68{,}832",
+      "word": "sixty-eight thousand eight hundred thirty-two"
+    },
+    "aux_k541_d3": {
+      "auxiliary": true,
+      "key": "aux_k541_d3",
+      "note": "",
+      "ratio": null,
+      "raw": "240",
+      "tex": "240",
+      "word": "two hundred forty"
+    },
+    "aux_k541_star": {
+      "auxiliary": true,
+      "key": "aux_k541_star",
+      "note": "",
+      "ratio": null,
+      "raw": "473088",
+      "tex": "473{,}088",
+      "word": "four hundred seventy-three thousand eighty-eight"
+    },
+    "aux_lab_total": {
+      "auxiliary": true,
+      "key": "aux_lab_total",
+      "note": "",
+      "ratio": null,
+      "raw": "44647",
+      "tex": "44647",
+      "word": "forty-four thousand six hundred forty-seven"
+    },
+    "aux_peel_n5_cert": {
+      "auxiliary": true,
+      "key": "aux_peel_n5_cert",
+      "note": "",
+      "ratio": null,
+      "raw": "565",
+      "tex": "565",
+      "word": "five hundred sixty-five"
+    },
+    "aux_peel_n5_conn": {
+      "auxiliary": true,
+      "key": "aux_peel_n5_conn",
+      "note": "",
+      "ratio": null,
+      "raw": "728",
+      "tex": "728",
+      "word": "seven hundred twenty-eight"
+    },
+    "aux_s_220_lab": {
+      "auxiliary": true,
+      "key": "aux_s_220_lab",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "aux_s_220_unlab": {
+      "auxiliary": true,
+      "key": "aux_s_220_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "aux_s_321_lab": {
+      "auxiliary": true,
+      "key": "aux_s_321_lab",
+      "note": "",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "aux_s_321_unlab": {
+      "auxiliary": true,
+      "key": "aux_s_321_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "aux_s_330_lab": {
+      "auxiliary": true,
+      "key": "aux_s_330_lab",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "aux_s_330_unlab": {
+      "auxiliary": true,
+      "key": "aux_s_330_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "aux_s_422_lab": {
+      "auxiliary": true,
+      "key": "aux_s_422_lab",
+      "note": "",
+      "ratio": null,
+      "raw": "138",
+      "tex": "138",
+      "word": "one hundred thirty-eight"
+    },
+    "aux_s_422_unlab": {
+      "auxiliary": true,
+      "key": "aux_s_422_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "aux_s_431_lab": {
+      "auxiliary": true,
+      "key": "aux_s_431_lab",
+      "note": "",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "aux_s_431_unlab": {
+      "auxiliary": true,
+      "key": "aux_s_431_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "aux_s_440_lab": {
+      "auxiliary": true,
+      "key": "aux_s_440_lab",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "aux_s_440_unlab": {
+      "auxiliary": true,
+      "key": "aux_s_440_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "aux_s_523_lab": {
+      "auxiliary": true,
+      "key": "aux_s_523_lab",
+      "note": "",
+      "ratio": null,
+      "raw": "42963",
+      "tex": "42{,}963",
+      "word": "forty-two thousand nine hundred sixty-three"
+    },
+    "aux_s_523_unlab": {
+      "auxiliary": true,
+      "key": "aux_s_523_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "604",
+      "tex": "604",
+      "word": "six hundred four"
+    },
+    "aux_s_532_lab": {
+      "auxiliary": true,
+      "key": "aux_s_532_lab",
+      "note": "",
+      "ratio": null,
+      "raw": "1449",
+      "tex": "1449",
+      "word": "one thousand four hundred forty-nine"
+    },
+    "aux_s_532_unlab": {
+      "auxiliary": true,
+      "key": "aux_s_532_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "62",
+      "tex": "62",
+      "word": "sixty-two"
+    },
+    "aux_s_541_lab": {
+      "auxiliary": true,
+      "key": "aux_s_541_lab",
+      "note": "",
+      "ratio": null,
+      "raw": "71",
+      "tex": "71",
+      "word": "seventy-one"
+    },
+    "aux_s_541_unlab": {
+      "auxiliary": true,
+      "key": "aux_s_541_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "aux_s_550_lab": {
+      "auxiliary": true,
+      "key": "aux_s_550_lab",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "aux_s_550_unlab": {
+      "auxiliary": true,
+      "key": "aux_s_550_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "aux_strata_count": {
+      "auxiliary": false,
+      "key": "aux_strata_count",
+      "note": "",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "aux_unlab_total": {
+      "auxiliary": true,
+      "key": "aux_unlab_total",
+      "note": "",
+      "ratio": null,
+      "raw": "702",
+      "tex": "702",
+      "word": "seven hundred two"
+    },
+    "bip_nmax": {
+      "auxiliary": true,
+      "key": "bip_nmax",
+      "note": "input_param: upper n for K_{n,n} and crown bound verification",
+      "ratio": null,
+      "raw": "60",
+      "tex": "60",
+      "word": "sixty"
+    },
+    "box_k_limit": {
+      "auxiliary": true,
+      "key": "box_k_limit",
+      "note": "input_param: upper bound k in Section 1 Python box",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "c4_odd_max_tested": {
+      "auxiliary": true,
+      "key": "c4_odd_max_tested",
+      "note": "",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "c4_odd_nmax": {
+      "auxiliary": false,
+      "key": "c4_odd_nmax",
+      "note": "input_param: odd n upper bound for C4+C_{2n-4} prolongation check",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "cen_connected_total": {
+      "auxiliary": true,
+      "key": "cen_connected_total",
+      "note": "",
+      "ratio": null,
+      "raw": "142",
+      "tex": "142",
+      "word": "one hundred forty-two"
+    },
+    "cen_cubic8_count": {
+      "auxiliary": true,
+      "key": "cen_cubic8_count",
+      "note": "",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "cen_cubic8_order": {
+      "auxiliary": false,
+      "key": "cen_cubic8_order",
+      "note": "",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "cen_cubic8_type2": {
+      "auxiliary": true,
+      "key": "cen_cubic8_type2",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "cen_n2_conn": {
+      "auxiliary": true,
+      "key": "cen_n2_conn",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "cen_n2_t1": {
+      "auxiliary": true,
+      "key": "cen_n2_t1",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "cen_n2_t2": {
+      "auxiliary": true,
+      "key": "cen_n2_t2",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "cen_n2_unlab": {
+      "auxiliary": true,
+      "key": "cen_n2_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "cen_n3_conn": {
+      "auxiliary": true,
+      "key": "cen_n3_conn",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "cen_n3_t1": {
+      "auxiliary": true,
+      "key": "cen_n3_t1",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "cen_n3_t2": {
+      "auxiliary": true,
+      "key": "cen_n3_t2",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "cen_n3_unlab": {
+      "auxiliary": true,
+      "key": "cen_n3_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "cen_n4_conn": {
+      "auxiliary": true,
+      "key": "cen_n4_conn",
+      "note": "",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "cen_n4_t1": {
+      "auxiliary": true,
+      "key": "cen_n4_t1",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "cen_n4_t2": {
+      "auxiliary": true,
+      "key": "cen_n4_t2",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "cen_n4_unlab": {
+      "auxiliary": true,
+      "key": "cen_n4_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "cen_n5_conn": {
+      "auxiliary": true,
+      "key": "cen_n5_conn",
+      "note": "",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "cen_n5_t1": {
+      "auxiliary": true,
+      "key": "cen_n5_t1",
+      "note": "",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "cen_n5_t2": {
+      "auxiliary": true,
+      "key": "cen_n5_t2",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "cen_n5_unlab": {
+      "auxiliary": true,
+      "key": "cen_n5_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "34",
+      "tex": "34",
+      "word": "thirty-four"
+    },
+    "cen_n6_conn": {
+      "auxiliary": true,
+      "key": "cen_n6_conn",
+      "note": "",
+      "ratio": null,
+      "raw": "112",
+      "tex": "112",
+      "word": "one hundred twelve"
+    },
+    "cen_n6_t1": {
+      "auxiliary": true,
+      "key": "cen_n6_t1",
+      "note": "",
+      "ratio": null,
+      "raw": "107",
+      "tex": "107",
+      "word": "one hundred seven"
+    },
+    "cen_n6_t2": {
+      "auxiliary": true,
+      "key": "cen_n6_t2",
+      "note": "",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "cen_n6_unlab": {
+      "auxiliary": true,
+      "key": "cen_n6_unlab",
+      "note": "",
+      "ratio": null,
+      "raw": "156",
+      "tex": "156",
+      "word": "one hundred fifty-six"
+    },
+    "cen_stratum1": {
+      "auxiliary": true,
+      "key": "cen_stratum1",
+      "note": "",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "cen_stratum2": {
+      "auxiliary": true,
+      "key": "cen_stratum2",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "cen_stratum3": {
+      "auxiliary": true,
+      "key": "cen_stratum3",
+      "note": "",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "cen_stratum4": {
+      "auxiliary": true,
+      "key": "cen_stratum4",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "cen_type1_total": {
+      "auxiliary": true,
+      "key": "cen_type1_total",
+      "note": "",
+      "ratio": null,
+      "raw": "133",
+      "tex": "133",
+      "word": "one hundred thirty-three"
+    },
+    "cen_type2_total": {
+      "auxiliary": true,
+      "key": "cen_type2_total",
+      "note": "",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "cen_unlabeled_total": {
+      "auxiliary": true,
+      "key": "cen_unlabeled_total",
+      "note": "",
+      "ratio": null,
+      "raw": "207",
+      "tex": "207",
+      "word": "two hundred seven"
+    },
+    "cert_claims": {
+      "auxiliary": false,
+      "key": "cert_claims",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "dense_dmax": {
+      "auxiliary": false,
+      "key": "dense_dmax",
+      "note": "input_param: upper D for greedy maximal member peel check",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "f541_cls": {
+      "auxiliary": false,
+      "key": "f541_cls",
+      "note": "",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "f541_lab": {
+      "auxiliary": true,
+      "key": "f541_lab",
+      "note": "",
+      "ratio": null,
+      "raw": "71",
+      "tex": "71",
+      "word": "seventy-one"
+    },
+    "fan_dense_d10_edges": {
+      "auxiliary": false,
+      "key": "fan_dense_d10_edges",
+      "note": "",
+      "ratio": null,
+      "raw": "55",
+      "tex": "55",
+      "word": "fifty-five"
+    },
+    "fan_dmax": {
+      "auxiliary": false,
+      "key": "fan_dmax",
+      "note": "input_param: upper D for two-phase random fan check",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "fan_trials": {
+      "auxiliary": false,
+      "key": "fan_trials",
+      "note": "input_param: seeded random trials per D in two-phase fan check",
+      "ratio": null,
+      "raw": "150",
+      "tex": "150",
+      "word": "one hundred fifty"
+    },
+    "gdelta_eq_dmax": {
+      "auxiliary": false,
+      "key": "gdelta_eq_dmax",
+      "note": "input_param: upper Delta for equitable G_Delta^* verification",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "graph3_big_class": {
+      "auxiliary": true,
+      "key": "graph3_big_class",
+      "note": "",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "graph3_edges": {
+      "auxiliary": true,
+      "key": "graph3_edges",
+      "note": "",
+      "ratio": null,
+      "raw": "30",
+      "tex": "30",
+      "word": "thirty"
+    },
+    "graph3_order": {
+      "auxiliary": false,
+      "key": "graph3_order",
+      "note": "",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "graph3_small_class": {
+      "auxiliary": true,
+      "key": "graph3_small_class",
+      "note": "",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "graph3_spread": {
+      "auxiliary": false,
+      "key": "graph3_spread",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "graph4_edges": {
+      "auxiliary": true,
+      "key": "graph4_edges",
+      "note": "",
+      "ratio": null,
+      "raw": "70",
+      "tex": "70",
+      "word": "seventy"
+    },
+    "graph4_eq_big": {
+      "auxiliary": true,
+      "key": "graph4_eq_big",
+      "note": "",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "graph4_eq_small": {
+      "auxiliary": true,
+      "key": "graph4_eq_small",
+      "note": "",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "graph4_order": {
+      "auxiliary": false,
+      "key": "graph4_order",
+      "note": "",
+      "ratio": null,
+      "raw": "35",
+      "tex": "35",
+      "word": "thirty-five"
+    },
+    "graph4_spread": {
+      "auxiliary": false,
+      "key": "graph4_spread",
+      "note": "",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "graph5_edges": {
+      "auxiliary": true,
+      "key": "graph5_edges",
+      "note": "",
+      "ratio": null,
+      "raw": "135",
+      "tex": "135",
+      "word": "one hundred thirty-five"
+    },
+    "graph5_order": {
+      "auxiliary": false,
+      "key": "graph5_order",
+      "note": "",
+      "ratio": null,
+      "raw": "54",
+      "tex": "54",
+      "word": "fifty-four"
+    },
+    "graph5_spread": {
+      "auxiliary": false,
+      "key": "graph5_spread",
+      "note": "",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "h3_edges": {
+      "auxiliary": true,
+      "key": "h3_edges",
+      "note": "",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "h3_order": {
+      "auxiliary": true,
+      "key": "h3_order",
+      "note": "",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "h44_choices": {
+      "auxiliary": false,
+      "key": "h44_choices",
+      "note": "",
+      "ratio": null,
+      "raw": "625",
+      "tex": "625",
+      "word": "six hundred twenty-five"
+    },
+    "h44_edges": {
+      "auxiliary": true,
+      "key": "h44_edges",
+      "note": "",
+      "ratio": null,
+      "raw": "56",
+      "tex": "56",
+      "word": "fifty-six"
+    },
+    "h44_good": {
+      "auxiliary": false,
+      "key": "h44_good",
+      "note": "",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "h44_order": {
+      "auxiliary": true,
+      "key": "h44_order",
+      "note": "",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "h4_class_big": {
+      "auxiliary": true,
+      "key": "h4_class_big",
+      "note": "",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "h4_class_norm": {
+      "auxiliary": true,
+      "key": "h4_class_norm",
+      "note": "",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "h4_edges": {
+      "auxiliary": true,
+      "key": "h4_edges",
+      "note": "",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "h4_order": {
+      "auxiliary": true,
+      "key": "h4_order",
+      "note": "",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "h_dmax": {
+      "auxiliary": true,
+      "key": "h_dmax",
+      "note": "input_param: upper Delta for H_Delta^* recoloring check",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "k44_c8_chif": {
+      "auxiliary": false,
+      "key": "k44_c8_chif",
+      "note": "",
+      "ratio": null,
+      "raw": "3.2",
+      "tex": "16/5",
+      "word": null
+    },
+    "kc_gamma_nmax": {
+      "auxiliary": true,
+      "key": "kc_gamma_nmax",
+      "note": "input_param: upper n for full Gamma-coverage check in Theorem 4",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "kc_nmax": {
+      "auxiliary": true,
+      "key": "kc_nmax",
+      "note": "input_param: upper n for K_{n,n}-C_{2n} column verification",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "latin_nmax": {
+      "auxiliary": true,
+      "key": "latin_nmax",
+      "note": "input_param: upper n for idempotent Latin square check",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "lean_claims": {
+      "auxiliary": false,
+      "key": "lean_claims",
+      "note": "",
+      "ratio": null,
+      "raw": "29",
+      "tex": "29",
+      "word": "twenty-nine"
+    },
+    "lean_modules": {
+      "auxiliary": true,
+      "key": "lean_modules",
+      "note": "",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "lean_queries": {
+      "auxiliary": false,
+      "key": "lean_queries",
+      "note": "",
+      "ratio": null,
+      "raw": "427",
+      "tex": "427",
+      "word": "four hundred twenty-seven"
+    },
+    "main_claims": {
+      "auxiliary": false,
+      "key": "main_claims",
+      "note": "",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "main_lean": {
+      "auxiliary": false,
+      "key": "main_lean",
+      "note": "",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "mobius_exc_count": {
+      "auxiliary": false,
+      "key": "mobius_exc_count",
+      "note": "",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "mobius_exc_k_list": {
+      "auxiliary": false,
+      "key": "mobius_exc_k_list",
+      "note": "",
+      "ratio": null,
+      "raw": "5",
+      "tex": "2, 3, 5, 6, 9",
+      "word": "five"
+    },
+    "mobius_formula_limit": {
+      "auxiliary": true,
+      "key": "mobius_formula_limit",
+      "note": "input_param: upper bound for Moebius semigroup formula check",
+      "ratio": null,
+      "raw": "400",
+      "tex": "400",
+      "word": "four hundred"
+    },
+    "mobius_gap_list": {
+      "auxiliary": false,
+      "key": "mobius_gap_list",
+      "note": "",
+      "ratio": null,
+      "raw": "3",
+      "tex": "1, 2, 5",
+      "word": "three"
+    },
+    "mobius_k5_chif": {
+      "auxiliary": false,
+      "key": "mobius_k5_chif",
+      "note": "",
+      "ratio": null,
+      "raw": "4.166666666666667",
+      "tex": "25/6",
+      "word": null
+    },
+    "mobius_k6_chif": {
+      "auxiliary": false,
+      "key": "mobius_k6_chif",
+      "note": "",
+      "ratio": null,
+      "raw": "4.285714285714286",
+      "tex": "30/7",
+      "word": null
+    },
+    "mobius_k9_chif": {
+      "auxiliary": false,
+      "key": "mobius_k9_chif",
+      "note": "",
+      "ratio": null,
+      "raw": "4.090909090909091",
+      "tex": "45/11",
+      "word": null
+    },
+    "mobius_tab_kmax": {
+      "auxiliary": false,
+      "key": "mobius_tab_kmax",
+      "note": "input_param: upper k in Table 1 Moebius summary",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "om_dmax": {
+      "auxiliary": true,
+      "key": "om_dmax",
+      "note": "input_param: upper Delta for omission covering check",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "prism_seed_nmax": {
+      "auxiliary": true,
+      "key": "prism_seed_nmax",
+      "note": "input_param: upper n for prism seed matching check",
+      "ratio": null,
+      "raw": "60",
+      "tex": "60",
+      "word": "sixty"
+    },
+    "ref_abstract": {
+      "auxiliary": false,
+      "key": "ref_abstract",
+      "note": "",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "ref_carried": {
+      "auxiliary": false,
+      "key": "ref_carried",
+      "note": "",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "ref_papers": {
+      "auxiliary": false,
+      "key": "ref_papers",
+      "note": "",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "ref_read": {
+      "auxiliary": false,
+      "key": "ref_read",
+      "note": "",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "ref_record": {
+      "auxiliary": false,
+      "key": "ref_record",
+      "note": "",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "ref_repos": {
+      "auxiliary": false,
+      "key": "ref_repos",
+      "note": "",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "ref_review": {
+      "auxiliary": false,
+      "key": "ref_review",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "ref_unread": {
+      "auxiliary": false,
+      "key": "ref_unread",
+      "note": "",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "reg7_chif_c3c4": {
+      "auxiliary": false,
+      "key": "reg7_chif_c3c4",
+      "note": "",
+      "ratio": null,
+      "raw": "4.0",
+      "tex": "4",
+      "word": null
+    },
+    "reg7_chif_c7": {
+      "auxiliary": false,
+      "key": "reg7_chif_c7",
+      "note": "",
+      "ratio": null,
+      "raw": "3.5",
+      "tex": "7/2",
+      "word": null
+    },
+    "reg7_chif_co_c3c4": {
+      "auxiliary": false,
+      "key": "reg7_chif_co_c3c4",
+      "note": "",
+      "ratio": null,
+      "raw": "5.0",
+      "tex": "5",
+      "word": null
+    },
+    "reg7_chif_co_c7": {
+      "auxiliary": false,
+      "key": "reg7_chif_co_c7",
+      "note": "",
+      "ratio": null,
+      "raw": "5.25",
+      "tex": "21/4",
+      "word": null
+    },
+    "reg7_chif_empty": {
+      "auxiliary": false,
+      "key": "reg7_chif_empty",
+      "note": "",
+      "ratio": null,
+      "raw": "1.0",
+      "tex": "1",
+      "word": null
+    },
+    "reg7_chif_k7": {
+      "auxiliary": false,
+      "key": "reg7_chif_k7",
+      "note": "",
+      "ratio": null,
+      "raw": "7.0",
+      "tex": "7",
+      "word": null
+    },
+    "reg7_conf": {
+      "auxiliary": true,
+      "key": "reg7_conf",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "reg7_count": {
+      "auxiliary": false,
+      "key": "reg7_count",
+      "note": "",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "reg7_nonconf": {
+      "auxiliary": true,
+      "key": "reg7_nonconf",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "reg7_type2": {
+      "auxiliary": true,
+      "key": "reg7_type2",
+      "note": "",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    }
+  }
+}
