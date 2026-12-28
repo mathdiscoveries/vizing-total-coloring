@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Page-1 hero banner, drawn at 1:1 print scale (6.42 in x 1.72 in, 300 DPI).
+"""Page-1 hero banner, drawn at 1:1 print scale (6.42 in x 1.53 in, 300 DPI).
 
 Four panels: the fractional total chromatic number of the Moebius ladders
 (exact fractions from the closed form of the paper), the dense bipartite

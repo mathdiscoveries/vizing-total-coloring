@@ -1,4 +1,4 @@
-"""Exact census of small total colorings (claims thm:census and prop:smallcensus).
+"""Exact census of small total colorings (claim prop:census).
 
 Pure integer and Fraction arithmetic, standard library only, no floating point.
 Run:  python3 checks/census.py          prints one line per fact, then PASS.
@@ -13,7 +13,7 @@ What it does
      solutions by direct summation (the certificate, not the solver, is trusted).
   4. Lists all 5 connected cubic graphs on 8 vertices (from all labeled cubic
      graphs on 8 vertices, up to isomorphism), decides their types, and computes
-     chi_f''(M_8); decides the types of six further cubic graphs.
+     chi_f''(M_8); decides the types of four further cubic graphs.
 """
 from __future__ import annotations
 

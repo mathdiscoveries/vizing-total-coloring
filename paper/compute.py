@@ -1252,7 +1252,7 @@ def check_h44():
 # ------------------------------------------------------------------- block 10
 def check_regular_seven():
     """The six regular graphs on 7 vertices (r = 0, 2, 4, 6): chi'' by exact
-    search and chi_f'' by the exact LP of checks/py."""
+    search and chi_f'' by the exact LP frac_chromatic in compute.py."""
     allp = [(i, j) for i in range(7) for j in range(i + 1, 7)]
     c7 = [(i, (i + 1) % 7) for i in range(7)]
     c34 = [(0, 1), (1, 2), (0, 2), (3, 4), (4, 5), (5, 6), (3, 6)]

@@ -596,7 +596,7 @@ def coloring_to_primal_terms(num_vertices, num_edges, coloring, num_colors):
 
 
 def build_calibration_suite():
-    """Construct the nine Stage S0 calibration benchmarks."""
+    """Construct the nine calibration benchmarks."""
     petersen_edges = canonicalize_edges(
         10,
         [
@@ -732,7 +732,7 @@ def run_calibration(
     plant_weak_lp=False,
     plant_type1_k4=False,
 ):
-    """Run all Stage S0 calibration checks and return deterministic receipt."""
+    """Run all calibration checks and return deterministic receipt."""
     suite = build_calibration_suite()
     records = []
     simplex_names = {
@@ -853,7 +853,7 @@ def serialize_receipt(payload):
 def build_parser():
     """Build CLI parser with 1-letter short flags for every option."""
     parser = argparse.ArgumentParser(
-        description='Stage S0 calibration verifier for vizing-total-coloring.'
+        description='Check the nine calibration graphs for total coloring.'
     )
     parser.add_argument(
         '-w',

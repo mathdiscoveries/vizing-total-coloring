@@ -1,6 +1,6 @@
 """Exact checks of the total-coloring theorems and the small-graph census.
 
-Certifies all three Stage S1 prongs in pure exact integer and Fraction
+Certifies all three statements in pure exact integer and Fraction
 arithmetic (zero float, zero complex, zero ast.Div, <= 79 cols):
 
 - Prong 1 (Theorems 1.1-1.3):
@@ -31,9 +31,9 @@ arithmetic (zero float, zero complex, zero ast.Div, <= 79 cols):
   * Theorem 2.2: Exact f-degeneracy equivalence and maximum-degree core
     bipartiteness obstruction chi(G[V_Delta]) <= 2 for Chen-Shan's
     IndependentSeedPeelCertificate (TotalColoring/IndependentSeed.lean).
-  * Theorem 2.3: Explicit isomorphism between Noel's 20-vertex LTCC
+  * Theorem 2.3: Block-family construction matching Noel's 20-vertex LTCC
     counterexample N_20 (arXiv:2609.38417) and Dantas et al.'s graph R
-    (DAM 2016 / arXiv:2609.05259), Monochromatic (Delta-1)-Side Forcing
+    (DAM 2016 / Figure 1 of arXiv:2609.05259, compared via drawings), Monochromatic (Delta-1)-Side Forcing
     on K_{Delta-1, Delta}, and closed-form all-degree regular Type-1
     family G_Delta^* (Delta = 3..6) simultaneously proving
     chi_e''(G_Delta^*) >= Delta + 2 and chi_l''(G_Delta^*) >= Delta + 2.
@@ -2438,7 +2438,7 @@ def run_verification(
     plant_equitable=False,
     plant_census_gap=False,
 ):
-    """Execute full Stage S1.1 verification and return receipt dict."""
+    """Execute the full verification and return receipt dict."""
     if plant_mod4 or plant_missing_spacer:
         verify_prong1_mobius_frobenius(
             plant_mod4=plant_mod4,
@@ -2503,7 +2503,7 @@ def run_verification(
 def build_parser():
     """Build CLI parser with 1-letter short aliases for all 16 options."""
     parser = argparse.ArgumentParser(
-        description='Stage S1.1 theorem and census verifier for Pod 30.'
+        description='Verify the total-coloring theorems and the small-graph census.'
     )
     parser.add_argument(
         '-w',

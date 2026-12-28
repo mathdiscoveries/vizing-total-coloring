@@ -2549,7 +2549,8 @@
         "unclosed_comment": false,
         "unclosed_string": false
       }
-    }
+    },
+    "snapshot_json": "trust-snapshot.json"
   },
   "core_definitions": [
     {
@@ -3235,6 +3236,456 @@
       "role": "core",
       "prose_ref": "Small-order census (Section 3)",
       "note": "Adjacency predicate on Fin 12 defining the Tietze graph T_12."
+    },
+    {
+      "name": "VizingTotal.BridgedCubic10_loopless",
+      "role": "core",
+      "prose_ref": "Bridged cubic graph",
+      "note": "The adjacency table on ten labels excludes every diagonal entry."
+    },
+    {
+      "name": "VizingTotal.C3uC4_loopless",
+      "role": "core",
+      "prose_ref": "Regular graphs on seven vertices",
+      "note": "The triangle requires distinct vertices and each square edge has different endpoints."
+    },
+    {
+      "name": "VizingTotal.C4SplitFactor_loopless",
+      "role": "core",
+      "prose_ref": "Split two-factor",
+      "note": "Only pairs from opposite parts can be adjacent."
+    },
+    {
+      "name": "VizingTotal.C4SplitFactor_symm",
+      "role": "core",
+      "prose_ref": "Split two-factor",
+      "note": "Either order of the endpoints tests the same pair of left and right labels."
+    },
+    {
+      "name": "VizingTotal.CompC3uC4_loopless",
+      "role": "core",
+      "prose_ref": "Regular graphs on seven vertices",
+      "note": "The complement joins the two components across the partition and joins opposite vertices of the square, always with distinct endpoints."
+    },
+    {
+      "name": "VizingTotal.CompleteBipartite_loopless",
+      "role": "core",
+      "prose_ref": "Balanced complete bipartite graphs",
+      "note": "A vertex cannot belong to both summands."
+    },
+    {
+      "name": "VizingTotal.CrownGraph_loopless",
+      "role": "core",
+      "prose_ref": "Crown graphs",
+      "note": "Same-part adjacency is false, excluding a loop."
+    },
+    {
+      "name": "VizingTotal.CrownGraph_symm",
+      "role": "core",
+      "prose_ref": "Crown graphs",
+      "note": "The two orientations of a cross pair require the same inequality of indices."
+    },
+    {
+      "name": "VizingTotal.GDeltaStar_loopless",
+      "role": "core",
+      "prose_ref": "Separating family G",
+      "note": "Private pairs are nonadjacent and a terminal cannot equal its reversal since its labels differ."
+    },
+    {
+      "name": "VizingTotal.HDeltaStar_loopless",
+      "role": "core",
+      "prose_ref": "Separating family H",
+      "note": "Private vertices have no private neighbors and adjacent terminals belong to different blocks."
+    },
+    {
+      "name": "VizingTotal.HDeltaStar_symm",
+      "role": "core",
+      "prose_ref": "Separating family H",
+      "note": "Mixed edges stay in a block and terminal edges match equal indices across the two blocks in either direction."
+    },
+    {
+      "name": "VizingTotal.HFourGraph_loopless",
+      "role": "core",
+      "prose_ref": "Four-block construction",
+      "note": "A terminal loop would fix a block under cyclic increment modulo four."
+    },
+    {
+      "name": "VizingTotal.HFourGraph_symm",
+      "role": "core",
+      "prose_ref": "Four-block construction",
+      "note": "Reversing a cross edge interchanges the two cyclic block tests."
+    },
+    {
+      "name": "VizingTotal.KBi_loopless",
+      "role": "core",
+      "prose_ref": "Complete bipartite blocks",
+      "note": "Each edge has one endpoint in each summand even when the part sizes differ."
+    },
+    {
+      "name": "VizingTotal.PetersenGraph_loopless",
+      "role": "core",
+      "prose_ref": "Petersen graph",
+      "note": "The adjacency predicate on the ten vertices excludes a vertex paired with itself."
+    },
+    {
+      "name": "VizingTotal.TietzeGraph_loopless",
+      "role": "core",
+      "prose_ref": "Tietze graph",
+      "note": "The twelve-vertex adjacency relation is irreflexive."
+    },
+    {
+      "name": "VizingTotal.allRungStates",
+      "role": "core",
+      "prose_ref": "Rung transitions",
+      "note": "The list contains the eight states from 00 through 22 with 11 omitted."
+    },
+    {
+      "name": "VizingTotal.auxCexGraph_loopless",
+      "role": "core",
+      "prose_ref": "Kempe exchanges",
+      "note": "The explicit adjacency list on five vertices contains no loop."
+    },
+    {
+      "name": "VizingTotal.bitGraph_loopless",
+      "role": "core",
+      "prose_ref": "Graph census",
+      "note": "Equal indices give a false adjacency bit for every mask."
+    },
+    {
+      "name": "VizingTotal.gDeltaVertEquiv",
+      "role": "core",
+      "prose_ref": "Separating family G",
+      "note": "Encodes private vertices as block-position pairs and terminals as ordered pairs of unequal labels."
+    },
+    {
+      "name": "VizingTotal.gDeltaVertEquiv_left",
+      "role": "core",
+      "prose_ref": "Separating family G",
+      "note": "Decoding a vertex code recovers the original vertex."
+    },
+    {
+      "name": "VizingTotal.gDeltaVertEquiv_right",
+      "role": "core",
+      "prose_ref": "Separating family G",
+      "note": "Encoding a decoded pair recovers the original element of the sum."
+    },
+    {
+      "name": "VizingTotal.hDeltaVertFromSum",
+      "role": "core",
+      "prose_ref": "Separating family H",
+      "note": "The left and right summands supply the private and terminal constructors, respectively."
+    },
+    {
+      "name": "VizingTotal.hDeltaVertToSum",
+      "role": "core",
+      "prose_ref": "Separating family H",
+      "note": "Records a vertex by its kind, block and position."
+    },
+    {
+      "name": "VizingTotal.hDeltaVert_left",
+      "role": "core",
+      "prose_ref": "Separating family H",
+      "note": "Decoding then encoding restores the original tagged pair."
+    },
+    {
+      "name": "VizingTotal.hDeltaVert_right",
+      "role": "core",
+      "prose_ref": "Separating family H",
+      "note": "Encoding then decoding restores the original two-block vertex."
+    },
+    {
+      "name": "VizingTotal.hFourVertFromSum",
+      "role": "core",
+      "prose_ref": "Four-block construction",
+      "note": "Takes a block with one of three private positions or one of four terminal indices to a vertex."
+    },
+    {
+      "name": "VizingTotal.hFourVertToSum",
+      "role": "core",
+      "prose_ref": "Four-block construction",
+      "note": "Sends a private vertex to the left product and a terminal to the right product."
+    },
+    {
+      "name": "VizingTotal.hFourVert_left",
+      "role": "core",
+      "prose_ref": "Four-block construction",
+      "note": "Encoding after decoding fixes both summands of the four-block index set."
+    },
+    {
+      "name": "VizingTotal.hFourVert_right",
+      "role": "core",
+      "prose_ref": "Four-block construction",
+      "note": "Decoding after encoding fixes each private vertex and each terminal."
+    },
+    {
+      "name": "VizingTotal.instDecidablePredIsTotalClique",
+      "role": "core",
+      "prose_ref": "Total cliques",
+      "note": "Decides the clique condition on a finite set of total elements."
+    },
+    {
+      "name": "VizingTotal.instDecidablePredIsTotalIndep",
+      "role": "core",
+      "prose_ref": "Total matchings",
+      "note": "Decides independence of a finite set of vertices and edges in the total graph."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelAuxCexGraph",
+      "role": "core",
+      "prose_ref": "Kempe exchanges",
+      "note": "Tests adjacency in the five-vertex example."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelBitGraph",
+      "role": "core",
+      "prose_ref": "Graph census",
+      "note": "Tests whether the bit for a pair is true."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelBridgedCubic10",
+      "role": "core",
+      "prose_ref": "Bridged cubic graph",
+      "note": "Decides adjacency from the bridged graph's edge table."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelC3uC4",
+      "role": "core",
+      "prose_ref": "Regular graphs on seven vertices",
+      "note": "Tests for an edge of the triangle or of the disjoint square."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelCompC3uC4",
+      "role": "core",
+      "prose_ref": "Regular graphs on seven vertices",
+      "note": "Decides the cross pairs and the two diagonals of the square in the complement."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelCompC7",
+      "role": "core",
+      "prose_ref": "Regular graphs on seven vertices",
+      "note": "Checks distinctness and nonadjacency on the seven-cycle."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelCompleteBipartite",
+      "role": "core",
+      "prose_ref": "Balanced complete bipartite graphs",
+      "note": "Decides whether the endpoints are in opposite parts."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelCrownGraph",
+      "role": "core",
+      "prose_ref": "Crown graphs",
+      "note": "Tests a cross pair for unequal labels after deleting the diagonal matching."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelDeleteEdges",
+      "role": "core",
+      "prose_ref": "Edge deletion",
+      "note": "Checks original adjacency and exclusion from the specified finite edge set."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelGDeltaStar",
+      "role": "core",
+      "prose_ref": "Separating family G",
+      "note": "Decides internal adjacency and the matching between reversed terminals by vertex cases."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelHDeltaStar",
+      "role": "core",
+      "prose_ref": "Separating family H",
+      "note": "Compares block labels and, for two terminals, position labels in the two-block graph."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelHFourGraph",
+      "role": "core",
+      "prose_ref": "Four-block construction",
+      "note": "Tests internal edges and the two orientations of the cyclic terminal links."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelKBi",
+      "role": "core",
+      "prose_ref": "Complete bipartite blocks",
+      "note": "Distinguishes the two vertex summands to decide adjacency for arbitrary part sizes."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelKnnMinus",
+      "role": "core",
+      "prose_ref": "Deleted factors",
+      "note": "Combines the complete bipartite adjacency test with nonadjacency in the removed graph."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelMobiusLadder",
+      "role": "core",
+      "prose_ref": "Mobius ladders",
+      "note": "Tests distinct labels for a rim step in either direction or a half-turn."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelOddCycle",
+      "role": "core",
+      "prose_ref": "Odd cycles",
+      "note": "Checks distinctness and either cyclic successor equality."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelPetersenGraph",
+      "role": "core",
+      "prose_ref": "Petersen graph",
+      "note": "Decides the Petersen adjacency predicate on its finite label set."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelPrismGraph",
+      "role": "core",
+      "prose_ref": "Prisms",
+      "note": "Tests cyclic steps on the rails and matched positions between rails."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelPrismL10",
+      "role": "core",
+      "prose_ref": "Pentagonal prism",
+      "note": "Decides the two pentagons and their five connecting edges on ten labels."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelTietzeGraph",
+      "role": "core",
+      "prose_ref": "Tietze graph",
+      "note": "Decides adjacency on the twelve labels of the Tietze graph."
+    },
+    {
+      "name": "VizingTotal.instDecidableRelTotalGraph",
+      "role": "core",
+      "prose_ref": "Total graph",
+      "note": "Decides adjacency among total elements using the original finite graph."
+    },
+    {
+      "name": "VizingTotal.instFintypeGDeltaVert",
+      "role": "core",
+      "prose_ref": "Separating family G",
+      "note": "Transports the finite enumeration of private pairs and off-diagonal terminal pairs to vertices."
+    },
+    {
+      "name": "VizingTotal.instFintypeHDeltaVert",
+      "role": "core",
+      "prose_ref": "Separating family H",
+      "note": "Enumerates the two blocks by separate products for private and terminal positions."
+    },
+    {
+      "name": "VizingTotal.instFintypeHFourVert",
+      "role": "core",
+      "prose_ref": "Four-block construction",
+      "note": "Enumerates the four blocks with three private vertices and four terminals apiece."
+    },
+    {
+      "name": "VizingTotal.instFintypeLabeledGraph",
+      "role": "core",
+      "prose_ref": "Graph census",
+      "note": "Transfers finiteness from Boolean tables indexed by increasing pairs."
+    },
+    {
+      "name": "VizingTotal.instFintypeUnlabeledGraph",
+      "role": "core",
+      "prose_ref": "Graph census",
+      "note": "Takes the finite quotient of labeled graphs by graph isomorphism."
+    },
+    {
+      "name": "VizingTotal.labeledGraphEquivPairs",
+      "role": "core",
+      "prose_ref": "Graph census",
+      "note": "Identifies wrapped labeled graphs with Boolean tables on pairs of increasing labels."
+    },
+    {
+      "name": "VizingTotal.simpleGraphEquivPairs",
+      "role": "core",
+      "prose_ref": "Graph census",
+      "note": "Reads graph adjacency on each increasing pair and reconstructs a simple graph from the table."
+    },
+    {
+      "name": "VizingTotal.simpleGraphEquivPairs_left",
+      "role": "core",
+      "prose_ref": "Graph census",
+      "note": "Reconstruction from a graph's adjacency table recovers that graph."
+    },
+    {
+      "name": "VizingTotal.simpleGraphEquivPairs_right",
+      "role": "core",
+      "prose_ref": "Graph census",
+      "note": "Reading the graph built from a Boolean table recovers every entry."
+    },
+    {
+      "name": "VizingTotal.simpleGraphEquivPairs_loopless",
+      "role": "core",
+      "prose_ref": "Graph census",
+      "note": "Neither strict order holds on a diagonal pair, so reconstruction excludes loops."
+    },
+    {
+      "name": "VizingTotal.simpleGraphOfPairs",
+      "role": "core",
+      "prose_ref": "Graph census",
+      "note": "Orders unequal endpoints to look up the Boolean for their unordered pair."
+    },
+    {
+      "name": "VizingTotal.totalAdj_loopless",
+      "role": "core",
+      "prose_ref": "Total graph",
+      "note": "The relation on vertices and edges excludes self-adjacency of either kind of element."
+    },
+    {
+      "name": "VizingTotal.totalAdj_symm",
+      "role": "core",
+      "prose_ref": "Total graph",
+      "note": "The relation on total elements is invariant under swapping its arguments."
+    },
+    {
+      "name": "VizingTotal.cexE01_mem",
+      "role": "core",
+      "prose_ref": "Theorem on Kempe distance two",
+      "note": "The unordered pair {0, 1} is an edge of the five-vertex auxiliary graph."
+    },
+    {
+      "name": "VizingTotal.cexE02_mem",
+      "role": "core",
+      "prose_ref": "Theorem on Kempe distance two",
+      "note": "The auxiliary graph contains the edge joining 0 to 2."
+    },
+    {
+      "name": "VizingTotal.cexE13_mem",
+      "role": "core",
+      "prose_ref": "Theorem on Kempe distance two",
+      "note": "The pair {1, 3} belongs to the edge set of the auxiliary graph."
+    },
+    {
+      "name": "VizingTotal.cexE14_mem",
+      "role": "core",
+      "prose_ref": "Theorem on Kempe distance two",
+      "note": "Vertices 1 and 4 are adjacent in the auxiliary graph."
+    },
+    {
+      "name": "VizingTotal.cexE23_mem",
+      "role": "core",
+      "prose_ref": "Theorem on Kempe distance two",
+      "note": "The auxiliary graph has an edge between 2 and 3."
+    },
+    {
+      "name": "VizingTotal.cexE34_mem",
+      "role": "core",
+      "prose_ref": "Theorem on Kempe distance two",
+      "note": "The unordered pair {3, 4} is an edge of the auxiliary graph."
+    },
+    {
+      "name": "VizingTotal.unlabeledConnCubic8_sound",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "For two isomorphic graphs on eight vertices, one is connected and 3-regular if and only if the other is."
+    },
+    {
+      "name": "VizingTotal.unlabeledIsType1_sound",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "The Type 1 property is independent of the labeled representative of an isomorphism class."
+    },
+    {
+      "name": "VizingTotal.unlabeledIsType2_sound",
+      "role": "core",
+      "prose_ref": "Small-order census (Section 3)",
+      "note": "Isomorphic labeled graphs agree on whether they are of Type 2."
     }
   ],
   "sanity_witnesses": [
@@ -3250,12 +3701,12 @@
     },
     {
       "decl": "VizingTotal.sanity_card_gDeltaVert_three",
-      "expected_equality": "Fintype.card (GDeltaVert 3) = 20",
+      "expected_equality": "Fintype.card (VizingTotal.GDeltaVert 3) = 20",
       "description": "G*_3 has 20 vertices."
     },
     {
       "decl": "VizingTotal.sanity_alphaTotal_mobius_four",
-      "expected_equality": "alphaTotal (MobiusLadder 4) = 5",
+      "expected_equality": "VizingTotal.alphaTotal (VizingTotal.MobiusLadder 4) = 5",
       "description": "The largest total matching of M_8 has 5 elements."
     }
   ],
@@ -3265,7 +3716,7 @@
       "decl": "VizingTotal.paper_mobius",
       "applicability": "instantiable",
       "assumptions_plain": "k is a natural number with 2 <= k; MobiusLadder k is the graph on Fin (2k) of Section 2, and mobiusChiF k is the function m(k) of the statement.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_mobius_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3275,7 +3726,7 @@
       "decl": "VizingTotal.paper_prism",
       "applicability": "instantiable",
       "assumptions_plain": "n is a natural number with 3 <= n; PrismGraph n is C_n x K_2 on Fin (2n).",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_prism_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3285,7 +3736,7 @@
       "decl": "VizingTotal.paper_twofactor",
       "applicability": "instantiable",
       "assumptions_plain": "n >= 3; F is a bipartite 2-factor of K_{n,n} without a 4-cycle; G = knnMinus n F.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_twofactor_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3295,7 +3746,7 @@
       "decl": "VizingTotal.paper_c2n",
       "applicability": "instantiable",
       "assumptions_plain": "n >= 4; C is a connected bipartite 2-factor (Hamiltonian cycle) of K_{n,n}.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_c2n_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3313,7 +3764,7 @@
       "decl": "VizingTotal.paper_peel",
       "applicability": "instantiable",
       "assumptions_plain": "G is a simple graph on a finite vertex type with decidable adjacency. Part (i): A is a finset of pairwise non-adjacent vertices and q is any natural number. Part (ii) assumes a certificate for a finset A at Delta(G) + 1. Part (iii): m is any natural number and cyc maps Fin (2m + 1) to vertices of maximum degree, each adjacent to the next modulo 2m + 1; the conclusion ranges over every finset A.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_peel_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3323,7 +3774,7 @@
       "decl": "VizingTotal.paper_fanpeel_full",
       "applicability": "instantiable",
       "assumptions_plain": "Finite simple graph H with decidable adjacency, D >= 3; first part quantifies over Delta(H) <= D, v_0 of degree <= D-1, non-incident edge xy, maximal avoiding matching M', and every proper D-coloring c' of H - M_c; second part quantifies over (H, J) in A_D with |M| = 1.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_fanpeel_full_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3341,7 +3792,7 @@
       "decl": "VizingTotal.paper_gDeltaStar",
       "applicability": "instantiable",
       "assumptions_plain": "Delta is a natural number with 3 <= Delta; phi is any total coloring with values in Fin (Delta + 1) that is proper.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_gDeltaStar_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3351,7 +3802,7 @@
       "decl": "VizingTotal.paper_gDeltaStar_equitable",
       "applicability": "instantiable",
       "assumptions_plain": "Delta is a natural number with 3 <= Delta; even-Delta clause universally quantifies over q with Delta = 2q.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_gDeltaStar_equitable_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3361,7 +3812,7 @@
       "decl": "VizingTotal.paper_hDeltaStar",
       "applicability": "instantiable",
       "assumptions_plain": "Delta is a natural number with 3 <= Delta; class-size clause quantifies over any proper (Delta + 1)-total coloring of H*_Delta; Delta = 4 list clause quantifies over any 5-list assignment constant on B_0 and on B_1.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_hDeltaStar_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3371,7 +3822,7 @@
       "decl": "VizingTotal.paper_clique",
       "applicability": "instantiable",
       "assumptions_plain": "G is a simple graph on a finite, nonempty vertex type; P is any fractional total coloring of G.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_clique_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3381,7 +3832,7 @@
       "decl": "VizingTotal.paper_deficiency_dual",
       "applicability": "instantiable",
       "assumptions_plain": "G is a simple graph on a finite, nonempty vertex type; P is any fractional total coloring; in the second part r is a natural number and G is r-regular.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_deficiency_dual_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3391,7 +3842,7 @@
       "decl": "VizingTotal.paper_conformable",
       "applicability": "instantiable",
       "assumptions_plain": "G is a simple graph on a finite vertex type that has a proper (Delta + 1)-total coloring.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_conformable_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3449,7 +3900,7 @@
       "decl": "VizingTotal.paper_peel_regular",
       "applicability": "instantiable",
       "assumptions_plain": "G is a simple graph on a finite, nonempty vertex type that is r-regular. The second equivalence additionally assumes G is connected and ranges over every proper 2-coloring col and every finset A.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_peel_regular_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3467,7 +3918,7 @@
       "decl": "VizingTotal.paper_aux_counts",
       "applicability": "instantiable",
       "assumptions_plain": "H is a simple graph on a finite vertex type; (H, J) is a member of the auxiliary class with parameter D and center v_0. In the rainbow clause |M| = 0, k is any natural number, and c is any proper k-edge coloring.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_aux_counts_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3477,7 +3928,7 @@
       "decl": "VizingTotal.paper_aux_monotone",
       "applicability": "instantiable",
       "assumptions_plain": "H_1 <= H_2 are simple graphs on one finite vertex type; (H_1, J_1) is a member with parameter D and center v_0; the maximum degree of H_2 is at most D; every H_2-neighbor of v_0 is an H_1-neighbor; k is any natural number. The coloring implication assumes that H_2 has a proper k-edge coloring rainbow on the lifted J.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_aux_monotone_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3487,7 +3938,7 @@
       "decl": "VizingTotal.vizing_fan_lemma",
       "applicability": "instantiable",
       "assumptions_plain": "Finite simple graph G with decidable adjacency, proper partial k-edge coloring phi, uncolored edge vw with missing color at v and at {w} union {y : vy in F}.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.vizing_fan_lemma_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3497,7 +3948,7 @@
       "decl": "VizingTotal.paper_forestpeel",
       "applicability": "instantiable",
       "assumptions_plain": "Finite simple graph H with decidable adjacency, (H, J) in A_D with center v_0 and M = {x_1 y_1, e_2} distinct, and maximal matching M_1' avoiding {v_0, x_1, y_1} and excluding e_2.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.paper_forestpeel_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3507,7 +3958,7 @@
       "decl": "VizingTotal.k_pred_succ_monochromatic_forcing",
       "applicability": "instantiable",
       "assumptions_plain": "Delta is a natural number with 2 <= Delta; C is a finite type with Delta + 1 elements; psi is a proper total coloring of KBi (Delta - 1) Delta with values in C.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "VizingTotal.k_pred_succ_monochromatic_forcing_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -3534,10 +3985,10 @@
       "decl": "VizingTotal.GDeltaVert",
       "trap": "nat_sub",
       "operand_key": "- 1",
-      "guarded_obligation": "1 <= Delta",
+      "guarded_obligation": "The private index has size max(Delta - 1, 0).",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "The private vertices of a block are indexed by Fin (Delta - 1). Every theorem about G*_Delta assumes 3 <= Delta, so Delta - 1 is the ordinary difference and each block has Delta - 1 private vertices, as in Section 1."
+      "disposition": "The priv constructor takes an index in Fin (Delta - 1). Natural subtraction gives an empty index type at Delta = 0 or 1. GDeltaVert has no lower bound on Delta. The hypothesis 3 <= Delta belongs to paper_gDeltaStar."
     },
     {
       "decl": "VizingTotal.IndependentSeedPeelCertificate",
@@ -3546,7 +3997,7 @@
       "guarded_obligation": "none: truncation intended",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "The bound q - d_G(u_i) is subtraction truncated at 0, exactly as the definition in Section 2 and Theorem on peel certificates state it: when d_G(u_i) >= q no vertex can be peeled at u_i."
+      "disposition": "The number of later neighbors of order[i] must be strictly less than q - G.degree (order.get i). Natural subtraction gives zero when the degree is at least q, so such a vertex cannot occupy that position."
     },
     {
       "decl": "VizingTotal.IsConformable",
@@ -3561,10 +4012,10 @@
       "decl": "VizingTotal.MobiusLadder",
       "trap": "nat_mod",
       "operand_key": "% (2 * k)",
-      "guarded_obligation": "0 < 2k",
+      "guarded_obligation": "For x in Fin (2 * k), x.val < 2 * k.",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Indices are taken modulo 2k on Fin (2k). For k = 0 the vertex type is empty; every theorem assumes 2 <= k, so the modulus is positive."
+      "disposition": "MobiusLadder takes any natural k. The successor and opposite-vertex tests reduce indices modulo 2 * k. At k = 0 the vertex type Fin (2 * k) is empty. The bound 2 <= k is a hypothesis of paper_mobius."
     },
     {
       "decl": "VizingTotal.OddCycle",
@@ -3612,33 +4063,6 @@
       "disposition": "The graph is K_{Delta-1,Delta} with the hypothesis 2 <= Delta, so Delta - 1 is the ordinary difference."
     },
     {
-      "decl": "VizingTotal.mobiusChiF",
-      "trap": "nat_div",
-      "operand_key": "/ 6",
-      "guarded_obligation": "none: rational literal",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "25 / 6 is a literal of type Q (mobiusChiF has values in Q); this is exact rational division, not natural-number division."
-    },
-    {
-      "decl": "VizingTotal.mobiusChiF",
-      "trap": "nat_div",
-      "operand_key": "/ 7",
-      "guarded_obligation": "none: rational literal",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "30 / 7 is a literal of type Q; exact rational division."
-    },
-    {
-      "decl": "VizingTotal.mobiusChiF",
-      "trap": "nat_div",
-      "operand_key": "/ 11",
-      "guarded_obligation": "none: rational literal",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "45 / 11 is a literal of type Q; exact rational division."
-    },
-    {
       "decl": "VizingTotal.paper_bipartite",
       "trap": "nat_sub",
       "operand_key": "- k",
@@ -3646,33 +4070,6 @@
       "category": "intended_convention",
       "guard_decl": "",
       "disposition": "The degree n - k is formed under the hypothesis k <= n of the same statement, so it is the ordinary difference."
-    },
-    {
-      "decl": "VizingTotal.paper_bipartite",
-      "trap": "nat_div",
-      "operand_key": "/ ((n + k : ℕ) : ℚ)",
-      "guarded_obligation": "n + k != 0",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "The division is in Q, after casting; it is used only under the hypothesis 1 <= n, so the divisor n + k is positive."
-    },
-    {
-      "decl": "VizingTotal.paper_deficiency_dual",
-      "trap": "nat_div",
-      "operand_key": "/ (Fintype.card V : ℚ)",
-      "guarded_obligation": "|V| != 0",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "The division is in Q; the statement assumes the vertex type is nonempty, so |V| >= 1."
-    },
-    {
-      "decl": "VizingTotal.paper_deficiency_dual",
-      "trap": "nat_sub",
-      "operand_key": "- (deficiency G : ℚ)",
-      "guarded_obligation": "none: rational subtraction",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "The subtraction Delta(G) + 1 - def(G)/n is taken in Q after casting, so nothing is truncated."
     },
     {
       "decl": "VizingTotal.paper_gDeltaStar",
@@ -3718,33 +4115,6 @@
       "category": "intended_convention",
       "guard_decl": "",
       "disposition": "The closed walk is indexed by Fin (2m + 1) and the successor of i is (i + 1) mod (2m + 1); the modulus is positive."
-    },
-    {
-      "decl": "VizingTotal.paper_small_regular",
-      "trap": "nat_div",
-      "operand_key": "/ 6",
-      "guarded_obligation": "none: rational literal",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "25 / 6 is a literal of type Q; exact rational division."
-    },
-    {
-      "decl": "VizingTotal.paper_small_regular",
-      "trap": "nat_div",
-      "operand_key": "/ 2",
-      "guarded_obligation": "none: rational literal",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "7 / 2 is a literal of type Q; exact rational division."
-    },
-    {
-      "decl": "VizingTotal.paper_small_regular",
-      "trap": "nat_div",
-      "operand_key": "/ 4",
-      "guarded_obligation": "none: rational literal",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "21 / 4 is a literal of type Q; exact rational division."
     },
     {
       "decl": "VizingTotal.instDecidableRelAuxCexGraph",
@@ -3885,28 +4255,28 @@
       "decl": "VizingTotal.C4SplitFactor",
       "trap": "nat_sub",
       "operand_key": "- 2",
-      "guarded_obligation": "2 <= n (used for n >= 4)",
+      "guarded_obligation": "The second adjacency branch requires 2 <= i.val and 2 <= j.val.",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "The split 2-factor C_4 + C_{2n-4} uses the modular index n - 2 only for n >= 4, where n - 2 >= 2 is ordinary subtraction."
+      "disposition": "C4SplitFactor places no lower bound on n. The branch subtracting two from each index requires both indices to be at least two. Since they lie in Fin n, this branch can hold only for n > 2, so the subtractions from i.val, j.val and n are exact there."
     },
     {
       "decl": "VizingTotal.C4SplitFactor",
       "trap": "nat_mod",
       "operand_key": "% (n - 2)",
-      "guarded_obligation": "0 < n - 2 (used for n >= 4)",
+      "guarded_obligation": "2 <= i.val < n implies n - 2 != 0.",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Modulo n - 2 indexes the cycle C_{2n-4} in C4SplitFactor n; every theorem assumes n = 4, n = 6, or odd n >= 5, so n - 2 >= 2 > 0."
+      "disposition": "The successor test compares j.val - 2 with (i.val - 2 + 1) % (n - 2). For n <= 2 the required index i.val >= 2 cannot occur in Fin n. The cases n = 4, n = 6 and odd n >= 5 are those of paper_c4split_of_iso."
     },
     {
       "decl": "VizingTotal.HDeltaVert",
       "trap": "nat_sub",
       "operand_key": "- 1",
-      "guarded_obligation": "1 <= Delta",
+      "guarded_obligation": "Delta - 1 is natural subtraction in the private vertex type.",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Private vertices in each block of H*_Delta are indexed by Fin (Delta - 1); every theorem assumes 3 <= Delta, so Delta - 1 >= 2 is ordinary subtraction."
+      "disposition": "HDeltaVert allows any natural Delta. In either block, priv takes an index in Fin (Delta - 1), which is empty for Delta <= 1. The term constructor instead takes an index in Fin Delta. The bound 3 <= Delta occurs in paper_hDeltaStar."
     },
     {
       "decl": "VizingTotal.HFourGraph",
@@ -3915,16 +4285,16 @@
       "guarded_obligation": "4 != 0",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Block indices of H_4^(4) are taken modulo 4; the modulus 4 is positive."
+      "disposition": "The terminal adjacency test adds one to a block index modulo four in either direction, so the successor of block three is block zero."
     },
     {
       "decl": "VizingTotal.PrismGraph",
       "trap": "nat_mod",
       "operand_key": "% n",
-      "guarded_obligation": "0 < n",
+      "guarded_obligation": "A vertex of Fin (2 * n) entails n != 0.",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Indices around each n-cycle of the prism Y_n = C_n x K_2 are taken modulo n; paper_prism assumes 3 <= n, so n > 0."
+      "disposition": "PrismGraph reduces successor indices modulo n on each rail, subtracting n from indices on the second rail first. At n = 0 there are no vertices to compare. The hypothesis 3 <= n belongs to paper_prism."
     },
     {
       "decl": "VizingTotal.PrismGraph",
@@ -3933,25 +4303,25 @@
       "guarded_obligation": "n <= x and n <= y",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "The differences x - n and y - n occur only inside the branch that first checks n <= x and n <= y (the second n-cycle of Y_n), so subtraction is exact."
+      "disposition": "The second rail clause requires n <= x and n <= y. Within that conjunction, x - n and y - n give the exact positions of the two endpoints on the rail."
     },
     {
       "decl": "VizingTotal.hDeltaIntEdge",
       "trap": "nat_sub",
       "operand_key": "- 1",
-      "guarded_obligation": "1 <= Delta",
+      "guarded_obligation": "r.val < Delta - 1 for the supplied private index r.",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Internal block edges of H*_Delta use Fin (Delta - 1) under the standing hypothesis 3 <= Delta, so Delta - 1 is ordinary subtraction."
+      "disposition": "The edge pairs priv b r with term b j. The argument r has type Fin (Delta - 1), so for Delta = 0 or 1 there is no such argument. The definition hDeltaIntEdge has no separate degree hypothesis."
     },
     {
       "decl": "VizingTotal.pairBit",
       "trap": "nat_sub",
       "operand_key": "- 1",
-      "guarded_obligation": "u != v (1 <= max u v)",
+      "guarded_obligation": "Natural subtraction truncates b - 1 at zero.",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "With a = min u v and b = max u v, pairBit u v is the triangular edge index b * (b - 1) / 2 + a, for either order of the arguments. It indexes edges, where u != v, so 1 <= b and b - 1 is ordinary subtraction there."
+      "disposition": "With b = max u v, the difference b - 1 is exact for b >= 1. At b = 0 both inputs are zero, the natural difference truncates to zero and the whole expression is zero."
     },
     {
       "decl": "VizingTotal.pairBit",
@@ -3963,15 +4333,6 @@
       "disposition": "With b = max u v, b * (b - 1) is always even, so the division by 2 is exact (triangular number C(b, 2))."
     },
     {
-      "decl": "VizingTotal.paper_c2n",
-      "trap": "nat_div",
-      "operand_key": "/ ((n : ℚ) + 1)",
-      "guarded_obligation": "(n : Q) + 1 != 0",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "Exact rational division in Q for n^2 / (n + 1); n >= 4 so n + 1 >= 5 != 0."
-    },
-    {
       "decl": "VizingTotal.paper_c4split_of_iso",
       "trap": "nat_mod",
       "operand_key": "% 2",
@@ -3979,15 +4340,6 @@
       "category": "intended_convention",
       "guard_decl": "",
       "disposition": "Parity check n % 2 = 1 for odd n >= 5; the modulus 2 is nonzero."
-    },
-    {
-      "decl": "VizingTotal.paper_census_full",
-      "trap": "nat_div",
-      "operand_key": "/ 3",
-      "guarded_obligation": "none: rational literals",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "10/3, 13/3, 16/3, and 19/3 are exact rational literals in Q (chi_f'' values of C_5, K_{3,3} - e, K_6 - (K_{1,3} + K_2), and K_6 - e)."
     },
     {
       "decl": "VizingTotal.paper_fanpeel_full",
@@ -4044,15 +4396,6 @@
       "disposition": "(4 * n) / 3 is natural-number division computing floor(4n / 3), the exact value stated in Theorem on prisms."
     },
     {
-      "decl": "VizingTotal.paper_prism",
-      "trap": "nat_div",
-      "operand_key": "/ 6",
-      "guarded_obligation": "none: rational literal",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "25 / 6 is an exact rational literal in Q giving chi_f''(Y_5) = 25/6."
-    },
-    {
       "decl": "VizingTotal.paper_twofactor",
       "trap": "nat_sub",
       "operand_key": "- 2",
@@ -4060,15 +4403,6 @@
       "category": "intended_convention",
       "guard_decl": "",
       "disposition": "Delta(K_{n,n} - F) = n - 2 occurs under 3 <= n, so n - 2 >= 1 is ordinary subtraction."
-    },
-    {
-      "decl": "VizingTotal.paper_twofactor",
-      "trap": "nat_div",
-      "operand_key": "/ ((n : ℚ) + 1)",
-      "guarded_obligation": "(n : Q) + 1 != 0",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "Exact rational division in Q for n^2 / (n + 1); n >= 3 so n + 1 >= 4 != 0."
     },
     {
       "decl": "VizingTotal.instDecidableRelKnnMinus",
@@ -4152,22 +4486,13 @@
       "disposition": "Decidability instance for adjacency of the prism Y_n = C_n x K_2; Decidable is a subsingleton."
     },
     {
-      "decl": "VizingTotal.instFintypeSimpleGraphFin",
-      "trap": "local_instance_or_notation",
-      "operand_key": "instFintypeSimpleGraphFin",
-      "guarded_obligation": "None: an instance, not an arithmetic operation.",
-      "category": "intended_convention",
-      "guard_decl": "",
-      "disposition": "Fintype instance for SimpleGraph (Fin n) used in finite census quotients; Fintype is a subsingleton."
-    },
-    {
       "decl": "VizingTotal.instFintypeUnlabeledGraph",
       "trap": "local_instance_or_notation",
       "operand_key": "instFintypeUnlabeledGraph",
       "guarded_obligation": "None: an instance, not an arithmetic operation.",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Fintype instance for UnlabeledGraph n (quotient of SimpleGraph (Fin n) by isomorphism); Fintype is a subsingleton."
+      "disposition": "Quotient.fintype supplies the finite enumeration of UnlabeledGraph n from instFintypeLabeledGraph n and the isomorphism relation graphIsoSetoid n on LabeledGraph n. Classical.decRel supplies decidability of that relation."
     },
     {
       "decl": "VizingTotal.instDecidableRelBitGraph",
@@ -4185,7 +4510,7 @@
       "guarded_obligation": "n + k != 0",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "The division is exact division in Q after casting; the statement assumes 1 <= n, so the divisor n + k is positive."
+      "disposition": "The fractional bound assumes 1 <= n. Both n * (n - k + 2) and n + k are cast from natural numbers to rationals before division, and n + k cannot vanish in this clause."
     },
     {
       "decl": "VizingTotal.paper_c2n",
@@ -4203,7 +4528,7 @@
       "guarded_obligation": "|V| != 0",
       "category": "intended_convention",
       "guard_decl": "",
-      "disposition": "Exact rational division def(G) / |V| in Q; the statement assumes the vertex type is nonempty, so |V| >= 1."
+      "disposition": "The two lower bounds divide twice the edge count and the deficiency, respectively, by the vertex count in Q. Nonempty V rules out a zero denominator. The subtraction of the deficiency quotient also takes place in Q."
     },
     {
       "decl": "VizingTotal.paper_twofactor",
@@ -4249,6 +4574,2112 @@
       "category": "intended_convention",
       "guard_decl": "",
       "disposition": "Decidability instance for adjacency of the Tietze graph T_12, defined by unfolding the definition; Decidable is a subsingleton."
+    },
+    {
+      "decl": "VizingTotal.MobiusLadder",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) #2 % HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The rung joins x to the residue of x + k modulo 2k. At k = 0 the vertex type is empty. The bound k >= 2 belongs to paper_mobius."
+    },
+    {
+      "decl": "VizingTotal.MobiusLadder",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The reverse rim test takes the successor of y modulo 2k. There is no y in Fin (2k) when k = 0."
+    },
+    {
+      "decl": "VizingTotal.MobiusLadder",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Reducing x + 1 modulo 2k closes the rim from its last index to zero. The zero modulus occurs only for an empty vertex set."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelMobiusLadder",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) #2 % HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Deciding the rung equality compares y with x shifted by k modulo 2k. An input x in Fin (2k) excludes k = 0."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelMobiusLadder",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The decision for the backward step compares x with the residue of y + 1. At modulus zero there is no input pair."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelMobiusLadder",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The forward comparison computes the cyclic successor of x modulo 2k, with no vertex to test if k vanishes."
+    },
+    {
+      "decl": "VizingTotal.MobiusLadder._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) #2 % HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The ladder predicate here includes the half-turn from x modulo 2k. The case k = 0 has no endpoints."
+    },
+    {
+      "decl": "VizingTotal.MobiusLadder._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the second rim equality, y advances by one with wraparound at 2k. Fin 0 supplies no such y."
+    },
+    {
+      "decl": "VizingTotal.MobiusLadder._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The first rim equality identifies y with x + 1 reduced modulo 2k. If k is zero this predicate has empty domain."
+    },
+    {
+      "decl": "VizingTotal.MobiusLadder._proof_2",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) #2 % HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The rung disjunct reduces x + k to a vertex label modulo 2k. Zero modulus gives no possible x."
+    },
+    {
+      "decl": "VizingTotal.MobiusLadder._proof_2",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The residue of y + 1 modulo 2k describes the step back to x. For k = 0 there can be no such step."
+    },
+    {
+      "decl": "VizingTotal.MobiusLadder._proof_2",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Here x precedes y in one rim test, with the successor read cyclically modulo 2k. There are no vertices at k = 0."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelMobiusLadder._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) #2 % HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The decidable predicate contains the rung test on x + k, reduced modulo the length 2k. A zero length leaves no pair to decide."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelMobiusLadder._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The reverse comparison in this predicate uses y + 1 modulo 2k. Even y alone requires an inhabited Fin (2k)."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelMobiusLadder._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "For the forward rim disjunct the tested residue is that of x + 1 modulo 2k. When k = 0 the input x cannot be formed."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1 - #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the second rail clause n <= x makes x - n the local coordinate. The bound n >= 3 is a hypothesis of paper_prism."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The second rail can run from y to x by adding one to y - n modulo n. At n = 0 both rails are empty."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0 - #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Subtracting n from y indexes the second rail from zero. Its clause explicitly requires n <= y."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The successor of x - n wraps modulo n on the second rail. Fin (2n) has no x when n = 0."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "On the first rail the reverse test reduces y + 1 modulo n. The condition y < n rules out zero in that clause."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The first rail runs forward from x to the residue of x + 1 modulo n, with x < n required."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismGraph",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1 - #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The adjacency decision tests n <= x in the branch comparing x - n with a second rail coordinate."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismGraph",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the reverse second rail comparison the decision uses y - n followed by a cyclic increment modulo n. There is no input at n = 0."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismGraph",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0 - #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The test on y - n belongs to the conjunction requiring both endpoints to lie at or above n."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismGraph",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The second rail successor computed from x - n is reduced modulo n. A pair of Fin (2n) vertices excludes a zero modulus."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismGraph",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Deciding whether y precedes x on the first rail uses y + 1 modulo n in the branch requiring y < n."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismGraph",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The first cyclic comparison tests y against x + 1 modulo n, along with the condition x < n."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph._proof_1",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1 - #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In this prism predicate x - n is the offset within the upper interval, whose lower endpoint n is included."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The return step along the second rail reduces y - n + 1 modulo n. If n vanishes there is no y."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph._proof_1",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0 - #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The upper interval test includes n <= y, so the difference y - n there is exact."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "From the upper index x the comparison advances x - n by one cyclically modulo n. Zero length gives an empty carrier."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The lower interval disjunct contains the residue of y + 1 modulo n under y < n."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The forward lower interval step takes x + 1 modulo n. This clause includes x < n and hence cannot hold at n = 0."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph._proof_2",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1 - #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The second rail condition bounds x below by n before interpreting x - n as a position on that rail."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph._proof_2",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Here the second rail comparison with x - n uses the remainder of y - n + 1 modulo n. No vertex exists at n = 0."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph._proof_2",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0 - #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The difference y - n shifts the second interval to start at zero, with y >= n part of the same disjunct."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph._proof_2",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The residue of x - n + 1 modulo n is compared with the second offset y - n. At n = 0 the domain is empty."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph._proof_2",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the reverse lower rail equality, reduction modulo n gives the cyclic step from y. The clause requires y < n."
+    },
+    {
+      "decl": "VizingTotal.PrismGraph._proof_2",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The lower rail test compares y to the residue of x + 1, with its modulus n strictly larger than x in this clause."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismGraph._proof_1",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1 - #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The decidable formula uses x - n only in the rail condition containing n <= x and n <= y."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismGraph._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "For the upper rail, the reverse successor test wraps y - n + 1 at n. An endpoint of type Fin (2n) precludes n = 0."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismGraph._proof_1",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0 - #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The coordinate y - n in this decision predicate has its ordinary meaning whenever the second rail condition n <= y holds."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismGraph._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the forward upper rail equality the decision predicate takes x - n + 1 modulo n. Zero n allows no endpoint pair."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismGraph._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The reverse lower rail alternative tests the successor of y modulo n together with y < n."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismGraph._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % #2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "To compare a lower rail successor with y, the formula reduces x + 1 modulo n in a conjunction containing x < n."
+    },
+    {
+      "decl": "VizingTotal.paper_gDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 3 (instOfNatNat 3)) #4 - OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The factor 3 Delta - 2 enters twice the size of the distinguished class. Delta >= 3 gives 3 Delta >= 9."
+    },
+    {
+      "decl": "VizingTotal.paper_gDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "#5 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The common color assertion ranges over private indices in Fin (Delta - 1). The degree hypothesis Delta >= 3 leaves at least two such indices per block."
+    },
+    {
+      "decl": "VizingTotal.paper_gDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the order formula the factor 2 Delta - 1 counts vertices per block. With Delta >= 3 the subtraction is exact."
+    },
+    {
+      "decl": "VizingTotal.gDeltaAdj",
+      "trap": "nat_sub",
+      "operand_key": "#6 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The nested vertex cases take private positions below Delta - 1. At Delta <= 1 the private case has no inputs."
+    },
+    {
+      "decl": "VizingTotal.gDeltaAdj",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the adjacency split, natural subtraction sets the private index range to empty for Delta = 0 or 1. The bound Delta >= 3 belongs to paper_gDeltaStar."
+    },
+    {
+      "decl": "VizingTotal.gDeltaAdj",
+      "trap": "nat_sub",
+      "operand_key": "#5 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Comparison of block labels ignores the private position, whose type Fin (Delta - 1) permits no position at Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv",
+      "trap": "nat_sub",
+      "operand_key": "#0 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The left summand of the equivalence pairs a block with one of Delta - 1 private positions, giving an empty summand at Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Encoding a private vertex retains its index in Fin (Delta - 1), which has size zero for Delta = 0 or 1."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv",
+      "trap": "nat_sub",
+      "operand_key": "#2 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private pair has second coordinate bounded by the natural predecessor of Delta. An empty range contributes no pair to decode."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv",
+      "trap": "nat_sub",
+      "operand_key": "#4 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the vertex cases of the equivalence, Delta - 1 sizes the private coordinate r. Truncation gives no such r at Delta = 0."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private constructor and its pair representation share the same truncated bound Delta - 1, including when the bound is zero."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv_left",
+      "trap": "nat_sub",
+      "operand_key": "#4 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the left inverse identity the private index r survives encoding and reconstruction with bound Delta - 1 even when that range is empty."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv_left",
+      "trap": "nat_sub",
+      "operand_key": "#2 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decoding a left pair restores its second coordinate as a private position below Delta - 1. There is no pair of this form for Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv_left",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private case of the vertex round trip preserves a Fin (Delta - 1) coordinate. Natural subtraction permits an empty case."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv_left",
+      "trap": "nat_sub",
+      "operand_key": "#0 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The intermediate sum in this identity has a private part of width Delta - 1, zero for both Delta = 0 and Delta = 1."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv_left",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "A private vertex can enter the left inverse calculation only with a position below the natural difference Delta - 1."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv_right",
+      "trap": "nat_sub",
+      "operand_key": "#4 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The right inverse recovers the private pair with the same bound Delta - 1 on its second component, vacuously for Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv_right",
+      "trap": "nat_sub",
+      "operand_key": "#2 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Reconstruction from the sum uses a private index of size Delta - 1. At zero size only the other summand can supply an input."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv_right",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Encoding after decoding preserves the private coordinate in Fin (Delta - 1), with no lower bound imposed on Delta."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv_right",
+      "trap": "nat_sub",
+      "operand_key": "#0 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The sum on which the right inverse acts has no left elements when natural subtraction makes Delta - 1 zero."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv_right",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the pair round trip the block has Delta + 1 possible labels while the private position has the truncated count Delta - 1."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelGDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "#6 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Deciding adjacency by vertex cases includes private coordinates below Delta - 1. No private endpoint can be supplied for Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelGDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The adjacency test on a private input uses its block label. Its position type has the natural size Delta - 1, possibly zero."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelGDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "#5 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the nested adjacency decision the private branch ranges over Fin (Delta - 1) and disappears when Delta is zero or one."
+    },
+    {
+      "decl": "VizingTotal.instFintypeGDeltaVert",
+      "trap": "nat_sub",
+      "operand_key": "#0 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The finite enumeration is transported from a sum whose private part has Delta - 1 slots per block, with zero slots for Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.GDeltaVert.casesOn",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private alternative of case elimination takes r in Fin (Delta - 1). The eliminator requires no lower bound on Delta."
+    },
+    {
+      "decl": "VizingTotal.GDeltaVert.casesOn",
+      "trap": "nat_sub",
+      "operand_key": "#5 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private branch argument has the truncated bound Delta - 1, so no private vertex can select that branch at Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq",
+      "trap": "nat_sub",
+      "operand_key": "#6 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Derived vertex equality includes the private coordinate type of size Delta - 1. This type can be empty."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private vertex field in the equality decision ranges below the natural predecessor of Delta, hence has no values at Delta = 0."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq",
+      "trap": "nat_sub",
+      "operand_key": "#5 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The case split for equality retains Fin (Delta - 1) for private indices, excluding private inputs at Delta = 1 as well as at zero."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq",
+      "trap": "nat_sub",
+      "operand_key": "#7 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Comparing private vertices involves a position with bound Delta - 1 in addition to the block label. Truncation allows zero positions."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq",
+      "trap": "nat_sub",
+      "operand_key": "#8 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the nested equality cases the private index still has type Fin (Delta - 1), with no index possible when Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelGDeltaStar._proof_1",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private argument in the adjacency decision predicate carries the natural bound Delta - 1. At zero bound this argument cannot occur."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelGDeltaStar._proof_1",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "This adjacency case expression contains the private position type Fin (Delta - 1), empty for the two smallest natural degrees."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelGDeltaStar._proof_2",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In this auxiliary adjacency predicate Delta - 1 bounds the private field, so truncation supplies no default vertex at Delta = 0."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelGDeltaStar._proof_3",
+      "trap": "nat_sub",
+      "operand_key": "#4 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private case inside the decision formula admits only positions less than Delta - 1. At Delta <= 1 there are none."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq._proof_1",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The auxiliary equality statement inherits the private constructor's index size Delta - 1, which need not be inhabited."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq._proof_3",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private position appearing in this equality predicate lies in Fin (Delta - 1). Truncating at zero leaves no possible position."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq._proof_3",
+      "trap": "nat_sub",
+      "operand_key": "#2 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Here Delta - 1 is a type bound on a private field in the equality calculation, so zero means the field has no values."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq._proof_3",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The equality auxiliary retains the private range of Delta - 1 choices per block. Both Delta = 0 and Delta = 1 yield an empty range."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq._proof_4",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In this equality case the natural predecessor Delta - 1 determines which private indices can be arguments, possibly none."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq._proof_4",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private coordinate under the equality binders uses the truncated difference Delta - 1, with no witness when Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq._proof_5",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "This generated equality condition includes a private index type of cardinality Delta - 1, zero at the lower boundary Delta = 0."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq._proof_6",
+      "trap": "nat_sub",
+      "operand_key": "#4 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The bound Delta - 1 in the equality auxiliary comes from the private position and allows that constructor to have empty domain."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq.match_1",
+      "trap": "nat_sub",
+      "operand_key": "#4 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Pattern matching for equality exposes the private field of type Fin (Delta - 1), whose bound may vanish."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq.match_1",
+      "trap": "nat_sub",
+      "operand_key": "#6 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The match on private vertices uses the truncated count Delta - 1 for positions within a block. Zero count excludes such a pattern at runtime."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq.match_1",
+      "trap": "nat_sub",
+      "operand_key": "#5 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private pattern binds a position below Delta - 1, so Delta = 0 gives no value for this argument."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq.match_1",
+      "trap": "nat_sub",
+      "operand_key": "#9 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Nested patterns preserve the private index bound Delta - 1. No position is available when Delta is at most one."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq.match_1",
+      "trap": "nat_sub",
+      "operand_key": "#11 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under the match binders the private coordinate still ranges over the natural predecessor of Delta, with empty range at zero."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq.match_1",
+      "trap": "nat_sub",
+      "operand_key": "#8 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The equality matcher distinguishes a block label from a private slot. Delta - 1 is the slot count and can be zero."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqGDeltaVert.decEq.match_1",
+      "trap": "nat_sub",
+      "operand_key": "#10 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private constructor in this match requires an actual element of Fin (Delta - 1), impossible at Delta = 0 or 1."
+    },
+    {
+      "decl": "VizingTotal.paper_gDeltaStar_equitable",
+      "trap": "nat_sub",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) #3) #3) #3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the even case Delta = 2q and Delta >= 3 imply q >= 2. Subtracting one from 4 times q squared plus q in the smaller class size is exact."
+    },
+    {
+      "decl": "VizingTotal.paper_gDeltaStar_equitable",
+      "trap": "nat_sub",
+      "operand_key": "HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #4 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The odd case halves the product of Delta + 1 and 2 Delta - 1. The hypothesis Delta >= 3 gives 2 Delta >= 6 before subtraction."
+    },
+    {
+      "decl": "VizingTotal.paper_hDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "OfNat.ofNat.{0} Nat 4 (instOfNatNat 4) - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "At Delta = 4 the list conditions index each block's private vertices by Fin (4 - 1), giving three positions."
+    },
+    {
+      "decl": "VizingTotal.paper_hDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 3 (instOfNatNat 3)) #4 - OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The distinguished class has size 3 Delta - 2. The lower bound Delta >= 3 ensures the minuend is at least nine."
+    },
+    {
+      "decl": "VizingTotal.paper_hDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The edge count multiplies Delta by 2 Delta - 1. Since Delta >= 3 the second factor is at least five."
+    },
+    {
+      "decl": "VizingTotal.paper_hDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) #1 - OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The order is 4 Delta - 2, with 4 Delta >= 12 under the degree hypothesis, so no truncation occurs."
+    },
+    {
+      "decl": "VizingTotal.HDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "#5 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Each private endpoint in the nested adjacency split carries a position below Delta - 1, empty for Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.HDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The two blocks have Delta - 1 private slots each by natural subtraction. The graph permits empty sets of slots at Delta <= 1. The bound Delta >= 3 belongs to paper_hDeltaStar."
+    },
+    {
+      "decl": "VizingTotal.HDeltaStar_loopless",
+      "trap": "nat_sub",
+      "operand_key": "#5 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the irreflexivity predicate private cases have positions in Fin (Delta - 1). Empty position types contribute no possible loop."
+    },
+    {
+      "decl": "VizingTotal.HDeltaStar_loopless",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private diagonal gives false for every position below Delta - 1, including vacuously when the bound is zero."
+    },
+    {
+      "decl": "VizingTotal.HDeltaStar_symm",
+      "trap": "nat_sub",
+      "operand_key": "#5 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Swapping endpoints preserves the private position range Fin (Delta - 1). At Delta = 0 or 1 there is no private endpoint to exchange."
+    },
+    {
+      "decl": "VizingTotal.HDeltaStar_symm",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The symmetry statement includes mixed pairs with a private index below Delta - 1. Natural subtraction gives no mixed pairs for Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.hDeltaIntEdge",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "An internal edge takes a private position r in Fin (Delta - 1) and a terminal index in Fin Delta. No such r exists when Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.hDeltaVertFromSum",
+      "trap": "nat_sub",
+      "operand_key": "#0 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The input sum has a left component with Delta - 1 private positions per block, possibly none."
+    },
+    {
+      "decl": "VizingTotal.hDeltaVertFromSum",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "A left pair decodes to a private vertex using the very same bound Delta - 1. At Delta <= 1 only right inputs are possible."
+    },
+    {
+      "decl": "VizingTotal.hDeltaVertFromSum",
+      "trap": "nat_sub",
+      "operand_key": "#2 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private coordinate supplied to the constructor comes from Fin (Delta - 1), empty even at Delta = 1."
+    },
+    {
+      "decl": "VizingTotal.hDeltaVertToSum",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The target of the encoding uses a left product with second factor Fin (Delta - 1), empty whenever Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.hDeltaVertToSum",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private branch sends its position r unchanged to the left pair. Natural subtraction allows the bound Delta - 1 to vanish."
+    },
+    {
+      "decl": "VizingTotal.hDeltaVertToSum",
+      "trap": "nat_sub",
+      "operand_key": "#2 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The map assigns private vertices to slots below Delta - 1. With zero slots no input can select this branch."
+    },
+    {
+      "decl": "VizingTotal.hDeltaVert_left",
+      "trap": "nat_sub",
+      "operand_key": "#0 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Decoding a sum and then encoding it restores the left pair with private bound Delta - 1. This identity includes an empty left summand at Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.hDeltaVert_right",
+      "trap": "nat_sub",
+      "operand_key": "#0 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Encoding and then decoding a vertex preserves its private position in Fin (Delta - 1). No private case arises if Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelHDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "#5 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Nested adjacency decisions for the two blocks take private arguments with index range Delta - 1. This range is empty at Delta = 0 or 1."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelHDeltaStar",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Deciding a mixed pair compares block labels irrespective of the private slot. Delta - 1 sizes that slot type and can be zero."
+    },
+    {
+      "decl": "VizingTotal.instFintypeHDeltaVert",
+      "trap": "nat_sub",
+      "operand_key": "#0 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The transported finite type uses two copies of Fin (Delta - 1) on the private side of the sum. Truncation leaves that side empty for Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.HDeltaVert.casesOn",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The case eliminator offers a private branch indexed by a block and a position in Fin (Delta - 1), without a degree restriction."
+    },
+    {
+      "decl": "VizingTotal.HDeltaVert.casesOn",
+      "trap": "nat_sub",
+      "operand_key": "#5 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "A private pattern needs a position strictly below the natural bound Delta - 1. No such pattern can be supplied at Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq",
+      "trap": "nat_sub",
+      "operand_key": "#5 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Derived equality on the two-block vertices carries a private position with Delta - 1 possible values, allowing an empty range."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private coordinate type in the vertex comparison is Fin (Delta - 1), so at Delta = 0 no private comparison arises."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq",
+      "trap": "nat_sub",
+      "operand_key": "#7 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the equality cases the block index ranges over two values and the private position over the truncated count Delta - 1."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq",
+      "trap": "nat_sub",
+      "operand_key": "#8 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The nested comparison retains the private field's bound Delta - 1. For Delta <= 1 equality has no private inputs."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelHDeltaStar._proof_1",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In this adjacency auxiliary the private field can only take values below Delta - 1, an empty interval when Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelHDeltaStar._proof_1",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private branch of this two-block decision predicate uses a truncated slot count Delta - 1. Zero slots leave the branch without inputs."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelHDeltaStar._proof_2",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The decision condition contains a private index in Fin (Delta - 1), which has no inhabitant at Delta = 0 or 1."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelHDeltaStar._proof_3",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the vertex cases of this auxiliary, Delta - 1 bounds a private position independently of the two block labels. The bound may vanish."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq._proof_1",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The equality auxiliary includes the private field type Fin (Delta - 1), empty at the two smallest values of Delta."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq._proof_3",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private index of the two-block vertex in this equality expression has natural size Delta - 1, possibly zero."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq._proof_3",
+      "trap": "nat_sub",
+      "operand_key": "#2 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "A position appearing under these equality binders must lie below Delta - 1. At Delta = 0 truncation makes that impossible."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq._proof_3",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The equality condition keeps the private coordinate in Fin (Delta - 1) even for Delta = 1, when there are no such coordinates."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq._proof_4",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private constructor argument in this equality statement has the predecessor bound Delta - 1, with empty domain at Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq._proof_4",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The two-block equality auxiliary admits zero private positions because the size Delta - 1 uses natural subtraction."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq._proof_5",
+      "trap": "nat_sub",
+      "operand_key": "#1 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "This equality expression inherits the private position bound Delta - 1. A block alone cannot supply a private vertex if the bound is zero."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq._proof_6",
+      "trap": "nat_sub",
+      "operand_key": "#3 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The private field under these case binders ranges over Fin (Delta - 1), with no choice when Delta is zero or one."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq.match_1",
+      "trap": "nat_sub",
+      "operand_key": "#4 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the derived matcher a private pattern has a block label and a slot below Delta - 1. The slot type may be empty."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq.match_1",
+      "trap": "nat_sub",
+      "operand_key": "#6 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The matcher's private argument has type Fin (Delta - 1). Setting Delta = 0 makes the private alternative uninhabited."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq.match_1",
+      "trap": "nat_sub",
+      "operand_key": "#5 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "A private vertex pattern in this comparison keeps the truncated number Delta - 1 of positions per block."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq.match_1",
+      "trap": "nat_sub",
+      "operand_key": "#8 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Inside the equality match, Delta - 1 bounds the position within either private block. For Delta <= 1 neither block supplies such a position."
+    },
+    {
+      "decl": "VizingTotal.instDecidableEqHDeltaVert.decEq.match_1",
+      "trap": "nat_sub",
+      "operand_key": "#10 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The nested private pattern requires a value from the range of size Delta - 1 and cannot occur when that size truncates to zero."
+    },
+    {
+      "decl": "VizingTotal.IsConformable",
+      "trap": "nat_mod",
+      "operand_key": "Fintype.card.{u_1} #5 #4 % OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Reduction of the vertex count modulo two gives the order parity against which the color classes are compared."
+    },
+    {
+      "decl": "VizingTotal.IsConformable",
+      "trap": "nat_mod",
+      "operand_key": "Finset.card.{u_1} #5 (Finset.filter.{u_1} #5 (fun (v : #5) => Eq.{1} (Fin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (SimpleGraph.maxDegree.{u_1} #5 #3 #4 #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)))) (#1 v) #0) (fun (a : #5) => instDecidableEqFin (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (SimpleGraph.maxDegree.{u_1} #5 #3 #4 #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))) (#1 a) #0) (Finset.univ.{u_1} #5 #4)) % OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The filtered set counts vertices of one color. Its cardinality modulo two gives the class parity, including zero for an unused color."
+    },
+    {
+      "decl": "VizingTotal.paper_bipartite",
+      "trap": "nat_sub",
+      "operand_key": "#5 - #4",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Regularity is specified at degree n - k. The assumption k <= n allows equality, giving degree zero."
+    },
+    {
+      "decl": "VizingTotal.paper_bipartite",
+      "trap": "nat_sub",
+      "operand_key": "#8 - #7",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The numerator n times (n - k + 2) uses ordinary subtraction by k <= n. The fractional bound also requires n >= 1."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val #4 #0) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) #4 (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "With the right endpoint listed first, the left index i advances from i - 2 modulo n - 2. The clause needs 2 <= i < n."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor",
+      "trap": "nat_sub",
+      "operand_key": "#4 - OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The last n - 2 labels omit the initial two. When n <= 2 this size is zero and the large-index branch cannot hold."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val #4 #0 - OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The inner index is shifted down by two in the branch requiring both indices to be at least two. The difference there is exact."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val #4 #1 - OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The outer endpoint contributes its offset from two only to the large-index test, which includes the lower bound two on that endpoint."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val #4 #1) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) #4 (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "With the left endpoint first, the offset i - 2 advances cyclically modulo n - 2. The required i >= 2 in Fin n excludes n <= 2."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor_loopless",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val #4 #0) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) #4 (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The reverse cross-part clause in the irreflexivity statement takes the successor of i - 2 modulo n - 2. A valid i >= 2 requires n > 2."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor_loopless",
+      "trap": "nat_sub",
+      "operand_key": "#4 - OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The modulus size n - 2 truncates at zero, but the diagonal in either part gives false independently of that cross-part test."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor_loopless",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val #4 #0 - OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the looplessness predicate the inner label minus two is a local coordinate in the clause with both labels at least two."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor_loopless",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val #4 #1 - OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Subtracting two from the outer label is exact under its cross-part constraint. No same-part diagonal uses that difference."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor_loopless",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val #4 #1) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) #4 (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the forward cross-part equality the remainder of i - 2 + 1 uses modulus n - 2. When n <= 2 the required label i cannot occur."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor_symm",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val #4 #0) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) #4 (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Reversing the pair leaves the successor of the left offset modulo n - 2 unchanged. That alternative includes 2 <= i < n."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor_symm",
+      "trap": "nat_sub",
+      "operand_key": "#4 - OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the symmetric relation the cyclic interval has natural size n - 2. If n <= 2 neither direction admits the large-label clause."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor_symm",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val #4 #0 - OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The inner label contributes its difference from two under the same lower bound two in each orientation of the symmetric relation."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor_symm",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val #4 #1 - OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The outer offset in the symmetry statement subtracts two under the condition that the outer label is at least two."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor_symm",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val #4 #1) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) #4 (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The left-first clause compares the right offset to the next left offset modulo n - 2. The two lower bounds rule out n <= 2 in this clause."
+    },
+    {
+      "decl": "VizingTotal.OddCycle",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The reverse cycle step compares u with v + 1 modulo 2m + 1. Even at m = 0 the modulus is one and the distinctness condition excludes a loop."
+    },
+    {
+      "decl": "VizingTotal.OddCycle",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The forward step from u wraps at 2m + 1, a nonzero modulus for every natural m."
+    },
+    {
+      "decl": "VizingTotal.PrismL10",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #1 - OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The second pentagon starts at label five. Its adjacency clause requires x >= 5, making x - 5 the exact offset."
+    },
+    {
+      "decl": "VizingTotal.PrismL10",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #0) (OfNat.ofNat.{0} Nat 5 (instOfNatNat 5))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the second pentagon the successor of y - 5 is reduced modulo five and compared with x - 5."
+    },
+    {
+      "decl": "VizingTotal.PrismL10",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #0 - OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The condition y >= 5 on the upper pentagon gives a local index y - 5 between zero and four."
+    },
+    {
+      "decl": "VizingTotal.PrismL10",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #1) (OfNat.ofNat.{0} Nat 5 (instOfNatNat 5))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The forward upper step takes x - 5 + 1 modulo five, returning to offset zero at x = 9."
+    },
+    {
+      "decl": "VizingTotal.PrismL10",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "On the lower pentagon the reverse step uses y + 1 modulo five to identify x."
+    },
+    {
+      "decl": "VizingTotal.PrismL10",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "For x below five the forward cyclic test compares y with the remainder of x + 1 modulo five."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelOddCycle",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The adjacency decision compares u with the successor of v modulo the odd length 2m + 1, which cannot be zero."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelOddCycle",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The first decidable alternative reduces u + 1 modulo 2m + 1 and tests equality with v, with distinct endpoints required separately."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismL10",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #1 - OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The upper pentagon decision includes x >= 5 wherever it compares the offset x - 5."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismL10",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #0) (OfNat.ofNat.{0} Nat 5 (instOfNatNat 5))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Testing whether x follows y in the upper interval uses the residue of y - 5 + 1 modulo five."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismL10",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #0 - OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The upper comparison uses y - 5 in a conjunction with 5 <= y, which ensures exact subtraction in this case."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismL10",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #1) (OfNat.ofNat.{0} Nat 5 (instOfNatNat 5))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The decision compares the upper offset of y with the successor of x - 5 taken modulo five."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismL10",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The reverse lower comparison computes the successor of y in the fixed five-element cycle by reduction modulo five."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismL10",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The lower forward decision wraps x + 1 from five to zero when x is four."
+    },
+    {
+      "decl": "VizingTotal.OddCycle._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The cycle predicate has a reverse equality using v + 1 modulo 2m + 1. The added one excludes zero length."
+    },
+    {
+      "decl": "VizingTotal.OddCycle._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the forward equality, the successor of u is reduced to a label below 2m + 1, including for the one-element carrier."
+    },
+    {
+      "decl": "VizingTotal.OddCycle._proof_2",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The reverse disjunct uses the remainder of v + 1 with divisor 2m + 1, at least one for all m."
+    },
+    {
+      "decl": "VizingTotal.OddCycle._proof_2",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The cyclic increment from u uses modulus 2m + 1. When m is zero it returns zero and cannot give a distinct neighbor."
+    },
+    {
+      "decl": "VizingTotal.PrismL10._proof_1",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #1 - OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In this ten-vertex predicate x - 5 translates the upper labels to offsets. The upper clause includes 5 <= x."
+    },
+    {
+      "decl": "VizingTotal.PrismL10._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #0) (OfNat.ofNat.{0} Nat 5 (instOfNatNat 5))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The upper reverse comparison advances y - 5 by one with wraparound at five."
+    },
+    {
+      "decl": "VizingTotal.PrismL10._proof_1",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #0 - OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The upper clause translates y by subtracting five. Its lower bound on y excludes any loss by truncation."
+    },
+    {
+      "decl": "VizingTotal.PrismL10._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #1) (OfNat.ofNat.{0} Nat 5 (instOfNatNat 5))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The residue of x - 5 + 1 modulo five is the upper successor offset in the forward equality."
+    },
+    {
+      "decl": "VizingTotal.PrismL10._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The lower reverse equality tests x against the cyclic increment of y with modulus five."
+    },
+    {
+      "decl": "VizingTotal.PrismL10._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the lower forward equality the remainder of x + 1 modulo five includes the edge from four to zero."
+    },
+    {
+      "decl": "VizingTotal.PrismL10._proof_2",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #1 - OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "This prism condition uses x - 5 only for the second pentagon, whose label range starts at five."
+    },
+    {
+      "decl": "VizingTotal.PrismL10._proof_2",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #0) (OfNat.ofNat.{0} Nat 5 (instOfNatNat 5))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The upper test compares x - 5 with y - 5 + 1 reduced to the five offsets by a remainder modulo five."
+    },
+    {
+      "decl": "VizingTotal.PrismL10._proof_2",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #0 - OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The difference y - 5 is exact in the upper interval test since both labels must be at least five."
+    },
+    {
+      "decl": "VizingTotal.PrismL10._proof_2",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #1) (OfNat.ofNat.{0} Nat 5 (instOfNatNat 5))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "From x in the second pentagon the cyclic increment of its offset is computed modulo five, even for the last label nine."
+    },
+    {
+      "decl": "VizingTotal.PrismL10._proof_2",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The backward lower disjunct reduces y + 1 modulo five, giving zero when y is four."
+    },
+    {
+      "decl": "VizingTotal.PrismL10._proof_2",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The forward comparison advances x by one around the lower pentagon using the fixed modulus five."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelOddCycle._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The decision predicate contains the reverse step from v modulo 2m + 1. The divisor remains one at the boundary m = 0."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelOddCycle._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HMul.hMul.{0, 0, 0} Nat Nat Nat (instHMul.{0} Nat instMulNat) (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) #2) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1))",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The tested forward residue is u + 1 modulo the odd order 2m + 1, so reduction always has a nonzero modulus."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismL10._proof_1",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #1 - OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The upper interval condition in this decision formula includes x >= 5 and uses the exact local position x - 5."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismL10._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #0) (OfNat.ofNat.{0} Nat 5 (instOfNatNat 5))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the upper reverse disjunct, reduction modulo five returns the next offset after y - 5 for comparison with x - 5."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismL10._proof_1",
+      "trap": "nat_sub",
+      "operand_key": "Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #0 - OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The second label's offset y - 5 occurs in the upper alternative requiring y to lie between five and nine."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismL10._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (HSub.hSub.{0, 0, 0} Nat Nat Nat (instHSub.{0} Nat instSubNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #1) (OfNat.ofNat.{0} Nat 5 (instOfNatNat 5))) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The upper forward decision predicate wraps the offset successor x - 5 + 1 at five before comparing it with y - 5."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismL10._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #0) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The formula for the lower reverse step takes the remainder of y + 1 upon division by the constant five."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismL10._proof_1",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 10 (instOfNatNat 10)) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 5 (instOfNatNat 5)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the lower forward alternative y is tested against x + 1 modulo five, so the cyclic increment stays in the lower range."
+    },
+    {
+      "decl": "VizingTotal.k_pred_succ_monochromatic_forcing",
+      "trap": "nat_sub",
+      "operand_key": "#5 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The coloring has domain the total elements of the complete bipartite graph with first side Delta - 1. Delta >= 2 ensures this side has at least one vertex."
+    },
+    {
+      "decl": "VizingTotal.k_pred_succ_monochromatic_forcing",
+      "trap": "nat_sub",
+      "operand_key": "#6 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Properness refers to the same graph with part sizes Delta - 1 and Delta. The hypothesis 2 <= Delta excludes truncation."
+    },
+    {
+      "decl": "VizingTotal.k_pred_succ_monochromatic_forcing",
+      "trap": "nat_sub",
+      "operand_key": "#10 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The count for each color other than the common private color is Delta - 1, the exact size of the private part since Delta >= 2."
+    },
+    {
+      "decl": "VizingTotal.k_pred_succ_monochromatic_forcing",
+      "trap": "nat_sub",
+      "operand_key": "#11 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the quantified coloring assertions, Delta - 1 is the size of the private part opposite the Delta terminals. The degree bound makes this size at least one."
+    },
+    {
+      "decl": "VizingTotal.k_pred_succ_monochromatic_forcing",
+      "trap": "nat_sub",
+      "operand_key": "#12 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The edge conditions use private endpoints indexed below Delta - 1. With 2 <= Delta this range has exactly one fewer position than the terminal range."
+    },
+    {
+      "decl": "VizingTotal.k_pred_succ_monochromatic_forcing",
+      "trap": "nat_sub",
+      "operand_key": "#13 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Under the inner color and incidence binders, Delta - 1 is the private part size. The premise 2 <= Delta keeps subtraction exact."
+    },
+    {
+      "decl": "VizingTotal.k_pred_succ_monochromatic_forcing",
+      "trap": "nat_sub",
+      "operand_key": "#8 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The common color condition quantifies over all Delta - 1 private positions. This count cannot vanish under the theorem's degree bound of two."
+    },
+    {
+      "decl": "VizingTotal.k_pred_succ_monochromatic_forcing",
+      "trap": "nat_sub",
+      "operand_key": "#9 - OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The coloring on the two parts uses Delta - 1 private vertices, giving at least one private index under the premise Delta >= 2."
+    },
+    {
+      "decl": "VizingTotal.HFourGraph",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the reverse terminal clause the first block follows the second modulo four, with the second terminal labeled two or three."
+    },
+    {
+      "decl": "VizingTotal.HFourGraph",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) #3) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The forward cross edge goes from terminal two to zero or three to one in the next block. Reducing the first block plus one modulo four closes the cycle."
+    },
+    {
+      "decl": "VizingTotal.HFourGraph_loopless",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "A loop in the reverse terminal clause would identify the second block with its successor modulo four, impossible for a block label in Fin 4."
+    },
+    {
+      "decl": "VizingTotal.HFourGraph_loopless",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) #3) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "For a forward terminal loop the first block would be fixed by adding one modulo four. This increment has no fixed block."
+    },
+    {
+      "decl": "VizingTotal.HFourGraph_symm",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "When endpoints are exchanged the successor of the second block modulo four becomes the forward block test."
+    },
+    {
+      "decl": "VizingTotal.HFourGraph_symm",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) #3) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The symmetry predicate takes the first block's cyclic successor modulo four and exchanges this test with the reverse alternative."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelHFourGraph",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The adjacency decision checks whether the first block equals the second block plus one modulo four in the reverse orientation."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelHFourGraph",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) #3) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The forward terminal decision reduces the first block plus one modulo four before comparing with the second block."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelHFourGraph._proof_4",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) #1) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The reverse equality in this terminal decision predicate uses the successor of the second block, wrapping three to zero modulo four."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelHFourGraph._proof_4",
+      "trap": "nat_mod",
+      "operand_key": "HAdd.hAdd.{0, 0, 0} Nat Nat Nat (instHAdd.{0} Nat instAddNat) (Fin.val (OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)) #3) (OfNat.ofNat.{0} Nat 1 (instOfNatNat 1)) % OfNat.ofNat.{0} Nat 4 (instOfNatNat 4)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The other terminal equality computes the next block from the first index by reduction modulo four, independently of the terminal labels."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor_loopless",
+      "trap": "nat_sub",
+      "operand_key": "- 2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "For n <= 2 there is no label at least two. Otherwise the tail has n - 2 positions with offsets i - 2 and j - 2 under the two lower bounds in the relation."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor_loopless",
+      "trap": "nat_mod",
+      "operand_key": "% (n - 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The successor comparison modulo n - 2 concerns opposite parts with both labels at least two. Such labels require n > 2, whereas a loop has both endpoints in one part."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor_symm",
+      "trap": "nat_sub",
+      "operand_key": "- 2",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Both orientations subtract two from labels at least two in the tail of length n - 2. Truncation leaves an empty tail for n <= 2."
+    },
+    {
+      "decl": "VizingTotal.C4SplitFactor_symm",
+      "trap": "nat_mod",
+      "operand_key": "% (n - 2)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Each orientation uses the same cyclic increment of the left offset with modulus n - 2. A tail pair requires labels between two and n - 1 inclusive."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The equivalence uses natural subtraction in the second factor of the private product. When Delta <= 1 that factor is empty, as is the private constructor's index type."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv_left",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The left inverse statement uses the product with Fin (Delta - 1) as the private code space. For Delta <= 1 the second factor is empty, so there are no private codes."
+    },
+    {
+      "decl": "VizingTotal.gDeltaVertEquiv_right",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The right inverse applies to all tagged pairs. If Delta - 1 is zero, the summand of private pairs has no elements and only terminal codes remain possible."
+    },
+    {
+      "decl": "VizingTotal.hDeltaVertFromSum",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The input type pairs either block label with a private index in Fin (Delta - 1) on the left. Natural subtraction makes that input alternative empty for Delta <= 1."
+    },
+    {
+      "decl": "VizingTotal.hDeltaVertToSum",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the output sum, the left pair stores the private index with its natural predecessor bound Delta - 1. A zero bound excludes all such outputs."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelMobiusLadder",
+      "trap": "nat_mod",
+      "operand_key": "% (2 * k)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The decision compares the two cyclic successors and the opposite label modulo 2k. When k = 0 its vertex arguments range over the empty type."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelOddCycle",
+      "trap": "nat_mod",
+      "operand_key": "% (2 * m + 1)",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Both comparisons decide cyclic adjacency modulo 2m + 1. At m = 0 both residues are zero and distinctness fails."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismGraph",
+      "trap": "nat_mod",
+      "operand_key": "% n",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "The decision tests successors modulo n directly on the first rail and after translation on the second. When n = 0 no two vertex arguments exist."
+    },
+    {
+      "decl": "VizingTotal.instDecidableRelPrismGraph",
+      "trap": "nat_sub",
+      "operand_key": "- n",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Both differences in the decision formula occur in the second rail conjunction with n <= x and n <= y. In that conjunction they are exact offsets."
+    },
+    {
+      "decl": "VizingTotal.instFintypeHDeltaVert",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "guarded_obligation": "",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "In the source enumeration the first product pairs a block with an index below Delta - 1. It contributes zero vertices when Delta is zero or one."
     }
   ],
   "external_artifacts": [
@@ -4256,7 +6687,7 @@
       "id": "census",
       "role": "census of small graphs",
       "path": "checks/census.py",
-      "sha256": "ff42470cc90737cb57e20e208a3d1f48ed7ea1413c38689eae2055ee8bea2a4b",
+      "sha256": "9afa92cd1108ba9f6fa24365fb2824df8d4367fe6f3e597e641a1a3f203a6ad5",
       "input_files": [],
       "discharged_hypothesis": "The values of the total and fractional total chromatic numbers of the graphs listed in the census proposition, the conformability decisions and the chromatic indices of the three cubic graphs.",
       "acceptance_predicate": "The script exits 0 and its output, bound by hash, ends with the line CENSUS CHECK: PASS.",
@@ -4265,7 +6696,7 @@
       "checker_stdout_path": "checks/census.out",
       "checker_stdout_sha256": "f62329b347e2c856fac1204ab54d7ca62b123c448e02b153f9c6ed2c29ece4c6",
       "success_pattern": "CENSUS CHECK: PASS",
-      "execution_mode": "pending_replay"
+      "execution_mode": "live_verified"
     },
     {
       "id": "auxiliary",
@@ -4275,7 +6706,7 @@
       "input_files": [
         {
           "path": "checks/m1_verify.py",
-          "sha256": "8fcf72469e5afd36f3866c0fcc14c7cbfc2f4447ca4146305b909a3e03bef59c"
+          "sha256": "629ef0f203988babad5ee2f0b06965fdcb0badcafbdc576747ab9eb44ee8e4dd"
         },
         {
           "path": "checks/charter_check.py",
@@ -4289,7 +6720,7 @@
       "checker_stdout_path": "checks/auxiliary.out",
       "checker_stdout_sha256": "c942d68c6cb71988b8c9057e3131849404a0cb1b9e7b1c3dfe86e64de4639426",
       "success_pattern": "AUXILIARY CHECK: PASS",
-      "execution_mode": "pending_replay"
+      "execution_mode": "live_verified"
     }
   ],
   "claims": [

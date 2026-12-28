@@ -182,7 +182,7 @@ def main():
     plt.close(fig)
     receipt = [
         'discovery_architecture.png %.3f in x %.3f in at 300 DPI' % (W, H),
-        'minimum label size %.1f pt at print scale' % FS,
+        'minimum label size %.1f pt at nominal %.3f in print width' % (FS, W),
         'declarations in axioms-draft2.out: %d' % ndecl,
         'claims by tier: %s; main results by tier: %s' % (
             json.dumps(tiers, sort_keys=True),
