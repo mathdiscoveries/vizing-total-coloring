@@ -52,6 +52,389 @@ sources:
     location: "https://doi.org/10.5281/zenodo.23452514"
     relationship: background
     note: "Prior Lean 4 formulation of independent-seed peel certificates and auxiliary classes built upon in this formalization."
+  - title: "Fractional total colourings of graphs of high girth"
+    authors:
+      - "T. Kaiser"
+      - "A. King"
+      - "D. Král'"
+    id: "https://arxiv.org/abs/0911.2808"
+    type: paper
+    location: "https://arxiv.org/abs/0911.2808"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Fractional total colorings at large girth."
+  - title: "The last fraction of a fractional conjecture"
+    authors:
+      - "F. Kardoš"
+      - "D. Král'"
+      - "J.-S. Sereni"
+    id: "https://arxiv.org/abs/0912.0683"
+    type: paper
+    location: "https://arxiv.org/abs/0912.0683"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Fractional total colorings at large girth, odd maximum degree."
+  - title: "Cover and variable degeneracy"
+    authors:
+      - "Fangyao Lu"
+      - "Qianqian Wang"
+      - "Tao Wang"
+    id: "arXiv:1907.06630"
+    type: paper
+    location: "https://arxiv.org/abs/1907.06630"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background on variable degeneracy."
+  - title: "Total coloring and total matching: polyhedra and facets"
+    authors:
+      - "L. Ferrarini"
+      - "S. Gualandi"
+    id: "https://arxiv.org/abs/2105.09827"
+    type: paper
+    location: "https://arxiv.org/abs/2105.09827"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. The total matching polytope."
+  - title: "Total coloring graphs with large maximum degree"
+    authors:
+      - "A. Dalal"
+      - "J. McDonald"
+      - "S. Shan"
+    id: "https://arxiv.org/abs/2405.07382"
+    type: paper
+    location: "https://arxiv.org/abs/2405.07382"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Total colorings of graphs of large maximum degree."
+  - title: "From semi-total to equitable total colorings, and their induced partitions into perfect and total perfect codes"
+    authors:
+      - "I. J. Dejter"
+    id: "https://arxiv.org/abs/2503.20055"
+    type: paper
+    location: "https://arxiv.org/abs/2503.20055"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Semi-total and equitable total colorings, including prisms and Möbius ladders."
+  - title: "Total coloring graphs with large minimum degree"
+    authors:
+      - "O. Henderschedt"
+      - "J. McDonald"
+      - "S. Shan"
+    id: "https://arxiv.org/abs/2507.05548"
+    type: paper
+    location: "https://arxiv.org/abs/2507.05548"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Total colorings of graphs of large minimum degree."
+  - title: "Order 14 is the largest order for which every 4-total coloring of every cubic graph is equitable"
+    authors:
+      - "M. Adauto"
+      - "C. de Figueiredo"
+      - "D. Sasaki"
+      - "R. Schneider"
+    id: "https://arxiv.org/abs/2609.05259"
+    type: paper
+    location: "https://arxiv.org/abs/2609.05259"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Equitable 4-total colorings of cubic graphs of small order."
+  - title: "Total-coloring of planar graphs with maximum degree 6 and without prescribed 4-cycles"
+    authors:
+      - "E. Zhu"
+      - "Y. Zhou"
+      - "J. Xu"
+    id: "https://arxiv.org/abs/2609.19503"
+    type: paper
+    location: "https://arxiv.org/abs/2609.19503"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Planar graphs of maximum degree 6 without prescribed 4-cycles."
+  - title: "The list total colouring conjecture is false"
+    authors:
+      - "J. A. Noel"
+    id: "https://arxiv.org/abs/2609.38417"
+    type: paper
+    location: "https://arxiv.org/abs/2609.38417"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Read in full. The graph G*_3, the K_{2,3} forcing lemma and the list argument that the families here extend."
+  - title: "Total eight-colorings of maximal planar graphs of maximum degree six"
+    authors:
+      - "E. Zhu"
+    id: "https://arxiv.org/abs/2610.32717"
+    type: paper
+    location: "https://arxiv.org/abs/2610.32717"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Total 8-colorings of maximal planar graphs of maximum degree 6."
+  - title: "Counterexamples to the List Total Colouring Conjecture from any regular graph"
+    authors:
+      - "W. Cames van Batenburg"
+      - "J. Goedgebeur"
+      - "G. Mazzuoccolo"
+      - "P. Negrini"
+    id: "https://arxiv.org/abs/2611.37707"
+    type: paper
+    location: "https://arxiv.org/abs/2611.37707"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full (version 1, 27 November 2026). Every regular graph of degree t >= 3 gives a Type 1 graph with list total chromatic number t + 2; this contains the Type 1 and list statements for G*_Delta."
+  - title: "A proof of the Conformability Conjecture"
+    authors:
+      - "Guantao Chen"
+      - "Frederic Folz"
+      - "Songling Shan"
+    id: "arXiv:2612.08238"
+    type: paper
+    location: "https://arxiv.org/abs/2612.08238"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background on the Conformability Conjecture."
+  - title: "Total colorings from matchings and vertex deletions"
+    authors:
+      - "E. Zhu"
+      - "R. Su"
+    id: "https://arxiv.org/abs/2612.22113"
+    type: paper
+    location: "https://arxiv.org/abs/2612.22113"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract and introduction read. Preprint announcing the Total Coloring Conjecture for maximum degree 6."
+  - title: "Total coloring of multigraphs"
+    authors:
+      - "G. Chen"
+      - "F. Folz"
+      - "S. Shan"
+    id: "https://arxiv.org/abs/2612.22204"
+    type: paper
+    location: "https://arxiv.org/abs/2612.22204"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract and introduction read. Preprint announcing the Total Coloring Conjecture for all sufficiently large maximum degrees."
+  - title: "Colourings of cubic graphs inducing isomorphic monochromatic subgraphs"
+    authors:
+      - "M. Abreu"
+      - "J. Goedgebeur"
+      - "D. Labbate"
+      - "G. Mazzuoccolo"
+    id: "https://doi.org/10.1002/jgt.22462"
+    type: paper
+    location: "https://doi.org/10.1002/jgt.22462"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Bibliographic record checked; not read in full. Earlier appearance of the 20-vertex cubic graph G*_3, as reported by Noel (2026)."
+  - title: "The list chromatic index of a bipartite multigraph"
+    authors:
+      - "F. Galvin"
+    id: "https://doi.org/10.1006/jctb.1995.1011"
+    type: paper
+    location: "https://doi.org/10.1006/jctb.1995.1011"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Bibliographic record checked; not read in full. List edge colorings of bipartite multigraphs; the bipartite case used here is proved in Lean."
+  - title: "List edge and list total colourings of multigraphs"
+    authors:
+      - "O. V. Borodin"
+      - "A. V. Kostochka"
+      - "D. R. Woodall"
+    id: "https://doi.org/10.1006/jctb.1997.1780"
+    type: paper
+    location: "https://doi.org/10.1006/jctb.1997.1780"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "zbMATH review read; not read in full. List Total Coloring Conjecture."
+  - title: "Totally critical even order graphs"
+    authors:
+      - "G. M. Hamilton"
+      - "A. J. W. Hilton"
+      - "H. R. F. Hind"
+    id: "https://doi.org/10.1006/jctb.1999.1902"
+    type: paper
+    location: "https://doi.org/10.1006/jctb.1999.1902"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Bibliographic record checked; not read in full. Totally critical graphs of even order."
+  - title: "Fractionally colouring total graphs"
+    authors:
+      - "K. Kilakos"
+      - "B. Reed"
+    id: "https://doi.org/10.1007/BF01303515"
+    type: paper
+    location: "https://doi.org/10.1007/BF01303515"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Bibliographic record checked; not read in full. Fractional total chromatic number at most Delta + 2, cited through later papers read in full."
+  - title: "A bound on the total chromatic number"
+    authors:
+      - "M. Molloy"
+      - "B. Reed"
+    id: "https://doi.org/10.1007/PL00009820"
+    type: paper
+    location: "https://doi.org/10.1007/PL00009820"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Upper bound Delta plus a constant for large Delta."
+  - title: "Equitable total coloring of graphs with maximum degree 3"
+    authors:
+      - "W.-F. Wang"
+    id: "https://doi.org/10.1007/s003730200051"
+    type: paper
+    location: "https://doi.org/10.1007/s003730200051"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Bibliographic record checked; not read in full. Equitable total colorings for maximum degree 3."
+  - title: "The total coloring of a multigraph with maximal degree 4"
+    authors:
+      - "A. V. Kostochka"
+    id: "https://doi.org/10.1016/0012-365x(77)90146-7"
+    type: paper
+    location: "https://doi.org/10.1016/0012-365x(77)90146-7"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Bibliographic record checked; not read in full. Total colorings for maximum degree 4."
+  - title: "The total chromatic number of any multigraph with maximum degree five is at most seven"
+    authors:
+      - "A. V. Kostochka"
+    id: "https://doi.org/10.1016/0012-365x(95)00286-6"
+    type: paper
+    location: "https://doi.org/10.1016/0012-365x(95)00286-6"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Bibliographic record checked; not read in full. Total colorings for maximum degree 5."
+  - title: "On the equitable total chromatic number of cubic graphs"
+    authors:
+      - "S. Dantas"
+      - "C. M. H. de Figueiredo"
+      - "G. Mazzuoccolo"
+      - "M. Preissmann"
+      - "V. F. dos Santos"
+      - "D. Sasaki"
+    id: "https://doi.org/10.1016/j.dam.2015.10.013"
+    type: paper
+    location: "https://doi.org/10.1016/j.dam.2015.10.013"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Bibliographic record checked; not read in full. Equitable total chromatic number of cubic graphs, cited through Adauto et al. (2026)."
+  - title: "Total and fractional total colourings of circulant graphs"
+    authors:
+      - "R. Khennoufa"
+      - "O. Togni"
+    id: "https://doi.org/10.1016/j.disc.2007.11.070"
+    type: paper
+    location: "https://doi.org/10.1016/j.disc.2007.11.070"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract read; not read in full. Total and fractional total colorings of circulant graphs, with upper bounds for cubic ones."
+  - title: "Total colorings of equibipartite graphs"
+    authors:
+      - "B.-L. Chen"
+      - "L. Dong"
+      - "Q.-Z. Liu"
+      - "K.-C. Huang"
+    id: "https://doi.org/10.1016/s0012-365x(98)00118-6"
+    type: paper
+    location: "https://doi.org/10.1016/s0012-365x(98)00118-6"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "zbMATH review read; not read in full. For n >= 5, K_{n,n} minus a 2-factor is Type 1 exactly when the 2-factor contains a 4-cycle; this contains the Type 2 part of paper_twofactor and paper_c4split for n >= 5."
+  - title: "The Hall number, the Hall index, and the total Hall number of a graph"
+    authors:
+      - "A. J. W. Hilton"
+      - "P. D. Johnson Jr."
+    id: "doi:10.1016/s0166-218x(99)00023-2"
+    type: paper
+    location: "https://doi.org/10.1016/s0166-218x(99)00023-2"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background on the total Hall number."
+  - title: "On colouring the nodes of a network"
+    authors:
+      - "R. L. Brooks"
+    id: "doi:10.1017/s030500410002168x"
+    type: paper
+    location: "https://doi.org/10.1017/s030500410002168x"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background on vertex coloring."
+  - title: "Some unsolved problems in graph theory"
+    authors:
+      - "V. G. Vizing"
+    id: "https://doi.org/10.1070/rm1968v023n06abeh001252"
+    type: paper
+    location: "https://doi.org/10.1070/rm1968v023n06abeh001252"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Bibliographic record checked; not read in full. Statement of the Total Coloring Conjecture."
+  - title: "Total colorings—a survey"
+    authors:
+      - "J. Geetha"
+      - "N. Narayanan"
+      - "K. Somasundaram"
+    id: "https://doi.org/10.1080/09728600.2023.2187960"
+    type: paper
+    location: "https://doi.org/10.1080/09728600.2023.2187960"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract read; not read in full. Survey of total colorings."
+  - title: "A Property of 4-Chromatic Graphs and some Remarks on Critical Graphs"
+    authors:
+      - "G. A. Dirac"
+    id: "doi:10.1112/jlms/s1-27.1.85"
+    type: paper
+    location: "https://doi.org/10.1112/jlms/s1-27.1.85"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background on critical graphs."
+  - title: "The colour numbers of complete graphs"
+    authors:
+      - "M. Behzad"
+      - "G. Chartrand"
+      - "J. K. Cooper Jr."
+    id: "https://doi.org/10.1112/jlms/s1-42.1.226"
+    type: paper
+    location: "https://doi.org/10.1112/jlms/s1-42.1.226"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Bibliographic record checked; not read in full. Classical total chromatic numbers of complete and balanced complete bipartite graphs."
+  - title: "On total chromatic number of a graph"
+    authors:
+      - "N. Vijayaditya"
+    id: "https://doi.org/10.1112/jlms/s2-3.3.405"
+    type: paper
+    location: "https://doi.org/10.1112/jlms/s2-3.3.405"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Bibliographic record checked; not read in full. Total colorings for maximum degree 3."
+  - title: "Total coloring with Δ+poly(log Δ) colors"
+    authors:
+      - "H. Hind"
+      - "M. Molloy"
+      - "B. Reed"
+    id: "https://doi.org/10.1137/S0097539795294578"
+    type: paper
+    location: "https://doi.org/10.1137/S0097539795294578"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract read; not read in full. Upper bound Delta + poly(log Delta)."
+  - title: "Graphs and their chromatic numbers"
+    authors:
+      - "M. Behzad"
+    id: "https://doi.org/10.25335/m5h41k22c"
+    type: paper
+    location: "https://doi.org/10.25335/m5h41k22c"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Bibliographic record checked; not read in full. Thesis to which the Total Coloring Conjecture is attributed."
+  - title: "A result on total coloring of circulant graphs"
+    authors:
+      - "M. N. Alves Junior"
+      - "D. Sasaki"
+    id: "https://doi.org/10.5753/etc.2020.11095"
+    type: paper
+    location: "https://doi.org/10.5753/etc.2020.11095"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in full. Attribution of the Type 2 status of Möbius ladders and the Type 1 status of prisms other than Y_5."
 
 related_formalizations:
   - id: "https://doi.org/10.5281/zenodo.23452514"
