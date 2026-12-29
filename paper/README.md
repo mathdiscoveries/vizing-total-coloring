@@ -35,7 +35,7 @@ Programs supplied with changes:
 - `checks/charter_check.py`: a copy; the documentation and help text omit internal labels. SHA-256 of the original: `4ed056dc7146c777b3898f04a82497e4088024de19f46c339324acfd6253933d`; of this copy: `89d3801250367d27d73417fdf653656565e65fa769f651dd4af226475f3f469f`.
 - `checks/m1_verify.py`: a copy; the documentation and help text omit internal labels. SHA-256 of the original: `629ef0f203988babad5ee2f0b06965fdcb0badcafbdc576747ab9eb44ee8e4dd`; of this copy: `f0ed180b4f1eb59195ab73ae748963b83a85adaf5cdcd1b9861fd574e25efcad`.
 
-These files belong to the edition 2026-12-28-v9 of the paper.
+These files belong to the edition 2026-12-28-v10 of the paper.
 
 ## Checksums
 
